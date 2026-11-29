@@ -1,6 +1,6 @@
 # Auto-generated Insights (from the sample dataset)
 
-> These numbers come from the SAMPLE data. If real company data is used, re-run the pipeline and use the new values.
+
 
 ## Plant KPIs
 - OEE **75.5%** (Availability 91.9%, Performance 86.5%, Quality 94.9%)
