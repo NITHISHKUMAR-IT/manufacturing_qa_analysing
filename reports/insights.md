@@ -1,5 +1,4 @@
-# Auto-generated Insights (from the sample dataset)
-
+# Auto-generated Insights
 
 
 ## Plant KPIs
