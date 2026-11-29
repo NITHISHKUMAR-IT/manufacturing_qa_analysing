@@ -1,0 +1,23 @@
+[production] raw rows: 2799
+[production] labels standardised, mixed date formats converted, unmapped machines: 0
+[production] duplicate rows removed: 27
+[production] negative quantities set to missing: 6
+[production] outliers above IQR upper fence set to missing: 4
+[production] missing actual_qty filled with machine-product median: 51
+[downtime] raw rows: 2878
+[downtime] duplicate rows removed: 28
+[downtime] invalid durations removed: 0
+[downtime] missing reasons set to 'Unknown': 85
+[quality] raw rows: 2799
+[quality] duplicate batches removed: 27
+[quality] rejected batches with missing defect type set to 'Unknown': 25
+[supplier] deliveries: 320, on-time: 127
+[saved] dim_machines.csv rows=6
+[saved] dim_products.csv rows=5
+[saved] dim_suppliers.csv rows=4
+[saved] dim_date.csv rows=179
+[saved] fact_production.csv rows=2772
+[saved] fact_downtime.csv rows=2850
+[saved] fact_quality.csv rows=2772
+[saved] inventory.csv rows=12
+[saved] supplier_deliveries.csv rows=320

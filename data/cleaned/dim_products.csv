@@ -1,0 +1,6 @@
+product_id,product_name,ideal_cycle_sec
+P01,Shaft,40
+P02,Bracket,55
+P03,Gear Housing,90
+P04,Flange,70
+P05,Valve Body,110

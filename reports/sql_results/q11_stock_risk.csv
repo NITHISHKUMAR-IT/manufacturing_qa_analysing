@@ -1,0 +1,13 @@
+material_name,stock_qty,reorder_level,coverage_days,status
+Bearing 6204,108,270,4.0,REORDER NOW
+Alloy Steel Billet,147,210,4.9,REORDER NOW
+Steel Rod 20mm,478,684,6.3,REORDER NOW
+Packing Carton,515,737,7.7,REORDER NOW
+Brass Sheet,304,234,7.8,OK
+Cutting Oil,332,256,10.4,OK
+Paint Primer,588,294,12.0,OK
+Hex Bolt M10,507,390,13.0,OK
+Steel Rod 32mm,294,147,14.0,OK
+Cast Iron Block,945,270,31.5,OK
+Carbide Insert,3115,890,35.0,OK
+Aluminium Bar,693,198,38.5,OK

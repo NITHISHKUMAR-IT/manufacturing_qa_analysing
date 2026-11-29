@@ -1,0 +1,2800 @@
+date,shift,machine_name,product_name,planned_minutes,ideal_cycle_sec,target_qty,actual_qty
+2026-08-15,Shift 2,CNC Milling 1,Valve Body,450,110,203,208.0
+16/06/2026,Shift 2,Press 1,Bracket,450,55,407,391.0
+2026-04-08,Shift 2,CNC Milling 1,Shaft,450,40,560,396.0
+2026-04-01,Shift 1,Press 1,Valve Body,450,110,203,198.0
+2026-04-28,Shift 2,Assembly Line 1,Flange,450,70,320,319.0
+2026-09-04,Shift 2,CNC Lathe 2,Flange,450,70,320,296.0
+2026-06-22,Shift 3,Assembly Line 1,Valve Body,450,110,203,192.0
+2026-04-13,Shift 1,CNC Milling 1,Valve Body,450,110,203,214.0
+2026-07-22,Shift 3,vmc 1,Gear Housing,450,90,249,216.0
+2026-06-16,Shift 3,CNC Lathe 2,Valve Body,450,110,203,202.0
+2026-05-20,Shift 2,Assembly Line 1,Shaft,450,40,560,491.0
+2026-08-18,Shift 1,Press 1,Flange,450,70,320,368.0
+2026-04-04,Shift 3,Press 1,Valve Body,450,110,203,128.0
+2026-07-08,Shift 2,Press 1,Flange,450,70,320,348.0
+2026-08-24,Shift 1,Assembly Line 1,Shaft,450,40,560,549.0
+2026-05-07,Shift 1,Assembly Line 1,BRACKET ,450,55,407,427.0
+11/04/2026,Shift 2,CNC Lathe 1,Bracket,450,55,407,317.0
+13/06/2026,Shift 1,VMC 1,Bracket,450,55,407,394.0
+2026-04-09,Shift 2,CNC Milling 1,Bracket,450,55,407,229.0
+2026-09-16,Shift 2,Assembly Line 1,Valve Body,450,110,203,210.0
+2026-09-18,Shift 2,CNC Lathe 1,Bracket,450,55,407,401.0
+04/08/2026,Shift 2,CNC Milling 1,Flange,450,70,320,316.0
+12/08/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,198.0
+17/07/2026,Shift 2,VMC 1,Bracket,450,55,407,459.0
+05/06/2026,Shift 2,CNC Milling 1,Flange,450,70,320,291.0
+2026-09-21,Shift 3,VMC 1,Flange,450,70,320,300.0
+2026-04-23,Shift 3,CNC Lathe 2,Shaft,450,40,560,579.0
+2026-09-01,Shift 1,CNC Lathe 1,Flange,450,70,320,333.0
+2026-07-28,Shift 2,CNC Lathe 2,Shaft,450,40,560,495.0
+2026-07-11,Shift 3,Assembly Line 1,Flange,450,70,320,278.0
+2026-05-27,Shift 2,CNC Milling 1,VALVE BODY ,450,110,203,185.0
+2026-05-01,Shift 3,CNC Lathe 2,Flange,450,70,320,258.0
+2026-07-10,Shift 1,Assembly Line 1,Shaft,450,40,560,576.0
+2026-06-17,Shift 3,CNC Milling 1,Bracket,450,55,407,401.0
+2026-06-18,Shift 1,VMC 1,Bracket,450,55,407,435.0
+2026-09-09,Shift 3,Assembly Line 1,Flange,450,70,320,340.0
+2026-06-15,Shift 1,CNC Lathe 1,Shaft,450,40,560,591.0
+29/07/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,253.0
+2026-09-22,Shift 3,Press 1,Shaft,450,40,560,489.0
+2026-05-19,Shift 3,Press 1,Valve Body,450,110,203,203.0
+2026-08-10,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,236.0
+2026-04-13,Shift 3,Press 1,Flange,450,70,320,298.0
+2026-05-02,Shift 1,VMC 1,Valve Body,450,110,203,184.0
+2026-07-06,Shift 1,Press 1,Shaft,450,40,560,658.0
+2026-08-06,Shift 1,cnc lathe 1,Gear Housing,450,90,249,192.0
+2026-04-17,Shift 3,Press 1,Gear Housing,450,90,249,243.0
+2026-09-26,Shift 1,CNC Lathe 1,Flange,450,70,320,306.0
+2026-05-06,Shift 1,VMC 1,Flange,450,70,320,320.0
+06/08/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,199.0
+2026-05-15,Shift 3,VMC 1,Valve Body,450,110,203,221.0
+2026-09-23,Shift 2,Press 1,Shaft,450,40,560,517.0
+2026-07-16,Shift 3,Press 1,Gear Housing,450,90,249,241.0
+2026-04-15,Shift 2,Assembly Line 1,Shaft,450,40,560,581.0
+2026-04-28,Shift 1,Press 1,Bracket,450,55,407,424.0
+2026-05-21,Shift 1,Assembly Line 1,Shaft,450,40,560,541.0
+2026-04-25,Shift 1,CNC Lathe 1,Valve Body,450,110,203,215.0
+2026-08-05,Shift 3,CNC Milling 1,Shaft,450,40,560,380.0
+2026-05-14,Shift 3,CNC Lathe 1,Shaft,450,40,560,493.0
+2026-06-29,Shift 3,Press 1,Shaft,450,40,560,525.0
+2026-07-17,Shift 1,CNC Lathe 2,Flange,450,70,320,328.0
+2026-07-01,Shift 1,CNC Lathe 1,Bracket,450,55,407,420.0
+2026-08-10,Shift 3,Press 1,Gear Housing,450,90,249,223.0
+2026-08-06,Shift 3,CNC Milling 1,Bracket,450,55,407,408.0
+2026-06-04,Shift 1,Press 1,Flange,450,70,320,336.0
+2026-08-28,Shift 3,CNC Lathe 1,Bracket,450,55,407,312.0
+21/07/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,256.0
+2026-07-20,Shift 2,CNC Lathe 1, Bracket,450,55,407,415.0
+2026-06-12,Shift 1,VMC 1,shaft,450,40,560,538.0
+2026-06-26,Shift 2,Assembly Line 1,Gear Housing,450,90,249,247.0
+11/09/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,565.0
+2026-08-18,Shift 1,CNC Lathe 2,Shaft,450,40,560,531.0
+2026-09-10,Shift 1,CNC Milling 1,Valve Body,450,110,203,163.0
+01/08/2026,Shift 3,CNC Lathe 1,Valve Body,450,110,203,170.0
+2026-07-09,Shift 1,Assembly Line 1,Valve Body,450,110,203,192.0
+2026-06-13,Shift 1,CNC Lathe 1,Flange,450,70,320,267.0
+03/09/2026,Shift 1,CNC Milling 1,Gear Housing,450,90,249,132.0
+2026-04-11,Shift 3,CNC Milling 1,Valve Body,450,110,203,80.0
+2026-06-26,Shift 3,Press 1,Gear Housing,450,90,249,193.0
+2026-05-11,Shift 3,Press 1,Bracket,450,55,407,397.0
+2026-06-03,Shift 2,VMC 1,Gear Housing,450,90,249,260.0
+2026-08-06,Shift 2,VMC 1,Bracket,450,55,407,418.0
+2026-07-10,Shift 1,VMC 1,Flange,450,70,320,299.0
+2026-07-24,Shift 3,CNC Lathe 1,Bracket,450,55,407,359.0
+2026-09-12,Shift 2,VMC 1,Flange,450,70,320,224.0
+2026-04-23,Shift 3,VMC 1,Gear Housing,450,90,249,209.0
+2026-05-08,Shift 2,VMC 1,Bracket,450,55,407,408.0
+2026-07-13,Shift 1,CNC Lathe 2,Valve Body,450,110,203,229.0
+2026-05-09,Shift 2,CNC Milling 1,Bracket,450,55,407,314.0
+2026-09-25,Shift 2,CNC Lathe 1,Flange,450,70,320,295.0
+2026-04-15,Shift 1,Assembly Line 1,Valve Body,450,110,203,198.0
+16/07/2026,Shift 2,CNC Lathe 2,Flange,450,70,320,282.0
+2026-09-08,Shift 2,VMC 1,Valve Body,450,110,203,194.0
+2026-08-27,Shift 2,CNC Milling 1,Bracket,450,55,407,184.0
+2026-07-22,Shift 2,CNC Milling 1,Shaft,450,40,560,318.0
+2026-08-24,Shift 1,VMC 1,Flange,450,70,320,325.0
+2026-05-19,Shift 1,VMC 1,Bracket,450,55,407,451.0
+2026-05-14,Shift 1,VMC 1,Bracket,450,55,407,427.0
+2026-06-30,Shift 3,CNC Milling 1,Valve Body,450,110,203,194.0
+2026-06-10,Shift 1,Press 1,Valve Body,450,110,203,217.0
+2026-08-10,Shift 3,CNC Lathe 2,Valve Body,450,110,203,183.0
+2026-07-25,Shift 3,CNC Lathe 2,Flange,450,70,320,328.0
+05/08/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,89.0
+2026-07-21,Shift 3,CNC Milling 1,Shaft,450,40,560,429.0
+2026-06-18,Shift 3,vmc 1,Flange,450,70,320,340.0
+2026-07-01,Shift 3,CNC Lathe 1,Flange,450,70,320,305.0
+2026-05-25,Shift 1,VMC 1,Gear Housing,450,90,249,241.0
+2026-08-14,Shift 1,CNC Milling 1,Gear Housing,450,90,249,256.0
+2026-09-07,Shift 2,Assembly Line 1,Shaft,450,40,560,589.0
+2026-06-19,Shift 3,CNC Milling 1,Flange,450,70,320,308.0
+2026-05-23,Shift 3,Press 1,Flange,450,70,320,287.0
+2026-07-28,Shift 1,CNC Lathe 2,Valve Body,450,110,203,159.0
+2026-07-21,Shift 2,CNC Milling 1,Valve Body,450,110,203,180.0
+2026-08-13,Shift 1,CNC Lathe 2,Shaft,450,40,560,565.0
+2026-05-25,Shift 1,Press 1,Flange,450,70,320,309.0
+2026-08-29,Shift 3,CNC Lathe 2,Flange,450,70,320,305.0
+2026-06-30,Shift 3,Assembly Line 1,Gear Housing,450,90,249,237.0
+2026-06-09,Shift 1,CNC Lathe 1,Valve Body,450,110,203,169.0
+10/09/2026,Shift 3,VMC 1,Gear Housing,450,90,249,201.0
+2026-06-12,Shift 3,VMC 1,Gear Housing,450,90,249,261.0
+2026-07-07,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,278.0
+2026-04-18,Shift 3,CNC Milling 1,Bracket,450,55,407,320.0
+2026-08-01,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,260.0
+2026-06-08,Shift 3,CNC Lathe 1,Shaft,450,40,560,509.0
+2026-05-20,Shift 3,VMC 1,Valve Body,450,110,203,195.0
+2026-08-29,Shift 1,CNC Lathe 2,Bracket,450,55,407,474.0
+2026-05-16,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,247.0
+04/09/2026,Shift 2,Assembly Line 1,Gear-Housing,450,90,249,256.0
+2026-07-27,Shift 2,CNC Lathe 2,Valve Body,450,110,203,212.0
+2026-07-14,Shift 2,VMC 1,Flange,450,70,320,325.0
+2026-08-13,Shift 2,Press 1,Valve Body,450,110,203,190.0
+29/08/2026,Shift 3,Press 1,BRACKET ,450,55,407,463.0
+12/08/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,477.0
+2026-07-02,Shift 1,Press 1,Bracket,450,55,407,416.0
+06/07/2026,Shift 2,Press 1,Bracket,450,55,407,432.0
+2026-04-11,Shift 1,VMC 1,Flange,450,70,320,347.0
+2026-04-10,Shift 3,CNC Lathe 1,Bracket,450,55,407,352.0
+13/05/2026,Shift 3,Press 1,Flange,450,70,320,260.0
+2026-07-27,Shift 2,Press 1,Gear Housing,450,90,249,254.0
+2026-07-14,Shift 1,CNC Milling 1,Bracket,450,55,407,332.0
+2026-06-09,Shift 3,Press 1,Shaft,450,40,560,407.0
+2026-05-13,Shift 2,CNC Lathe 2,Valve Body,450,110,203,210.0
+2026-05-01,Shift 1,Assembly Line 1,Shaft,450,40,560,478.0
+2026-07-14,Shift 3,VMC 1,Valve Body,450,110,203,155.0
+2026-07-07,Shift 2,Assembly Line 1,Flange,450,70,320,264.0
+2026-08-04,Shift 1,Press 1,Valve Body,450,110,203,209.0
+19/09/2026,Shift 3,Assembly Line 1,Flange,450,70,320,303.0
+2026-06-19,Shift 1,Press 1,Flange,450,70,320,325.0
+2026-07-18,Shift 1,CNC Milling 1,Shaft,450,40,560,639.0
+2026-06-20,Shift 1,Assembly Line 1,Shaft,450,40,560,532.0
+2026-06-03,Shift 3,Assembly Line 1,Shaft,450,40,560,612.0
+2026-05-28,Shift 3,CNC Lathe 2,Shaft,450,40,560,535.0
+2026-04-15,Shift 3,Press 1,Shaft,450,40,560,580.0
+2026-04-29,Shift 3,VMC 1,Flange,450,70,320,253.0
+2026-08-06,Shift 1,CNC Milling 1,Valve Body,450,110,203,197.0
+11/04/2026,Shift 2,assembly line 1,Bracket,450,55,407,465.0
+2026-07-15,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,251.0
+2026-05-18,Shift 1,VMC 1,Shaft,450,40,560,594.0
+2026-09-23,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,235.0
+2026-09-21,Shift 1,CNC Lathe 2,Valve Body,450,110,203,199.0
+2026-09-01,Shift 3,CNC Lathe 2,Bracket,450,55,407,403.0
+2026-08-21,Shift 2,CNC Lathe 2,Valve Body,450,110,203,202.0
+2026-06-26,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,280.0
+2026-08-12,Shift 3,Press 1,Valve Body,450,110,203,199.0
+2026-06-18,Shift 2,Press 1,Flange,450,70,320,295.0
+2026-04-03,Shift 3,VMC 1,Gear Housing,450,90,249,185.0
+2026-08-25,Shift 3,Press 1,Gear Housing,450,90,249,218.0
+2026-04-27,Shift 2,Assembly Line 1,Gear Housing,450,90,249,272.0
+2026-07-07,Shift 3,Press 1,FLANGE ,450,70,320,318.0
+2026-08-12,Shift 3,VMC 1,Flange,450,70,320,256.0
+2026-06-19,Shift 2,CNC Lathe 2,Bracket,450,55,407,381.0
+2026-04-13,Shift 3,CNC Lathe 1,Valve Body,450,110,203,180.0
+2026-09-15,Shift 1,VMC 1,Shaft,450,40,560,569.0
+2026-06-24,Shift 2,Assembly Line 1,Shaft,450,40,560,620.0
+13/05/2026,Shift 1,CNC Lathe 2,Flange,450,70,320,360.0
+15/05/2026,Shift 1,CNC Lathe 2,Shaft,450,40,560,598.0
+2026-09-08,Shift 1,VMC 1,Flange,450,70,320,321.0
+07/05/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,247.0
+2026-06-26,Shift 3,Assembly Line 1,Flange,450,70,320,233.0
+2026-06-23,Shift 2,VMC-1,Gear Housing,450,90,249,280.0
+2026-04-30,Shift 3,CNC Lathe 1,Bracket,450,55,407,387.0
+2026-06-29,Shift 3,CNC Milling 1, Flange,450,70,320,262.0
+2026-08-11,Shift 2,Assembly Line 1,Flange,450,70,320,318.0
+2026-04-11,Shift 1,Assembly Line 1,Shaft,450,40,560,566.0
+2026-04-13,Shift 1,CNC Lathe 2,Flange,450,70,320,310.0
+2026-04-15,Shift 3,VMC 1,Valve Body,450,110,203,168.0
+2026-04-25,Shift 3,Assembly Line 1,Bracket,450,55,407,426.0
+11/06/2026,Shift 3,Assembly Line 1,Flange,450,70,320,353.0
+2026-06-12,Shift 1,Press 1,Bracket,450,55,407,316.0
+14/09/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,226.0
+2026-08-20,Shift 1,Assembly Line 1,Bracket,450,55,407,435.0
+2026-06-22,Shift 3,VMC 1,Gear Housing,450,90,249,193.0
+31/08/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,375.0
+2026-09-16,Shift 3,CNC Lathe 1,Shaft,450,40,560,433.0
+2026-07-31,Shift 1,CNC Milling 1,Flange,450,70,320,314.0
+2026-08-19,Shift 2,Press 1,Shaft,450,40,560,497.0
+2026-06-13,Shift 1,Assembly Line 1,Flange,450,70,320,346.0
+2026-06-20,Shift 1,PRESS 1 ,Valve Body,450,110,203,213.0
+2026-05-01,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,283.0
+2026-07-25,Shift 2,VMC 1,Valve Body,450,110,203,211.0
+2026-06-18,Shift 1,Press 1,Gear Housing,450,90,249,185.0
+2026-05-06,Shift 3,Assembly Line 1,Gear Housing,450,90,249,
+11/05/2026,Shift 2,CNC Lathe 1,Bracket,450,55,407,418.0
+2026-04-25,Shift 2,Assembly Line 1,Shaft,450,40,560,615.0
+2026-09-01,Shift 1,Assembly Line 1,Flange,450,70,320,332.0
+2026-05-28,Shift 3,Press 1,Flange,450,70,320,336.0
+2026-04-14,Shift 2,CNC Lathe 2,Shaft,450,40,560,512.0
+13/06/2026,Shift 2,Press 1,Flange,450,70,320,358.0
+02/04/2026,Shift 3,Press 1,Gear Housing,450,90,249,153.0
+2026-07-16,Shift 3,CNC Lathe 2,Valve Body,450,110,203,205.0
+2026-07-02,Shift 3,VMC 1,Gear Housing,450,90,249,149.0
+26/06/2026,Shift 1,CNC Lathe 2,gear housing,450,90,249,248.0
+16/07/2026,Shift 1,VMC 1,Valve Body,450,110,203,216.0
+09/07/2026,Shift 2,CNC Lathe 1,Shaft,450,40,560,572.0
+2026-04-08,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,271.0
+2026-04-29,Shift 2,Assembly Line 1,Valve Body,450,110,203,208.0
+2026-04-13,Shift 3,VMC 1,Gear Housing,450,90,249,246.0
+2026-05-07,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,252.0
+2026-04-04,Shift 1,CNC Lathe 1,Flange,450,70,320,343.0
+2026-04-15,Shift 1,CNC Lathe 2,Shaft,450,40,560,604.0
+2026-07-14,Shift 3,Assembly Line 1,Bracket,450,55,407,409.0
+2026-07-22,Shift 2,Press 1,Gear Housing,450,90,249,273.0
+2026-09-26,Shift 3,CNC Lathe 2,Bracket,450,55,407,372.0
+2026-05-28,Shift 2,CNC Milling 1,Shaft,450,40,560,509.0
+2026-04-30,Shift 3,Press 1,Shaft,450,40,560,562.0
+16/07/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,230.0
+11/04/2026,Shift 3,VMC 1,Shaft,450,40,560,539.0
+2026-07-10,Shift 3,Press 1,Bracket,450,55,407,363.0
+2026-09-14,Shift 3,CNC Lathe 2,Valve Body,450,110,203,192.0
+2026-04-15,Shift 2,CNC Lathe 2,Bracket,450,55,407,401.0
+2026-09-08,Shift 1,CNC Milling 1,Gear Housing,450,90,249,241.0
+2026-05-12,Shift 2,CNC Milling 1,Valve Body,450,110,203,200.0
+2026-05-09,Shift 3,CNC Lathe 2, Bracket,450,55,407,385.0
+2026-04-06,Shift 3,Press 1,Bracket,450,55,407,361.0
+2026-07-17,Shift 3,Press 1,Flange,450,70,320,294.0
+2026-05-09,Shift 2,Assembly Line 1,Valve Body,450,110,203,222.0
+2026-07-31,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,282.0
+2026-06-22,Shift 2,Assembly Line 1,Flange,450,70,320,323.0
+2026-07-04,Shift 2,CNC Milling 1,Gear Housing,450,90,249,201.0
+2026-09-10,Shift 2,CNC Milling 1,Shaft,450,40,560,569.0
+11/09/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,372.0
+2026-06-08,Shift 1,Assembly Line 1,Flange,450,70,320,362.0
+11/08/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,240.0
+2026-04-10,Shift 1,CNC Milling 1,Bracket,450,55,407,183.0
+2026-07-01,Shift 1,Assembly Line 1,Bracket,450,55,407,384.0
+2026-04-18,Shift 3,VMC 1,Gear Housing,450,90,249,269.0
+2026-07-01,Shift 2,CNC Lathe 2,Flange,450,70,320,363.0
+2026-09-25,Shift 2,VMC 1,Bracket,450,55,407,407.0
+2026-04-09,Shift 2,Assembly Line 1,Valve Body,450,110,203,230.0
+2026-09-01,Shift 1,Press 1,gear housing,450,90,249,260.0
+2026-07-01,Shift 3,VMC 1,Bracket,450,55,407,441.0
+2026-07-29,Shift 1,VMC 1,Gear Housing,450,90,249,259.0
+2026-04-16,Shift 1,Press 1,Valve Body,450,110,203,179.0
+13/08/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,214.0
+2026-04-03,Shift 1,CNC Lathe 2,Flange,450,70,320,336.0
+02/05/2026,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,241.0
+2026-05-11,Shift 1,VMC 1,Flange,450,70,320,340.0
+2026-05-14,Shift 3,press 1,Valve Body,450,110,203,193.0
+2026-07-31,Shift 2,CNC Milling 1,Valve Body,450,110,203,197.0
+16/09/2026,Shift 1,Press 1,Gear Housing,450,90,249,234.0
+29/05/2026,Shift 1,VMC 1,Bracket,450,55,407,381.0
+2026-07-20,Shift 1,Press 1,Valve Body,450,110,203,199.0
+22/06/2026,Shift 1,CNC Milling 1,Valve Body,450,110,203,225.0
+2026-07-16,Shift 3,Assembly Line 1,Flange,450,70,320,253.0
+09/06/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,408.0
+2026-09-07,Shift 3,Assembly Line 1,Bracket,450,55,407,442.0
+2026-05-09,Shift 1,VMC 1,Bracket,450,55,407,399.0
+2026-07-17,Shift 3,CNC-Lathe-1,Valve Body,450,110,203,180.0
+23/09/2026,Shift 3,VMC 1,Shaft,450,40,560,583.0
+2026-06-23,Shift 3,VMC 1,Flange,450,70,320,289.0
+2026-09-15,Shift 3, CNC Lathe 1,Valve Body,450,110,203,191.0
+2026-06-30,Shift 3, CNC Lathe 2,Flange,450,70,320,313.0
+2026-05-23,Shift 1,CNC Milling 1,Valve Body,450,110,203,197.0
+11/05/2026,Shift 2,VMC 1,Valve Body,450,110,203,201.0
+2026-07-01,Shift 2,CNC Milling 1,Valve Body,450,110,203,204.0
+2026-06-11,Shift 2,Assembly Line 1,Gear Housing,450,90,249,249.0
+2026-07-28,Shift 3,Assembly Line 1,Shaft,450,40,560,615.0
+2026-05-15,Shift 1,CNC Lathe 1,Valve Body,450,110,203,230.0
+2026-05-29,Shift 3,CNC Milling 1,Gear Housing,450,90,249,217.0
+2026-07-22,Shift 1,VMC 1,shaft,450,40,560,544.0
+2026-05-19,Shift 3,Assembly Line 1,Shaft,450,40,560,596.0
+2026-07-30,Shift 2,CNC Milling 1,Flange,450,70,320,299.0
+2026-09-11,Shift 3,VMC 1,Flange,450,70,320,311.0
+2026-09-23,Shift 1,Assembly Line 1,Shaft,450,40,560,538.0
+2026-06-17,Shift 1,CNC Lathe 2,Flange,450,70,320,306.0
+2026-04-04,Shift 3,VMC 1,Flange,450,70,320,353.0
+2026-07-18,Shift 1,CNC Lathe 2,Valve Body,450,110,203,194.0
+2026-08-11,Shift 1,CNC Milling 1,Valve Body,450,110,203,211.0
+2026-05-11,Shift 3,Assembly Line 1,Gear Housing,450,90,249,244.0
+2026-09-24,Shift 1,Assembly Line 1,Bracket,450,55,407,381.0
+2026-07-27,Shift 2,CNC Lathe 1,Flange,450,70,320,269.0
+21/09/2026,Shift 3,CNC Lathe 2,Bracket,450,55,407,399.0
+01/04/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,265.0
+2026-05-09,Shift 1,Press 1,Gear Housing,450,90,249,269.0
+2026-05-18,Shift 3,Press 1,Flange,450,70,320,299.0
+2026-06-11,Shift 3,CNC Lathe 2,Valve Body,450,110,203,187.0
+2026-05-13,Shift 2,CNC Lathe 1,Flange,450,70,320,248.0
+2026-07-15,Shift 2,Assembly Line 1,Bracket,450,55,407,407.0
+2026-07-15,Shift 3,CNC Milling 1,Valve Body,450,110,203,148.0
+2026-06-26,Shift 1,CNC Lathe 1,Bracket,450,55,407,477.0
+25/07/2026,Shift 3,Assembly Line 1,Gear Housing,450,90,249,188.0
+2026-06-08,Shift 3,CNC-Lathe-2,Bracket,450,55,407,397.0
+2026-05-14,Shift 1,CNC Lathe 2, Valve Body,450,110,203,229.0
+2026-08-12,Shift 2,CNC Lathe 2,Shaft,450,40,560,632.0
+2026-06-30,Shift 2,CNC Milling 1,Flange,450,70,320,258.0
+07/09/2026,Shift 3,CNC Milling 1,Flange,450,70,320,285.0
+2026-04-30,Shift 2,Assembly Line 1,Shaft,450,40,560,478.0
+2026-05-22,Shift 1,CNC-Lathe-2,Gear Housing,450,90,249,260.0
+21/05/2026,Shift 2,CNC Milling 1,Flange,450,70,320,261.0
+26/08/2026,Shift 3,CNC Lathe 1,Valve Body,450,110,203,173.0
+15/04/2026,Shift 2,VMC 1,Flange,450,70,320,289.0
+2026-09-12,Shift 3,VMC 1,Valve Body,450,110,203,202.0
+2026-05-04,Shift 3,CNC Lathe 1,Shaft,450,40,560,366.0
+2026-04-24,Shift 1,CNC Lathe 1,Flange,450,70,320,351.0
+2026-06-19,Shift 1,CNC Lathe 2,Shaft,450,40,560,604.0
+2026-05-08,Shift 2,Press 1,Gear Housing,450,90,249,273.0
+2026-07-20,Shift 3,Press 1,Bracket,450,55,407,352.0
+2026-07-08,Shift 2,CNC Lathe 1,Valve Body,450,110,203,
+2026-05-01,Shift 1,Press 1,Valve Body,450,110,203,238.0
+2026-04-20,Shift 2,CNC Lathe 2,Bracket,450,55,407,410.0
+01/09/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,214.0
+18/08/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,196.0
+2026-07-10,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,213.0
+2026-04-17,Shift 3,Assembly Line 1,Flange,450,70,320,319.0
+2026-08-29,Shift 1,CNC Lathe 1,Shaft,450,40,560,511.0
+2026-05-04,Shift 3,Assembly Line 1,Shaft,450,40,560,588.0
+2026-09-24,Shift 3,CNC Lathe 2,Valve Body,450,110,203,198.0
+2026-05-06,Shift 1,CNC Milling 1,Gear Housing,450,90,249,262.0
+2026-06-09,Shift 3,CNC Milling 1,Flange,450,70,320,322.0
+2026-04-23,Shift 1,CNC Lathe 2,Flange,450,70,320,329.0
+2026-08-22,Shift 2,CNC Lathe 1,Valve Body,450,110,203,
+2026-06-06,Shift 2,CNC-Milling-1,Valve Body,450,110,203,182.0
+01/04/2026,Shift 1,Assembly Line 1,Shaft,450,40,560,-536.0
+2026-06-19,Shift 1,Assembly Line 1,Valve Body,450,110,203,202.0
+2026-05-06,Shift 3,CNC Milling 1,Valve Body,450,110,203,197.0
+2026-07-02,Shift 1,CNC Milling 1,Valve Body,450,110,203,177.0
+2026-08-28,Shift 2,VMC 1,Flange,450,70,320,358.0
+2026-09-04,Shift 3,VMC 1,Bracket,450,55,407,434.0
+2026-09-18,Shift 2,CNC Milling 1,Flange,450,70,320,350.0
+2026-08-25,Shift 1, Assembly Line 1,Bracket,450,55,407,381.0
+2026-06-12,Shift 3,Press 1,Flange,450,70,320,326.0
+2026-08-01,Shift 1,Press 1,Bracket,450,55,407,390.0
+2026-06-20,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,261.0
+2026-07-29,Shift 2,Assembly Line 1,Shaft,450,40,560,506.0
+2026-04-10,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,263.0
+2026-07-14,Shift 2,CNC Lathe 2,Bracket,450,55,407,414.0
+2026-08-25,Shift 2,CNC Milling 1,Valve Body,450,110,203,159.0
+2026-05-23,Shift 2,Press 1,Gear Housing,450,90,249,209.0
+15/06/2026,Shift 3,CNC Lathe 2,Flange,450,70,320,330.0
+2026-04-28,Shift 2,VMC 1,Bracket,450,55,407,410.0
+2026-04-29,Shift 2,VMC 1,Gear Housing,450,90,249,207.0
+2026-04-16,Shift 3,Press 1,Bracket,450,55,407,420.0
+2026-08-15,Shift 3, VMC 1, Bracket,450,55,407,422.0
+2026-08-05,Shift 2,Assembly Line 1,Gear Housing,450,90,249,230.0
+2026-08-31,Shift 1,Assembly Line 1,Gear Housing,450,90,249,203.0
+2026-06-22,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,221.0
+2026-07-10,Shift 3,VMC 1,Shaft,450,40,560,609.0
+2026-09-26,Shift 3,Press 1,Valve Body,450,110,203,122.0
+2026-09-08,Shift 2,Press 1,Shaft,450,40,560,460.0
+2026-04-02,Shift 3,CNC Milling 1,Shaft,450,40,560,535.0
+22/06/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,244.0
+06/07/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,360.0
+01/04/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,271.0
+2026-09-11,Shift 3,Press 1,Valve Body,450,110,203,175.0
+2026-06-04,Shift 2,CNC Milling 1,Gear Housing,450,90,249,225.0
+2026-08-24,Shift 1,CNC Lathe 1,Shaft,450,40,560,581.0
+2026-06-10,Shift 3,Assembly Line 1,Gear Housing,450,90,249,253.0
+2026-06-10,Shift 2,CNC Milling 1,Flange,450,70,320,319.0
+2026-04-30,Shift 2,Press 1,Valve Body,450,110,203,232.0
+11/04/2026,Shift 3,Press 1,Bracket,450,55,407,394.0
+2026-08-03,Shift 2,CNC Milling 1,Gear Housing,450,90,249,216.0
+2026-08-21,Shift 3,VMC 1,Gear-Housing,450,90,249,229.0
+2026-08-13,Shift 1,CNC Milling 1,Bracket,450,55,407,356.0
+2026-08-05,Shift 3,VMC 1,Bracket,450,55,407,327.0
+2026-06-03,Shift 2,CNC Milling 1,Bracket,450,55,407,459.0
+2026-04-20,Shift 2,CNC Milling 1,Gear Housing,450,90,249,218.0
+2026-05-13,Shift 3,VMC 1,Gear Housing,450,90,249,201.0
+2026-08-24,Shift 1,CNC Lathe 2,Bracket,450,55,407,417.0
+13/05/2026,Shift 3, CNC Lathe 2,Shaft,450,40,560,469.0
+2026-08-28,Shift 2,Press 1,Valve Body,450,110,203,
+2026-08-08,Shift 2,Press 1,Valve-Body,450,110,203,210.0
+18/06/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,362.0
+2026-06-05,Shift 1,CNC Lathe 1,Shaft,450,40,560,573.0
+01/07/2026,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,235.0
+2026-04-27,Shift 3,assembly line 1,Flange,450,70,320,253.0
+2026-04-22,Shift 3,CNC Lathe 2,Valve Body,450,110,203,223.0
+2026-05-14,Shift 1,Assembly Line 1,Flange,450,70,320,340.0
+2026-08-04,Shift 1,Assembly Line 1,Shaft,450,40,560,464.0
+2026-08-24,Shift 2,Press 1,Shaft,450,40,560,526.0
+2026-07-15,Shift 1,CNC Lathe 2,Bracket,450,55,407,283.0
+2026-04-18,Shift 3,CNC Lathe 2,Shaft,450,40,560,543.0
+13/06/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,186.0
+2026-09-01,Shift 2,CNC Milling 1,Bracket,450,55,407,452.0
+2026-07-29,Shift 1,Assembly Line 1,Valve Body,450,110,203,185.0
+22/08/2026,Shift 1,CNC Milling 1,SHAFT ,450,40,560,522.0
+2026-09-09,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,251.0
+21/04/2026,Shift 3,CNC Milling 1,Valve Body,450,110,203,
+2026-07-02,Shift 3,CNC Lathe 2,Shaft,450,40,560,587.0
+2026-09-09,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,247.0
+2026-07-09,Shift 2,CNC Milling 1,Gear Housing,450,90,249,236.0
+27/06/2026,Shift 1,CNC MILLING 1 ,Valve Body,450,110,203,177.0
+02/04/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,420.0
+2026-08-31,Shift 3,Press 1,Flange,450,70,320,324.0
+2026-07-18,Shift 3,Press 1,Valve Body,450,110,203,200.0
+2026-05-15,Shift 2,Press 1, Valve Body,450,110,203,198.0
+27/08/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,192.0
+2026-07-09,Shift 3,VMC 1,Valve Body,450,110,203,202.0
+2026-09-22,Shift 2,CNC Lathe 1,Shaft,450,40,560,439.0
+2026-09-23,Shift 2,CNC Lathe 1,Bracket,450,55,407,388.0
+2026-04-29,Shift 1,CNC Lathe 1,Flange,450,70,320,339.0
+2026-05-22,Shift 3,CNC Lathe 2,Valve Body,450,110,203,185.0
+2026-09-25,Shift 3,Assembly Line 1,Valve Body,450,110,203,174.0
+2026-09-24,Shift 1,Press 1,Shaft,450,40,560,432.0
+2026-05-04,Shift 1,Assembly Line 1,Flange,450,70,320,351.0
+2026-09-08,Shift 1,Press 1,Valve Body,450,110,203,223.0
+2026-04-27,Shift 3,Press 1,Gear Housing,450,90,249,193.0
+28/08/2026,Shift 2,Assembly Line 1,Shaft,450,40,560,597.0
+2026-04-02,Shift 1,VMC 1,Valve Body,450,110,203,220.0
+2026-05-22,Shift 3,Press 1,Gear Housing,450,90,249,197.0
+2026-09-15,Shift 1,Press 1,Bracket,450,55,407,354.0
+2026-07-20,Shift 2,Press 1,Shaft,450,40,560,593.0
+2026-09-26,Shift 2,VMC 1 ,Gear Housing,450,90,249,255.0
+2026-04-09,Shift 1,CNC Lathe 1,FLANGE ,450,70,320,243.0
+2026-05-29,Shift 1,CNC Lathe 2,Valve Body,450,110,203,217.0
+2026-06-29,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,244.0
+2026-06-03,Shift 3,CNC Milling 1,Gear Housing,450,90,249,246.0
+2026-08-22,Shift 3,CNC Milling 1,Gear Housing,450,90,249,178.0
+2026-05-13,Shift 1,Assembly Line 1,Gear Housing,450,90,249,281.0
+2026-04-20,Shift 3,VMC 1,Valve Body,450,110,203,208.0
+2026-07-29,Shift 1,Press 1,Flange,450,70,320,226.0
+2026-09-11,Shift 1,CNC Lathe 1,Flange,450,70,320,308.0
+25/09/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,533.0
+01/05/2026,Shift 1,VMC 1,Flange,450,70,320,276.0
+2026-04-29,Shift 3,CNC Lathe 2,Bracket,450,55,407,317.0
+2026-06-25,Shift 2,Assembly Line 1, Bracket,450,55,407,358.0
+2026-07-22,Shift 3,Press 1,Flange,450,70,320,276.0
+30/05/2026,Shift 3,VMC 1,Valve Body,450,110,203,212.0
+05/06/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,235.0
+2026-06-04,Shift 2,CNC Lathe 1,Shaft,450,40,560,537.0
+17/08/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,405.0
+19/09/2026,Shift 3,Press 1,Gear Housing,450,90,249,271.0
+2026-06-16,Shift 1,CNC Lathe 1,Bracket,450,55,407,329.0
+2026-04-23,Shift 2,CNC Lathe 2,Valve Body,450,110,203,207.0
+2026-05-25,Shift 1,CNC Milling 1,Bracket,450,55,407,407.0
+2026-06-26,Shift 2,VMC 1 ,Shaft,450,40,560,569.0
+2026-06-10,Shift 2,VMC 1,Valve Body,450,110,203,206.0
+15/05/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,157.0
+20/04/2026,Shift 3,CNC-Lathe-2,Gear Housing,450,90,249,254.0
+2026-04-09,Shift 1,Assembly Line 1,Flange,450,70,320,260.0
+2026-08-14,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,256.0
+2026-06-11,Shift 1,CNC Lathe 1,Bracket,450,55,407,419.0
+2026-06-02,Shift 2,CNC Lathe 2,Valve Body,450,110,203,213.0
+2026-04-14,Shift 1,VMC 1,Bracket,450,55,407,418.0
+2026-07-29,Shift 1,CNC Milling 1,Bracket,450,55,407,424.0
+2026-08-19,Shift 1,VMC 1,Flange,450,70,320,211.0
+2026-09-26,Shift 3, CNC Milling 1,Gear Housing,450,90,249,247.0
+2026-07-21,Shift 1,VMC 1,Valve Body,450,110,203,190.0
+2026-07-07,Shift 2,Press 1,Gear Housing,450,90,249,166.0
+2026-05-27,Shift 2,VMC 1,Shaft,450,40,560,535.0
+2026-07-03,Shift 1,CNC Milling 1,Shaft,450,40,560,545.0
+2026-05-26,Shift 1,VMC 1,Flange,450,70,320,299.0
+2026-09-24,Shift 2,Assembly Line 1,Gear Housing,450,90,249,241.0
+2026-08-26,Shift 1,VMC 1,Shaft,450,40,560,573.0
+28/07/2026,Shift 1,CNC Lathe 1,Flange,450,70,320,253.0
+2026-08-26,Shift 3,CNC Milling 1,Bracket,450,55,407,254.0
+2026-06-09,Shift 2,VMC 1,Flange,450,70,320,326.0
+2026-06-11,Shift 2,VMC 1,Shaft,450,40,560,556.0
+2026-04-25,Shift 2,CNC Milling 1,gear housing,450,90,249,235.0
+2026-08-14,Shift 2,Press 1,Shaft,450,40,560,585.0
+2026-06-09,Shift 1,VMC 1,Gear Housing,450,90,249,248.0
+31/08/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,193.0
+2026-05-23,Shift 1,VMC 1,Shaft,450,40,560,526.0
+25/07/2026,Shift 1,VMC 1,Flange,450,70,320,359.0
+2026-07-03,Shift 1,CNC Lathe 2,Valve Body,450,110,203,194.0
+17/08/2026,Shift 2,VMC 1,Gear Housing,450,90,249,237.0
+2026-09-19,Shift 1,CNC Lathe 1,Bracket,450,55,407,378.0
+14/09/2026,Shift 2,VMC 1,Shaft,450,40,560,475.0
+23/05/2026,Shift 2,CNC Lathe 2,Valve Body,450,110,203,212.0
+2026-07-14,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,230.0
+2026-08-22,Shift 2,VMC 1 ,Gear Housing,450,90,249,248.0
+2026-04-29,Shift 1,VMC 1,Bracket,450,55,407,376.0
+2026-04-03,Shift 2,Assembly Line 1,Flange,450,70,320,360.0
+2026-05-04,Shift 2,Press 1,Flange,450,70,320,326.0
+2026-05-30,Shift 3,Press 1,Shaft,450,40,560,516.0
+2026-06-05,Shift 1,Assembly Line 1,Shaft,450,40,560,560.0
+2026-08-01,Shift 3, CNC Lathe 2,Shaft,450,40,560,498.0
+26/05/2026,Shift 2,VMC 1,Valve Body,450,110,203,201.0
+2026-08-14,Shift 1,VMC 1,Flange,450,70,320,356.0
+2026-08-22,Shift 1,Press 1,Gear-Housing,450,90,249,173.0
+2026-08-27,Shift 2,CNC Lathe 1,Valve Body,450,110,203,192.0
+2026-07-04,Shift 3,CNC LATHE 2 ,Gear Housing,450,90,249,238.0
+2026-07-03,Shift 1,VMC 1,Bracket,450,55,407,378.0
+2026-07-14,Shift 2,Press 1,Valve Body,450,110,203,205.0
+10/08/2026,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,250.0
+02/06/2026,Shift 3, CNC Milling 1,Bracket,450,55,407,342.0
+2026-05-02,Shift 3,CNC Lathe 1,Flange,450,70,320,344.0
+10/07/2026,Shift 1,CNC Milling 1,Gear Housing,450,90,249,170.0
+2026-07-14,Shift 1,CNC Lathe 2,Shaft,450,40,560,603.0
+2026-08-24,Shift 3,Press 1,Bracket,450,55,407,386.0
+2026-06-02,Shift 2,CNC Lathe 1,Flange,450,70,320,351.0
+2026-08-21,Shift 3,CNC Lathe 1,Valve Body,450,110,203,186.0
+2026-08-12,Shift 2,Press 1,Flange,450,70,320,351.0
+14/07/2026,Shift 2,CNC Lathe 1,Shaft,450,40,560,609.0
+2026-04-22,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,264.0
+13/04/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,436.0
+2026-08-08,Shift 1,VMC-1,Gear Housing,450,90,249,282.0
+2026-06-24,Shift 1,CNC Lathe 1,Valve Body,450,110,203,173.0
+28/04/2026,Shift 3,Press 1,Flange,450,70,320,
+2026-04-17,Shift 1,CNC MILLING 1 ,Flange,450,70,320,336.0
+2026-06-11,Shift 1,VMC 1,Valve Body,450,110,203,191.0
+2026-06-16,Shift 2,Assembly Line 1,Gear Housing,450,90,249,191.0
+2026-09-22,Shift 3,Assembly Line 1,Bracket,450,55,407,408.0
+2026-06-22,Shift 1,Press 1,Bracket,450,55,407,442.0
+2026-09-01,Shift 2,Press 1,Flange,450,70,320,317.0
+22/09/2026,Shift 1,CNC Lathe 2,Shaft,450,40,560,541.0
+2026-05-07,Shift 3,VMC 1,BRACKET ,450,55,407,385.0
+2026-09-09,Shift 2,VMC 1,Shaft,450,40,560,617.0
+2026-07-21,Shift 3,VMC 1,Bracket,450,55,407,412.0
+16/04/2026,Shift 3,CNC Milling 1,Valve Body,450,110,203,204.0
+2026-06-22,Shift 3,CNC Lathe 1,Valve Body,450,110,203,219.0
+2026-07-16,Shift 3,CNC Milling 1,Shaft,450,40,560,414.0
+2026-05-26,Shift 3,Assembly Line 1,Gear Housing,450,90,249,269.0
+19/08/2026,Shift 3,cnc lathe 2,Flange,450,70,320,252.0
+2026-05-21,Shift 1,CNC Milling 1,Gear Housing,450,90,249,257.0
+11/07/2026,Shift 1,CNC Lathe 1,Bracket,450,55,407,445.0
+2026-05-25,Shift 3,Assembly Line 1,Bracket,450,55,407,329.0
+2026-09-16,Shift 3,CNC Lathe 2,Bracket,450,55,407,356.0
+2026-08-27,Shift 3,Assembly Line 1,Shaft,450,40,560,600.0
+2026-08-26,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,267.0
+2026-04-06,Shift 1,Assembly Line 1,Shaft,450,40,560,584.0
+2026-06-26,Shift 1,CNC Milling 1,Flange,450,70,320,300.0
+26/05/2026,Shift 2,Press 1,Shaft,450,40,560,654.0
+2026-06-25,Shift 1,VMC 1,Flange,450,70,320,308.0
+2026-08-31,Shift 2,VMC 1,Bracket,450,55,407,446.0
+2026-06-01,Shift 3,CNC Milling 1,Shaft,450,40,560,408.0
+2026-06-15,Shift 1,Assembly-Line-1,Shaft,450,40,560,530.0
+08/09/2026,Shift 3,CNC Milling 1,Valve Body,450,110,203,218.0
+2026-08-07,Shift 2,CNC Lathe 1,Valve Body,450,110,203,197.0
+23/09/2026,Shift 1,CNC Milling 1,Gear Housing,450,90,249,200.0
+2026-05-09,Shift 3,Assembly Line 1,Shaft,450,40,560,476.0
+13/04/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,201.0
+2026-07-03,Shift 2,VMC 1,Gear Housing,450,90,249,289.0
+2026-08-11,Shift 2,CNC Milling 1,Shaft,450,40,560,533.0
+2026-07-03,Shift 3,CNC Milling 1,Gear Housing,450,90,249,242.0
+2026-06-29,Shift 3,CNC Lathe 1,Bracket,450,55,407,340.0
+2026-04-08,Shift 2,Assembly Line 1,Flange,450,70,320,304.0
+2026-04-27,Shift 3,CNC Lathe 2,Valve Body,450,110,203,228.0
+27/07/2026,Shift 2,Assembly Line 1,Flange,450,70,320,267.0
+2026-06-09,Shift 1,Press 1,Flange,450,70,320,336.0
+2026-07-14,Shift 1,VMC 1,Gear Housing,450,90,249,253.0
+2026-08-06,Shift 2,CNC Milling 1,Shaft,450,40,560,570.0
+2026-05-02,Shift 3,assembly line 1,Flange,450,70,320,320.0
+2026-05-01,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,239.0
+2026-06-25,Shift 3,Press 1,Bracket,450,55,407,283.0
+2026-04-06,Shift 1,CNC Milling 1,Gear Housing,450,90,249,223.0
+19/08/2026,Shift 3,Assembly Line 1,Gear Housing,450,90,249,244.0
+2026-04-04,Shift 3,Assembly Line 1,Shaft,450,40,560,510.0
+2026-07-10,Shift 2, Assembly Line 1,Bracket,450,55,407,427.0
+2026-08-17,Shift 1,Assembly Line 1,Flange,450,70,320,314.0
+2026-09-21,Shift 2,VMC 1,Gear Housing,450,90,249,265.0
+2026-09-22,Shift 1,Assembly Line 1,Valve Body,450,110,203,211.0
+2026-06-10,Shift 1,CNC Lathe 2,Bracket,450,55,407,356.0
+2026-04-14,Shift 2,VMC 1,Gear Housing,450,90,249,194.0
+2026-05-28,Shift 3,CNC Milling 1,Bracket,450,55,407,279.0
+2026-04-06,Shift 1,CNC Lathe 1,Shaft,450,40,560,340.0
+2026-07-16,Shift 3,CNC Milling 1,Shaft,450,40,560,414.0
+2026-06-12,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,228.0
+2026-09-17,Shift 1,Press 1,Flange,450,70,320,334.0
+2026-09-15,Shift 1,CNC Lathe 2,Flange,450,70,320,318.0
+2026-05-02,Shift 1,Press 1,Shaft,450,40,560,578.0
+2026-05-07,Shift 3,CNC Lathe 2,Valve Body,450,110,203,
+2026-04-29,Shift 1,Press 1,Gear Housing,450,90,249,206.0
+2026-06-16,Shift 3,Press 1,Gear Housing,450,90,249,227.0
+2026-04-18,Shift 2,VMC 1,Bracket,450,55,407,430.0
+23/04/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,256.0
+2026-09-19,Shift 3,CNC Lathe 1,Flange,450,70,320,341.0
+2026-08-14,Shift 1,CNC Lathe 1,Shaft,450,40,560,436.0
+2026-09-18,Shift 1,CNC Lathe 1,Shaft,450,40,560,592.0
+2026-08-27,Shift 3,CNC Milling 1,Gear Housing,450,90,249,236.0
+23/07/2026,Shift 3,VMC 1,Flange,450,70,320,275.0
+2026-07-11,Shift 1,VMC 1,Valve Body,450,110,203,212.0
+2026-07-18,Shift 3,CNC Milling 1,Gear Housing,450,90,249,199.0
+2026-07-08,Shift 2,CNC Milling 1,Bracket,450,55,407,474.0
+2026-08-22,Shift 3,CNC Lathe 1,Shaft,450,40,560,565.0
+2026-09-05,Shift 3,Assembly Line 1,VALVE BODY ,450,110,203,185.0
+2026-08-26,Shift 2,CNC Lathe 2,Valve Body,450,110,203,221.0
+2026-08-08,Shift 1,CNC Lathe 2,Shaft,450,40,560,522.0
+2026-06-13,Shift 2, CNC Lathe 2,Shaft,450,40,560,474.0
+2026-08-03,Shift 2,CNC Lathe 2,Bracket,450,55,407,400.0
+2026-05-09,Shift 2,Press 1,Flange,450,70,320,281.0
+2026-04-09,Shift 1,VMC 1,bracket,450,55,407,420.0
+2026-04-16,Shift 1,CNC Lathe 1,Shaft,450,40,560,578.0
+2026-05-23,Shift 1,Assembly Line 1,Gear Housing,450,90,249,244.0
+2026-09-17,Shift 3,CNC Milling 1,Flange,450,70,320,344.0
+2026-09-24,Shift 2,VMC 1,Shaft,450,40,560,476.0
+2026-09-19,Shift 2,CNC Lathe 2,Flange,450,70,320,327.0
+2026-08-28,Shift 1,Assembly Line 1,Valve Body,450,110,203,217.0
+2026-08-25,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,275.0
+2026-08-10,Shift 2,CNC Milling 1,Valve Body,450,110,203,224.0
+2026-08-01,Shift 2,Press 1,Gear Housing,450,90,249,268.0
+09/09/2026,Shift 1,VMC 1,Valve Body,450,110,203,213.0
+2026-05-29,Shift 2,CNC Milling 1,BRACKET ,450,55,407,376.0
+2026-04-09,Shift 2,Press 1,Flange,450,70,320,316.0
+2026-05-11,Shift 1,CNC Milling 1,Gear Housing,450,90,249,214.0
+2026-06-04,Shift 2,VMC 1,Flange,450,70,320,334.0
+09/09/2026,Shift 1,CNC Milling 1,Flange,450,70,320,349.0
+2026-09-16,Shift 1,CNC Lathe 1,Flange,450,70,320,328.0
+2026-04-27,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,268.0
+2026-08-11,Shift 3,CNC Lathe 1,Valve Body,450,110,203,193.0
+2026-09-21,Shift 1,CNC Lathe 1,Flange,450,70,320,322.0
+2026-07-08,Shift 2,CNC Lathe 2,Shaft,450,40,560,595.0
+10/08/2026,Shift 3,Assembly Line 1,Flange,450,70,320,239.0
+2026-06-18,Shift 3,Press 1,VALVE BODY ,450,110,203,211.0
+15/08/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,351.0
+2026-07-30,Shift 3,vmc 1,Shaft,450,40,560,603.0
+2026-06-01,Shift 1,CNC Lathe 1,Bracket,450,55,407,396.0
+2026-05-28,Shift 2,CNC Lathe 1,Flange,450,70,320,291.0
+2026-04-10,Shift 1,Press 1,Flange,450,70,320,333.0
+2026-07-30,Shift 2,Press 1,Shaft,450,40,560,601.0
+2026-07-22,Shift 2,VMC 1,Bracket,450,55,407,459.0
+2026-08-01,Shift 3,Press 1,Flange,450,70,320,335.0
+06/06/2026,Shift 2,Press 1,Bracket,450,55,407,313.0
+2026-04-01,Shift 1,CNC Milling 1,GEAR HOUSING ,450,90,249,274.0
+2026-07-23,Shift 2,CNC Lathe 2,Shaft,450,40,560,539.0
+2026-05-28,Shift 1,Press 1,Bracket,450,55,407,445.0
+2026-08-04,Shift 3,VMC 1,Shaft,450,40,560,591.0
+2026-05-28,Shift 2,CNC Lathe 2,Valve Body,450,110,203,192.0
+2026-08-27,Shift 3,CNC Lathe 1,Shaft,450,40,560,515.0
+2026-09-07,Shift 1,CNC Milling 1,Bracket,450,55,407,395.0
+26/09/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,449.0
+2026-09-10,Shift 3,CNC Lathe 1,Valve Body,450,110,203,199.0
+2026-07-22,Shift 3,CNC Lathe 1,Valve Body,450,110,203,170.0
+2026-09-18,Shift 3,CNC Milling 1,Valve Body,450,110,203,214.0
+2026-07-28,Shift 2,Press 1,Flange,450,70,320,270.0
+2026-09-02,Shift 2,Press 1,Valve Body,450,110,203,224.0
+25/08/2026,Shift 2,Press 1, Bracket,450,55,407,407.0
+2026-09-12,Shift 3,CNC Milling 1,Flange,450,70,320,275.0
+2026-05-05,Shift 3,VMC 1,Valve Body,450,110,203,191.0
+30/05/2026,Shift 3,VMC 1,Valve Body,450,110,203,212.0
+2026-04-01,Shift 2,VMC 1,Valve Body,450,110,203,188.0
+2026-09-25,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,289.0
+2026-05-06,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,230.0
+2026-08-08,Shift 3,VMC 1,Valve Body,450,110,203,204.0
+2026-07-07,Shift 3,CNC Lathe 1,Valve Body,450,110,203,213.0
+2026-09-24,Shift 1,CNC Lathe 2,Gear-Housing,450,90,249,200.0
+2026-07-21,Shift 2,VMC 1,Shaft,450,40,560,551.0
+2026-07-29,Shift 2,CNC Lathe 1,Shaft,450,40,560,577.0
+2026-04-09,Shift 3,VMC 1,Flange,450,70,320,320.0
+2026-07-03,Shift 3,VMC 1,Flange,450,70,320,306.0
+2026-07-03,Shift 3,CNC Lathe 1,Shaft,450,40,560,517.0
+27/08/2026,Shift 1,CNC Lathe 1,Flange,450,70,320,325.0
+2026-07-18,Shift 3,CNC Lathe 1,Shaft,450,40,560,356.0
+2026-08-07,Shift 2,Press 1,Flange,450,70,320,289.0
+2026-05-04,Shift 3,CNC Lathe 2,Bracket,450,55,407,332.0
+2026-07-15,Shift 1,CNC Lathe 1,Shaft,450,40,560,587.0
+2026-08-24,Shift 1,CNC-Milling-1,Gear Housing,450,90,249,294.0
+2026-06-03,Shift 2,CNC Lathe 1,Valve Body,450,110,203,218.0
+2026-09-03,Shift 1,Press 1,Valve Body,450,110,203,152.0
+2026-05-07,Shift 1,CNC Milling 1,Flange,450,70,320,338.0
+2026-06-05,Shift 2,Assembly Line 1,Bracket,450,55,407,391.0
+2026-04-24,Shift 2,VMC 1,Gear Housing,450,90,249,273.0
+2026-06-30,Shift 3,Press 1,Bracket,450,55,407,388.0
+2026-07-25,Shift 1,Press 1,VALVE BODY ,450,110,203,203.0
+2026-05-20,Shift 3,CNC Lathe 1,Bracket,450,55,407,310.0
+11/09/2026,Shift 1,VMC 1,Bracket,450,55,407,373.0
+2026-05-22,Shift 2,cnc lathe 2,Flange,450,70,320,322.0
+27/05/2026,Shift 3,Press 1,Gear Housing,450,90,249,186.0
+2026-05-27,Shift 3,CNC Lathe 1,Flange,450,70,320,344.0
+2026-04-15,Shift 2,Press 1,Valve Body,450,110,203,215.0
+2026-04-11,Shift 1,CNC Lathe 2,Bracket,450,55,407,373.0
+2026-06-01,Shift 3,CNC Lathe 1,Flange,450,70,320,298.0
+2026-06-17,Shift 2,CNC Milling 1,Shaft,450,40,560,343.0
+2026-07-24,Shift 2,CNC Lathe 1,Shaft,450,40,560,545.0
+2026-05-08,Shift 3,VMC 1,Gear Housing,450,90,249,222.0
+01/05/2026,Shift 2,VMC 1,Valve Body,450,110,203,203.0
+2026-09-09,Shift 2,Assembly Line 1,Gear Housing,450,90,249,252.0
+15/08/2026,Shift 3,Assembly Line 1,Flange,450,70,320,209.0
+2026-05-21,Shift 2,VMC 1,Valve Body,450,110,203,178.0
+2026-08-08,Shift 3,CNC Milling 1,Flange,450,70,320,327.0
+2026-06-02,Shift 1,Press 1,Bracket,450,55,407,429.0
+2026-06-29,Shift 2,Press 1,Valve Body,450,110,203,202.0
+2026-04-23,Shift 3,Press 1,Flange,450,70,320,311.0
+2026-09-15,Shift 2,VMC 1,Bracket,450,55,407,390.0
+2026-04-15,Shift 2,CNC Lathe 1,Shaft,450,40,560,603.0
+2026-04-23,Shift 1,CNC Milling 1,Valve Body,450,110,203,209.0
+22/06/2026,Shift 1, VMC 1,Shaft,450,40,560,590.0
+04/07/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,349.0
+23/06/2026,Shift 1,Assembly Line 1,Flange,450,70,320,331.0
+2026-07-06,Shift 3,CNC Lathe 2,Valve Body,450,110,203,170.0
+2026-08-10,Shift 1,Press 1,Shaft,450,40,560,575.0
+17/09/2026,Shift 1,VMC 1,Gear Housing,450,90,249,211.0
+20/07/2026,Shift 2,CNC Milling 1,FLANGE ,450,70,320,268.0
+2026-05-25,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,207.0
+2026-05-20,Shift 1,cnc milling 1,Bracket,450,55,407,293.0
+2026-06-24,Shift 2,CNC Lathe 1,Shaft,450,40,560,508.0
+2026-05-02,Shift 1,CNC Milling 1,Flange,450,70,320,312.0
+2026-07-17,Shift 2,CNC Lathe 1,Flange,450,70,320,349.0
+2026-07-20,Shift 1,CNC Lathe 2,Bracket,450,55,407,307.0
+2026-04-18,Shift 1,VMC 1,Shaft,450,40,560,532.0
+2026-07-04,Shift 2,VMC 1,Flange,450,70,320,352.0
+2026-07-08,Shift 1,VMC 1,Bracket,450,55,407,393.0
+2026-05-16,Shift 3,Press 1,Bracket,450,55,407,396.0
+2026-04-22,Shift 3,CNC Lathe 1,Flange,450,70,320,230.0
+2026-06-10,Shift 2,Assembly Line 1,Bracket,450,55,407,405.0
+2026-06-25,Shift 1,CNC Lathe 2,Bracket,450,55,407,382.0
+2026-08-14,Shift 3,Assembly Line 1,Gear Housing,450,90,249,250.0
+2026-05-07,Shift 2,VMC 1,Shaft,450,40,560,582.0
+07/07/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,219.0
+06/07/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,240.0
+2026-06-10,Shift 1,Assembly Line 1,Shaft,450,40,560,646.0
+2026-08-26,Shift 1,Assembly Line 1,Gear Housing,450,90,249,262.0
+2026-04-08,Shift 1,VMC 1,Shaft,450,40,560,501.0
+2026-04-22,Shift 3,Press 1,Gear Housing,450,90,249,225.0
+2026-04-11,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,224.0
+2026-04-02,Shift 3,VMC 1,Bracket,450,55,407,384.0
+2026-04-11,Shift 2,CNC Milling 1,Flange,450,70,320,275.0
+2026-05-01,Shift 2,CNC Milling 1,Flange,450,70,320,351.0
+2026-05-26,Shift 1,CNC Milling 1,Gear Housing,450,90,249,268.0
+2026-06-24,Shift 3,VMC 1,Valve Body,450,110,203,194.0
+2026-09-10,Shift 1,CNC Lathe 2,Flange,450,70,320,344.0
+2026-08-20,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,281.0
+2026-05-21,Shift 3,Assembly Line 1,Gear Housing,450,90,249,241.0
+2026-05-11,Shift 3,CNC Milling 1,Valve Body,450,110,203,164.0
+2026-08-26,Shift 3,Assembly Line 1,Valve Body,450,110,203,185.0
+2026-06-29,Shift 2,Press 1,Valve Body,450,110,203,202.0
+2026-04-09,Shift 1,CNC Milling 1,Shaft,450,40,560,599.0
+2026-06-16,Shift 2,VMC 1,Shaft,450,40,560,521.0
+2026-06-03,Shift 2,CNC Lathe 2,Shaft,450,40,560,500.0
+2026-05-30,Shift 2,CNC Lathe 1,SHAFT ,450,40,560,580.0
+2026-08-19,Shift 3,CNC Milling 1,Valve-Body,450,110,203,146.0
+2026-04-28,Shift 2,CNC Milling 1,Shaft,450,40,560,550.0
+14/09/2026,Shift 3,Assembly Line 1,Flange,450,70,320,315.0
+2026-04-23,Shift 2,CNC Lathe 1,Flange,450,70,320,286.0
+2026-04-01,Shift 2,CNC Milling 1,Flange,450,70,320,277.0
+2026-07-21,Shift 2,CNC Lathe 2,Flange,450,70,320,350.0
+2026-08-31,Shift 2,Press 1,Gear Housing,450,90,249,260.0
+2026-07-30,Shift 1,CNC Lathe 2,Bracket,450,55,407,427.0
+2026-07-09,Shift 1,CNC Lathe 2,Shaft,450,40,560,613.0
+06/04/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,416.0
+2026-08-06,Shift 1,CNC Lathe 2,Flange,450,70,320,331.0
+2026-09-19,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,284.0
+2026-05-07,Shift 3,CNC Lathe 1,Flange,450,70,320,363.0
+30/06/2026,Shift 2,Assembly Line 1,Bracket,450,55,407,361.0
+2026-09-12,Shift 2,Assembly Line 1,Shaft,450,40,560,557.0
+2026-09-16,Shift 2,CNC Milling 1,Bracket,450,55,407,417.0
+2026-09-05,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,205.0
+2026-06-11,Shift 3,CNC Milling 1,Shaft,450,40,560,498.0
+2026-07-04,Shift 2,Assembly Line 1,Shaft,450,40,560,609.0
+2026-08-10,Shift 3,CNC Milling 1,Shaft,450,40,560,470.0
+2026-07-08,Shift 3,Press 1,Valve Body,450,110,203,191.0
+2026-08-04,Shift 1,CNC Milling 1,Gear Housing,450,90,249,214.0
+2026-05-14,Shift 1,CNC Lathe 1,Flange,450,70,320,328.0
+2026-08-12,Shift 2,CNC Milling 1,Bracket,450,55,407,416.0
+12/05/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,211.0
+2026-07-01,Shift 1,CNC Milling 1,Flange,450,70,320,321.0
+2026-09-03,Shift 1,VMC 1,Flange,450,70,320,299.0
+24/08/2026,Shift 3,CNC Lathe 2,Flange,450,70,320,328.0
+15/06/2026,Shift 3,VMC 1,Shaft,450,40,560,568.0
+11/04/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,243.0
+2026-08-05,Shift 1,Assembly Line 1,Bracket,450,55,407,316.0
+27/06/2026,Shift 3,CNC Lathe 1,Valve Body,450,110,203,219.0
+2026-08-20,Shift 3,CNC Milling 1,Shaft,450,40,560,563.0
+17/08/2026,Shift 1,Press 1,Gear Housing,450,90,249,255.0
+07/08/2026,Shift 1,CNC Milling 1,Shaft,450,40,560,460.0
+2026-07-23,Shift 3,CNC Milling 1,Gear Housing,450,90,249,246.0
+2026-08-14,Shift 3,Press 1,Bracket,450,55,407,373.0
+2026-04-29,Shift 2,CNC Lathe 1,Valve Body,450,110,203,166.0
+2026-07-03,Shift 2,CNC Lathe 2,Shaft,450,40,560,570.0
+2026-05-20,Shift 2,Press 1,Valve Body,450,110,203,203.0
+17/06/2026,Shift 1,Press 1,Bracket,450,55,407,441.0
+2026-04-08,Shift 1,Press 1,Bracket,450,55,407,385.0
+2026-06-03,Shift 3,VMC-1,Flange,450,70,320,263.0
+2026-04-08,Shift 2,Press 1,Gear Housing,450,90,249,234.0
+2026-09-07,Shift 1,VMC 1,Gear Housing,450,90,249,272.0
+2026-05-18,Shift 3,VMC 1,Gear Housing,450,90,249,248.0
+24/08/2026,Shift 3,VMC 1,Shaft,450,40,560,494.0
+26/06/2026,Shift 1,VMC 1,Valve Body,450,110,203,192.0
+2026-05-04,Shift 2,CNC Milling 1,Bracket,450,55,407,-333.0
+2026-06-24,Shift 1,CNC Milling 1,BRACKET ,450,55,407,368.0
+2026-06-17,Shift 1,CNC Lathe 1,gear housing,450,90,249,243.0
+2026-09-11,Shift 2,Assembly Line 1,Valve Body,450,110,203,207.0
+2026-04-17,Shift 1,VMC 1,Valve Body,450,110,203,144.0
+2026-05-23,Shift 2,CNC Lathe 1,Flange,450,70,320,324.0
+2026-04-22,Shift 2,VMC 1,Shaft,450,40,560,489.0
+2026-09-03,Shift 3,CNC Milling 1,Valve Body,450,110,203,189.0
+22/07/2026,Shift 3,CNC Lathe 2,Shaft,450,40,560,570.0
+2026-07-28,Shift 2,Assembly Line 1,Valve Body,450,110,203,223.0
+2026-05-09,Shift 1,CNC Milling 1,Shaft,450,40,560,489.0
+2026-09-15,Shift 2,CNC Lathe 1,Flange,450,70,320,313.0
+2026-06-11,Shift 1,Press 1,Shaft,450,40,560,482.0
+04/08/2026,Shift 2,VMC 1,Valve Body,450,110,203,154.0
+2026-08-10,Shift 1,VMC 1,Valve Body,450,110,203,235.0
+2026-08-03,Shift 1,CNC Lathe 2,Shaft,450,40,560,596.0
+2026-09-23,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,249.0
+01/08/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,253.0
+2026-05-25,Shift 2,VMC 1,Flange,450,70,320,322.0
+2026-07-17,Shift 3,Assembly Line 1,Valve Body,450,110,203,220.0
+2026-07-08,Shift 3,CNC Lathe 2,Bracket,450,55,407,410.0
+2026-08-25,Shift 3,Assembly Line 1,Flange,450,70,320,313.0
+02/05/2026,Shift 1,CNC Lathe 1,Bracket,450,55,407,408.0
+2026-07-28,Shift 2,CNC Milling 1,Bracket,450,55,407,388.0
+2026-05-19,Shift 3,VMC 1,Flange,450,70,320,355.0
+29/04/2026,Shift 3, CNC Milling 1,Gear Housing,450,90,249,256.0
+2026-08-26,Shift 3,cnc lathe 2,Shaft,450,40,560,595.0
+10/09/2026,Shift 2,Assembly Line 1,Flange,450,70,320,375.0
+2026-09-25,Shift 3,VMC 1,Gear Housing,450,90,249,228.0
+2026-04-20,Shift 1,VMC 1,Gear Housing,450,90,249,
+2026-08-26,Shift 2,Press 1,Gear Housing,450,90,249,269.0
+10/07/2026,Shift 1,CNC Lathe 1,Shaft,450,40,560,635.0
+2026-04-02,Shift 3,Assembly Line 1,Flange,450,70,320,308.0
+2026-09-03,Shift 1,Assembly Line 1,Shaft,450,40,560,532.0
+2026-07-17,Shift 2,CNC Lathe 2,Valve Body,450,110,203,213.0
+2026-04-11,Shift 2,VMC 1,Valve Body,450,110,203,219.0
+2026-09-02,Shift 1,CNC Milling 1,Bracket,450,55,407,438.0
+2026-09-05,Shift 1,VMC 1 ,Shaft,450,40,560,654.0
+2026-07-02,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,267.0
+2026-05-27,Shift 3,CNC Lathe 2,Valve Body,450,110,203,217.0
+25/06/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,213.0
+2026-05-26,Shift 2,CNC Lathe 1,Bracket,450,55,407,363.0
+2026-06-29,Shift 1,CNC Lathe 1,Valve Body,450,110,203,172.0
+2026-04-28,Shift 3,CNC Lathe 1,Valve Body,450,110,203,162.0
+2026-04-20,Shift 1,Press 1,Flange,450,70,320,224.0
+2026-07-02,Shift 3,CNC Milling 1,Bracket,450,55,407,193.0
+2026-06-09,Shift 3,VMC 1,Valve Body,450,110,203,133.0
+2026-09-10,Shift 2,CNC Lathe 1,Flange,450,70,320,327.0
+2026-08-26,Shift 2,CNC Lathe 1,Flange,450,70,320,236.0
+2026-04-25,Shift 3,Press 1,Shaft,450,40,560,311.0
+2026-08-19,Shift 1,CNC Lathe 2,Bracket,450,55,407,429.0
+2026-05-29,Shift 1,CNC Milling 1,Shaft,450,40,560,422.0
+2026-08-15,Shift 3,CNC Lathe 2,Valve Body,450,110,203,160.0
+2026-05-08,Shift 3,CNC Lathe 1,Valve Body,450,110,203,167.0
+2026-05-09,Shift 3,CNC Milling 1,Gear Housing,450,90,249,232.0
+2026-06-27,Shift 3,CNC Lathe 2,Shaft,450,40,560,556.0
+2026-09-04,Shift 3,Assembly Line 1,Flange,450,70,320,306.0
+2026-07-25,Shift 2,Assembly Line 1,Bracket,450,55,407,433.0
+2026-04-16,Shift 2,Press 1,Shaft,450,40,560,470.0
+2026-06-22,Shift 3,Press 1,Flange,450,70,320,309.0
+2026-09-11,Shift 2,VMC 1,Gear Housing,450,90,249,242.0
+19/05/2026,Shift 1,Assembly Line 1,Flange,450,70,320,335.0
+2026-07-13,Shift 3,VMC 1,Flange,450,70,320,310.0
+2026-06-01,Shift 1,VMC 1,Valve Body,450,110,203,224.0
+2026-09-24,Shift 3,Assembly Line 1,Flange,450,70,320,366.0
+2026-08-07,Shift 1,Assembly-Line-1,Flange,450,70,320,336.0
+11/04/2026,Shift 2,Press 1,Shaft,450,40,560,508.0
+2026-07-06,Shift 1,CNC Lathe 1,Bracket,450,55,407,433.0
+2026-05-20,Shift 2,CNC Milling 1,Gear Housing,450,90,249,186.0
+2026-05-06,Shift 2,Assembly Line 1,Bracket,450,55,407,359.0
+2026-07-18,Shift 2,CNC Lathe 1,Valve Body,450,110,203,202.0
+11/05/2026,Shift 2,cnc milling 1,Flange,450,70,320,323.0
+2026-09-23,Shift 3,Assembly Line 1,Gear Housing,450,90,249,225.0
+2026-06-25,Shift 1,CNC Lathe 1, Shaft,450,40,560,549.0
+03/09/2026,Shift 2,Assembly Line 1,Bracket,450,55,407,409.0
+2026-09-25,Shift 3,CNC Lathe 1,Valve Body,450,110,203,197.0
+2026-04-14,Shift 2,CNC Lathe 1,Valve Body,450,110,203,186.0
+2026-07-28,Shift 2,VMC 1,Gear Housing,450,90,249,263.0
+2026-09-08,Shift 3,Assembly Line 1,Gear Housing,450,90,249,252.0
+2026-08-13,Shift 2,CNC Lathe 2,Bracket,450,55,407,427.0
+2026-06-10,Shift 2,CNC LATHE 1 ,Bracket,450,55,407,481.0
+2026-04-06,Shift 2,Assembly Line 1,Bracket,450,55,407,456.0
+2026-06-04,Shift 1,VMC 1,Gear Housing,450,90,249,273.0
+2026-06-12,Shift 2,Assembly Line 1,Flange,450,70,320,331.0
+2026-08-18,Shift 2,CNC Lathe 1,shaft,450,40,560,526.0
+2026-08-28,Shift 3,VMC 1,Valve Body,450,110,203,203.0
+2026-07-23,Shift 3,CNC Lathe 1,Shaft,450,40,560,547.0
+2026-08-03,Shift 3,CNC Lathe 1,Bracket,450,55,407,342.0
+2026-09-26,Shift 1,Assembly Line 1,Flange,450,70,320,333.0
+2026-07-10,Shift 2,CNC Lathe 1,Bracket,450,55,407,394.0
+03/07/2026,Shift 2,CNC Lathe 1,Valve Body,450,110,203,208.0
+2026-07-09,Shift 3,CNC Lathe 1,Bracket,450,55,407,407.0
+2026-06-22,Shift 2,VMC 1,Bracket,450,55,407,433.0
+2026-09-10,Shift 2,CNC Lathe 2,Valve Body,450,110,203,154.0
+2026-05-05,Shift 2,VMC 1,Flange,450,70,320,319.0
+2026-04-18,Shift 1,Assembly Line 1,GEAR HOUSING ,450,90,249,118.0
+2026-06-17,Shift 2,Assembly Line 1,Flange,450,70,320,324.0
+29/07/2026,Shift 3,VMC 1,Valve Body,450,110,203,201.0
+2026-09-14,Shift 1,Assembly Line 1,Bracket,450,55,407,431.0
+2026-09-21,Shift 1,CNC Milling 1,Shaft,450,40,560,394.0
+2026-07-31,Shift 1, VMC 1,Valve Body,450,110,203,224.0
+2026-08-25,Shift 3,VMC 1,Bracket,450,55,407,381.0
+2026-06-09,Shift 1,CNC Lathe 2,Shaft,450,40,560,583.0
+2026-07-31,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,255.0
+31/07/2026,Shift 1,Press 1,Shaft,450,40,560,568.0
+2026-07-23,Shift 1,CNC Lathe 2,Valve Body,450,110,203,209.0
+2026-04-30,Shift 3,Assembly Line 1,Bracket,450,55,407,429.0
+03/06/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,214.0
+2026-08-20,Shift 2,VMC 1,Shaft,450,40,560,551.0
+2026-09-11,Shift 1,Press 1,Gear Housing,450,90,249,259.0
+2026-07-28,Shift 3,CNC Milling 1,Gear Housing,450,90,249,229.0
+2026-09-22,Shift 1,CNC LATHE 1 ,Valve Body,450,110,203,216.0
+2026-04-07,Shift 2,VMC 1,Shaft,450,40,560,539.0
+2026-04-25,Shift 1,Press 1,Flange,450,70,320,250.0
+2026-07-20,Shift 1,Assembly Line 1,Shaft,450,40,560,500.0
+2026-05-05,Shift 3,Assembly Line 1,Bracket,450,55,407,395.0
+2026-07-15,Shift 2,CNC Lathe 1,Bracket,450,55,407,431.0
+2026-04-28,Shift 3,Assembly Line 1,Valve Body,450,110,203,173.0
+2026-07-23,Shift 2,CNC Milling 1,Bracket,450,55,407,347.0
+2026-05-05,Shift 2,CNC Lathe 1,Shaft,450,40,560,604.0
+2026-05-16,Shift 1,VMC 1,Flange,450,70,320,232.0
+2026-06-16,Shift 1,CNC-Lathe-2,Gear Housing,450,90,249,274.0
+2026-08-24,Shift 2,CNC Lathe 1,Bracket,450,55,407,363.0
+22/08/2026,Shift 2,CNC Lathe 2,Shaft,450,40,560,530.0
+2026-04-14,Shift 1,CNC Lathe 2,Valve Body,450,110,203,169.0
+2026-04-18,Shift 2,Assembly Line 1,Flange,450,70,320,280.0
+2026-05-11,Shift 1,CNC Lathe 2,Bracket,450,55,407,435.0
+27/08/2026,Shift 2,VMC 1,Gear-Housing,450,90,249,209.0
+2026-08-03,Shift 3,VMC 1,Valve Body,450,110,203,185.0
+02/04/2026,Shift 3,CNC Lathe 1,Flange,450,70,320,320.0
+2026-04-03,Shift 2,CNC MILLING 1 ,Shaft,450,40,560,584.0
+13/06/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,263.0
+2026-05-26,Shift 3,CNC Lathe 2,Flange,450,70,320,235.0
+2026-04-01,Shift 2,CNC Lathe 1,Bracket,450,55,407,419.0
+2026-04-29,Shift 1,Assembly Line 1,Flange,450,70,320,343.0
+2026-05-26,Shift 3,VMC 1,Shaft,450,40,560,519.0
+2026-08-31,Shift 2,Assembly Line 1,Flange,450,70,320,294.0
+2026-04-28,Shift 3,VMC 1,Gear Housing,450,90,249,254.0
+2026-04-28,Shift 3,CNC Lathe 2,Shaft,450,40,560,552.0
+2026-04-04,Shift 2,Assembly Line 1,Valve Body,450,110,203,192.0
+2026-08-07,Shift 1,Press 1,Gear Housing,450,90,249,268.0
+2026-05-14,Shift 1,Press 1,Gear Housing,450,90,249,261.0
+2026-05-23,Shift 3,CNC Lathe 1,Valve Body,450,110,203,202.0
+2026-07-18,Shift 1,VMC 1,Bracket,450,55,407,266.0
+2026-08-05,Shift 2,CNC Lathe 2,Flange,450,70,320,348.0
+17/09/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,232.0
+2026-06-01,Shift 3,Assembly Line 1,Flange,450,70,320,303.0
+2026-09-26,Shift 2,Assembly Line 1,Valve Body,450,110,203,204.0
+2026-08-24,Shift 3,CNC Lathe 1,GEAR HOUSING ,450,90,249,261.0
+2026-07-13,Shift 3,Press 1,Valve Body,450,110,203,206.0
+18/09/2026,Shift 1,Press 1,Valve Body,450,110,203,222.0
+2026-04-06,Shift 2,CNC Lathe 1,Bracket,450,55,407,341.0
+2026-05-30,Shift 3,Assembly Line 1,Bracket,450,55,407,260.0
+2026-09-08,Shift 2,CNC Milling 1,Flange,450,70,320,240.0
+2026-09-12,Shift 3,CNC Lathe 1,Bracket,450,55,407,408.0
+20/07/2026,Shift 3,Assembly Line 1,Gear Housing,450,90,249,257.0
+2026-05-15,Shift 3,Assembly Line 1,Bracket,450,55,407,322.0
+2026-06-19,Shift 2,Assembly Line 1,Shaft,450,40,560,530.0
+2026-08-29,Shift 2,VMC 1,Valve Body,450,110,203,212.0
+2026-07-23,Shift 2,Press 1,Flange,450,70,320,325.0
+2026-06-24,Shift 3,Press 1, Shaft,450,40,560,537.0
+2026-08-22,Shift 2,Press 1,Flange,450,70,320,271.0
+2026-05-15,Shift 3,Press 1,Shaft,450,40,560,560.0
+2026-04-28,Shift 3,Assembly Line 1,Valve Body,450,110,203,173.0
+2026-04-02,Shift 2,Assembly Line 1,Gear Housing,450,90,249,278.0
+2026-05-14,Shift 2,CNC Lathe 1,Valve Body,450,110,203,176.0
+2026-09-18,Shift 1,CNC Milling 1,Gear Housing,450,90,249,237.0
+2026-06-01,Shift 3,VMC 1,Bracket,450,55,407,340.0
+2026-09-21,Shift 3,Assembly Line 1,Shaft,450,40,560,536.0
+2026-08-19,Shift 1,Press 1,Valve Body,450,110,203,189.0
+2026-08-12,Shift 3,CNC Lathe 1,Shaft,450,40,560,572.0
+2026-08-19,Shift 1,CNC Milling 1,GEAR HOUSING ,450,90,249,
+24/04/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,220.0
+2026-09-19,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,230.0
+2026-04-20,Shift 1,Assembly Line 1,Valve Body,450,110,203,207.0
+2026-09-02,Shift 1,CNC Lathe 2,SHAFT ,450,40,560,578.0
+2026-05-30,Shift 2,VMC 1,Flange,450,70,320,316.0
+2026-08-24,Shift 3,Assembly Line 1,Gear Housing,450,90,249,204.0
+22/05/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,311.0
+2026-07-22,Shift 3,CNC Milling 1,Bracket,450,55,407,416.0
+25/09/2026,Shift 1,Press 1,Bracket,450,55,407,438.0
+2026-07-09,Shift 2,Press 1,Valve Body,450,110,203,193.0
+2026-04-18,Shift 2,Press 1,Gear Housing,450,90,249,259.0
+2026-06-08,Shift 2,Press 1,Flange,450,70,320,303.0
+2026-04-03,Shift 3,Press 1,Flange,450,70,320,
+2026-04-24,Shift 3,CNC Milling 1,Gear Housing,450,90,249,228.0
+2026-04-28,Shift 1,CNC Lathe 2,Flange,450,70,320,345.0
+2026-04-16,Shift 3,CNC Lathe 1,gear housing,450,90,249,217.0
+2026-05-25,Shift 1,CNC Lathe 2,Shaft,450,40,560,551.0
+2026-04-20,Shift 2,Assembly Line 1,Shaft,450,40,560,
+2026-08-12,Shift 2,VMC 1,Gear Housing,450,90,249,200.0
+2026-08-22,Shift 1,Assembly Line 1,Flange,450,70,320,350.0
+2026-05-16,Shift 2,CNC Lathe 1,Bracket,450,55,407,437.0
+03/08/2026,Shift 2,CNC Lathe 1,Shaft,450,40,560,583.0
+2026-08-25,Shift 2,Assembly Line 1,Gear Housing,450,90,249,233.0
+2026-09-14,Shift 2,CNC Milling 1,Valve Body,450,110,203,166.0
+07/05/2026,Shift 3,Assembly Line 1,Flange,450,70,320,329.0
+09/06/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,251.0
+2026-07-07,Shift 3,CNC-Lathe-2,Shaft,450,40,560,516.0
+2026-07-04,Shift 3,VMC 1,Valve Body,450,110,203,205.0
+2026-05-02,Shift 1,Assembly Line 1,Bracket,450,55,407,427.0
+2026-09-01,Shift 1,CNC Lathe 2,Valve Body,450,110,203,196.0
+2026-06-18,Shift 1,CNC Milling 1,Shaft,450,40,560,574.0
+2026-05-30,Shift 1,CNC Milling 1,Bracket,450,55,407,435.0
+2026-06-27,Shift 1,Assembly Line 1,Gear Housing,450,90,249,280.0
+2026-07-31,Shift 1,Assembly Line 1,Bracket,450,55,407,409.0
+2026-04-01,Shift 1,CNC Lathe 1,Shaft,450,40,560,539.0
+2026-05-29,Shift 1,Assembly Line 1,Flange,450,70,320,356.0
+2026-06-17,Shift 1,Assembly Line 1,Gear Housing,450,90,249,219.0
+06/06/2026,Shift 2,VMC 1,Shaft,450,40,560,588.0
+2026-05-06,Shift 1,CNC Lathe 2,Bracket,450,55,407,423.0
+2026-08-17,Shift 3,CNC Milling 1,Gear Housing,450,90,249,212.0
+23/09/2026,Shift 1,Press 1,Valve Body,450,110,203,219.0
+2026-05-18,Shift 2,CNC Lathe 2,Valve Body,450,110,203,202.0
+2026-09-03,Shift 2,VMC 1,Valve Body,450,110,203,193.0
+2026-04-07,Shift 1,CNC Milling 1,Flange,450,70,320,295.0
+2026-05-19,Shift 2,VMC 1,Gear Housing,450,90,249,282.0
+2026-04-03,Shift 1,Assembly Line 1,Gear Housing,450,90,249,241.0
+2026-06-04,Shift 2,CNC Lathe 2,Bracket,450,55,407,428.0
+2026-06-23,Shift 1,Press 1,Gear Housing,450,90,249,276.0
+04/06/2026,Shift 3,VMC 1,Valve Body,450,110,203,161.0
+2026-05-01,Shift 3,Press 1,Bracket,450,55,407,256.0
+28/08/2026,Shift 2,CNC Lathe 2,Bracket,450,55,407,402.0
+2026-06-04,Shift 2,Press 1,Valve Body,450,110,203,197.0
+03/08/2026,Shift 1,CNC Milling 1,Bracket,450,55,407,306.0
+2026-07-31,Shift 3,Press 1,Gear Housing,450,90,249,217.0
+06/06/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,384.0
+2026-08-29,Shift 1,Press 1,Valve Body,450,110,203,208.0
+2026-06-15,Shift 2,Press 1,Shaft,450,40,560,577.0
+2026-06-11,Shift 3,VMC 1,Bracket,450,55,407,371.0
+2026-04-07,Shift 1,cnc lathe 1,Bracket,450,55,407,395.0
+2026-07-27,Shift 3,Press 1,Flange,450,70,320,275.0
+2026-08-08,Shift 3,Assembly Line 1,Bracket,450,55,407,424.0
+15/07/2026,Shift 3,Press 1,Bracket,450,55,407,397.0
+2026-09-25,Shift 2,CNC Lathe 2,Valve Body,450,110,203,232.0
+2026-04-29,Shift 3,Assembly Line 1,Shaft,450,40,560,523.0
+29/07/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,406.0
+26/06/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,512.0
+18/05/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,276.0
+2026-06-12,Shift 2,CNC Milling 1,Shaft,450,40,560,500.0
+2026-05-28,Shift 1,CNC Milling 1,Valve Body,450,110,203,179.0
+2026-04-08,Shift 2,CNC Lathe 2,Valve Body,450,110,203,224.0
+2026-09-02,Shift 3,Press 1,Shaft,450,40,560,526.0
+2026-08-05,Shift 3,CNC Lathe 2,Valve Body,450,110,203,225.0
+21/08/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,207.0
+2026-06-09,Shift 2,Press 1,Valve Body,450,110,203,212.0
+2026-09-26,Shift 1,VMC 1,Bracket,450,55,407,380.0
+2026-06-03,Shift 2,Press 1,Flange,450,70,320,248.0
+2026-08-21,Shift 3,CNC Milling 1,Bracket,450,55,407,438.0
+2026-06-05,Shift 2,VMC 1,Valve Body,450,110,203,199.0
+09/09/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,459.0
+2026-05-04,Shift 1,VMC 1,Bracket,450,55,407,395.0
+2026-04-28,Shift 2,Press 1,Gear Housing,450,90,249,246.0
+2026-07-31,Shift 2,CNC Lathe 2,Flange,450,70,320,348.0
+11/06/2026,Shift 1,CNC Milling 1,Flange,450,70,320,307.0
+2026-06-01,Shift 2,Assembly Line 1,Gear Housing,450,90,249,257.0
+2026-07-17,Shift 3,VMC 1,Gear Housing,450,90,249,238.0
+2026-09-16,Shift 2,CNC Lathe 1,Valve Body,450,110,203,210.0
+05/05/2026,Shift 3,CNC-Lathe-2,Gear Housing,450,90,249,265.0
+2026-04-07,Shift 3,Press 1,Gear Housing,450,90,249,259.0
+2026-05-14,Shift 3,Assembly Line 1,Shaft,450,40,560,633.0
+2026-07-02,Shift 2,Assembly Line 1,Flange,450,70,320,307.0
+22/04/2026,Shift 1,Press 1,Shaft,450,40,560,524.0
+2026-05-11,Shift 3,CNC Lathe 2,Flange,450,70,320,325.0
+2026-09-14,Shift 2,Press 1,Bracket,450,55,407,442.0
+2026-05-19,Shift 2,CNC Lathe 1,Valve Body,450,110,203,170.0
+2026-04-20,Shift 1,CNC Lathe 1,Valve Body,450,110,203,205.0
+2026-04-13,Shift 2,CNC Lathe 1,Flange,450,70,320,346.0
+2026-08-15,Shift 3,CNC Lathe 1,Flange,450,70,320,304.0
+01/08/2026,Shift 3,VMC 1,Gear Housing,450,90,249,206.0
+2026-04-16,Shift 1,CNC Lathe 2,Bracket,450,55,407,388.0
+2026-05-01,Shift 3,VMC 1,Shaft,450,40,560,560.0
+2026-05-16,Shift 3,CNC Milling 1,Valve Body,450,110,203,159.0
+04/09/2026,Shift 1,Press 1,Shaft,450,40,560,648.0
+2026-04-15,Shift 1,CNC Milling 1,Bracket,450,55,407,270.0
+2026-08-08,Shift 1,Press 1,Flange,450,70,320,302.0
+2026-07-01,Shift 3,CNC Milling 1,Shaft,450,40,560,527.0
+2026-07-24,Shift 1,CNC Lathe 1,Valve Body,450,110,203,181.0
+2026-04-22,Shift 2,CNC Lathe 2,Flange,450,70,320,345.0
+2026-07-02,Shift 1,VMC 1,Shaft,450,40,560,574.0
+13/05/2026,Shift 1,Press 1,Bracket,450,55,407,
+2026-05-01,Shift 2,CNC Lathe 1,Bracket,450,55,407,441.0
+2026-05-21,Shift 1,VMC 1,Flange,450,70,320,283.0
+2026-07-02,Shift 1,Assembly Line 1,Gear Housing,450,90,249,236.0
+30/07/2026,Shift 1,Press 1,Valve Body,450,110,203,224.0
+2026-07-02,Shift 2,Press 1,Gear Housing,450,90,249,219.0
+2026-09-08,Shift 3,Press 1,Bracket,450,55,407,372.0
+2026-09-18,Shift 3,CNC Lathe 2,Flange,450,70,320,289.0
+2026-09-12,Shift 2,CNC Lathe 2,Bracket,450,55,407,399.0
+2026-04-17,Shift 2,CNC Milling 1,Valve Body,450,110,203,168.0
+2026-06-15,Shift 1,CNC Lathe 2,Bracket,450,55,407,398.0
+15/09/2026,Shift 3,VMC 1,Gear Housing,450,90,249,263.0
+2026-08-19,Shift 3,VMC 1,Shaft,450,40,560,486.0
+2026-05-16,Shift 1,CNC Milling 1,Gear Housing,450,90,249,180.0
+2026-08-31,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,253.0
+2026-05-13,Shift 2,Press 1,Gear Housing,450,90,249,241.0
+2026-09-17,Shift 2,Press 1, Valve Body,450,110,203,
+2026-05-30,Shift 2,Assembly Line 1,Shaft,450,40,560,592.0
+2026-08-14,Shift 3,CNC Lathe 2,Flange,450,70,320,285.0
+2026-04-07,Shift 3,CNC Milling 1,Shaft,450,40,560,563.0
+2026-08-21,Shift 1,CNC Lathe 2,Flange,450,70,320,265.0
+2026-09-05,Shift 3,CNC Lathe 2,Shaft,450,40,560,586.0
+2026-06-12,Shift 3,CNC Lathe 1,Valve Body,450,110,203,192.0
+2026-04-21,Shift 2,VMC 1,Valve Body,450,110,203,230.0
+2026-07-20,Shift 1,VMC 1,Flange,450,70,320,338.0
+2026-07-02,Shift 3,Assembly Line 1, Valve Body,450,110,203,199.0
+2026-04-24,Shift 3,CNC Lathe 1,Shaft,450,40,560,538.0
+2026-08-18,Shift 3,Assembly Line 1,Bracket,450,55,407,328.0
+2026-06-16,Shift 2,VMC 1,Shaft,450,40,560,521.0
+2026-06-20,Shift 2,VMC 1,Valve Body,450,110,203,220.0
+2026-08-28,Shift 3,CNC Milling 1,Flange,450,70,320,248.0
+02/09/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,
+2026-06-18,Shift 3,CNC Milling 1,Gear Housing,450,90,249,111.0
+2026-08-24,Shift 1,Press 1,Valve Body,450,110,203,164.0
+2026-04-13,Shift 2,cnc lathe 2,VALVE BODY ,450,110,203,204.0
+2026-09-08,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,266.0
+2026-07-07,Shift 3,CNC Milling 1,Bracket,450,55,407,229.0
+2026-08-25,Shift 1,CNC Lathe 1,Bracket,450,55,407,440.0
+25/08/2026,Shift 2,VMC 1,Shaft,450,40,560,497.0
+2026-04-08,Shift 2,VMC 1,Bracket,450,55,407,357.0
+2026-06-01,Shift 2,Press 1,Bracket,450,55,407,341.0
+2026-04-04,Shift 3,CNC Milling 1, Gear Housing,450,90,249,189.0
+2026-07-03,Shift 2,Assembly Line 1,Valve Body,450,110,203,216.0
+2026-09-16,Shift 1,Assembly Line 1,Flange,450,70,320,320.0
+2026-07-09,Shift 3,CNC Milling 1,Flange,450,70,320,175.0
+14/05/2026,Shift 2,VMC 1,Gear Housing,450,90,249,263.0
+2026-04-09,Shift 2,VMC 1,Gear Housing,450,90,249,274.0
+2026-06-05,Shift 3,CNC Lathe 2,Flange,450,70,320,307.0
+2026-05-11,Shift 1,CNC Lathe 1,Shaft,450,40,560,547.0
+2026-08-07,Shift 3,Assembly Line 1,Shaft,450,40,560,393.0
+2026-08-07,Shift 1,CNC Lathe 1,Flange,450,70,320,328.0
+2026-04-23,Shift 1,Press 1,Bracket,450,55,407,407.0
+03/08/2026,Shift 3,Assembly Line 1,Bracket,450,55,407,400.0
+2026-07-28,Shift 3,VMC 1,Flange,450,70,320,279.0
+2026-04-08,Shift 3,CNC Milling 1,Bracket,450,55,407,344.0
+06/05/2026,Shift 1,CNC Lathe 1,Shaft,450,40,560,594.0
+2026-06-27,Shift 2,CNC Lathe 2,Valve Body,450,110,203,
+2026-05-21,Shift 2,Press 1,Shaft,450,40,560,620.0
+2026-04-14,Shift 1,PRESS 1 ,Gear Housing,450,90,249,243.0
+2026-08-18,Shift 3,Press 1,Shaft,450,40,560,508.0
+2026-05-13,Shift 2,Assembly Line 1,Flange,450,70,320,352.0
+2026-04-01,Shift 3,vmc 1,Shaft,450,40,560,549.0
+06/05/2026,Shift 1,Press 1,Valve Body,450,110,203,180.0
+2026-07-22,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,180.0
+2026-07-10,Shift 2,VMC 1,Valve Body,450,110,203,217.0
+2026-09-19,Shift 2,Press 1,Bracket,450,55,407,276.0
+2026-04-24,Shift 1,VMC 1,Bracket,450,55,407,430.0
+2026-09-18,Shift 2,VMC 1,Valve Body,450,110,203,218.0
+2026-09-03,Shift 1,CNC Lathe 2,Bracket,450,55,407,439.0
+23/07/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,203.0
+2026-07-10,Shift 3,Assembly Line 1,Gear Housing,450,90,249,245.0
+2026-08-17,Shift 3,VMC 1,Flange,450,70,320,252.0
+14/09/2026,Shift 3,VMC 1,Bracket,450,55,407,422.0
+2026-07-20,Shift 3,VMC 1,Shaft,450,40,560,409.0
+2026-04-21,Shift 1,VMC 1,Flange,450,70,320,332.0
+2026-06-02,Shift 3,VMC 1,Gear Housing,450,90,249,244.0
+2026-05-08,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,206.0
+2026-07-20,Shift 1,CNC Milling 1,Gear Housing,450,90,249,200.0
+2026-04-18,Shift 1, Press 1,Bracket,450,55,407,375.0
+18/09/2026,Shift 2,Press 1,Shaft,450,40,560,570.0
+2026-06-02,Shift 1,Assembly Line 1,Gear Housing,450,90,249,258.0
+2026-09-07,Shift 2,CNC Lathe 2,Bracket,450,55,407,368.0
+08/08/2026,Shift 1,CNC Lathe 1,Valve Body,450,110,203,169.0
+2026-05-25,Shift 3,CNC Lathe 1,Bracket,450,55,407,412.0
+2026-07-11,Shift 3,CNC Lathe 1,Flange,450,70,320,290.0
+2026-04-03,Shift 1,VMC 1, Shaft,450,40,560,458.0
+2026-07-21,Shift 1,CNC Milling 1,Flange,450,70,320,346.0
+2026-09-11,Shift 1,CNC Lathe 2,Valve Body,450,110,203,221.0
+2026-09-10,Shift 1,Press 1,Bracket,450,55,407,425.0
+16/05/2026,Shift 3,CNC Lathe 2,Flange,450,70,320,302.0
+2026-06-02,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,254.0
+2026-06-04,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,254.0
+2026-08-06,Shift 1,VMC 1,Shaft,450,40,560,614.0
+2026-09-11,Shift 1,assembly line 1,Flange,450,70,320,320.0
+2026-06-25,Shift 1,Assembly Line 1,Shaft,450,40,560,620.0
+2026-08-27,Shift 3,VMC 1,Flange,450,70,320,352.0
+2026-08-10,Shift 1,Assembly Line 1,Bracket,450,55,407,324.0
+2026-05-28,Shift 3,VMC 1,Gear Housing,450,90,249,232.0
+2026-07-09,Shift 1,Press 1,Flange,450,70,320,319.0
+2026-06-25,Shift 2,VMC 1,Valve Body,450,110,203,187.0
+2026-07-29,Shift 2,CNC Lathe 2,Bracket,450,55,407,374.0
+29/06/2026,Shift 1,Assembly Line 1,valve body,450,110,203,163.0
+2026-08-14,Shift 2,CNC Milling 1,Flange,450,70,320,291.0
+2026-05-05,Shift 1,Press 1,Flange,450,70,320,275.0
+2026-05-20,Shift 2,CNC Lathe 1,Shaft,450,40,560,540.0
+2026-08-31,Shift 3,CNC Lathe 1,Valve Body,450,110,203,187.0
+2026-06-11,Shift 1,Assembly Line 1,Bracket,450,55,407,419.0
+2026-07-03,Shift 1,Assembly Line 1,Flange,450,70,320,289.0
+04/05/2026,Shift 1,CNC Lathe 1,Flange,450,70,320,325.0
+2026-06-15,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,222.0
+2026-08-08,Shift 2,VMC 1,Flange,450,70,320,254.0
+2026-06-23,Shift 3,CNC Lathe 1,Shaft,450,40,560,557.0
+2026-07-04,Shift 1,CNC Lathe 1,Valve Body,450,110,203,215.0
+16/06/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,558.0
+2026-09-15,Shift 2,CNC Lathe 2,Valve Body,450,110,203,212.0
+2026-09-25,Shift 3,Press 1,Flange,450,70,320,289.0
+2026-07-14,Shift 3,VMC 1,Valve Body,450,110,203,155.0
+06/06/2026,Shift 3,CNC Lathe 2,Valve Body,450,110,203,209.0
+2026-06-13,Shift 3,CNC Milling 1,Gear Housing,450,90,249,209.0
+18/05/2026,Shift 3,CNC Milling 1,Bracket,450,55,407,369.0
+2026-06-05,Shift 3,CNC Milling 1,Valve Body,450,110,203,
+2026-06-19,Shift 3,VMC 1,Valve Body,450,110,203,186.0
+2026-05-19,Shift 3,CNC Milling 1,Gear Housing,450,90,249,257.0
+11/08/2026,Shift 1,VMC 1,Shaft,450,40,560,548.0
+2026-07-14,Shift 1,Press 1,Flange,450,70,320,267.0
+2026-07-20,Shift 3,CNC Milling 1,Valve Body,450,110,203,171.0
+17/09/2026,Shift 1,CNC Lathe 2,Shaft,450,40,560,596.0
+2026-06-17,Shift 3,CNC Lathe 1,Valve Body,450,110,203,192.0
+2026-08-05,Shift 3,CNC Lathe 1,Flange,450,70,320,301.0
+2026-07-24,Shift 3,Press 1,Shaft,450,40,560,445.0
+2026-07-04,Shift 2,CNC Lathe 2,Bracket,450,55,407,420.0
+2026-06-08,Shift 2,ASSEMBLY LINE 1 ,Valve Body,450,110,203,204.0
+2026-07-13,Shift 2,CNC Milling 1,Bracket,450,55,407,349.0
+2026-04-29,Shift 2,CNC Lathe 2,Shaft,450,40,560,540.0
+2026-07-23,Shift 1,Press 1,Gear Housing,450,90,249,215.0
+30/04/2026,Shift 3,CNC Milling 1,Flange,450,70,320,307.0
+2026-09-09,Shift 3,CNC Lathe 2,Valve Body,450,110,203,187.0
+2026-06-25,Shift 1,CNC Milling 1,Gear Housing,450,90,249,232.0
+2026-04-03,Shift 2,VMC 1,Bracket,450,55,407,450.0
+2026-04-17,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,270.0
+2026-04-17,Shift 3,CNC Lathe 1,Flange,450,70,320,346.0
+2026-07-25,Shift 3,CNC Milling 1,Valve Body,450,110,203,169.0
+2026-04-14,Shift 3,Press 1,Valve Body,450,110,203,199.0
+2026-09-17,Shift 3,VMC 1,valve body,450,110,203,140.0
+16/09/2026,Shift 3,CNC Milling 1,Gear Housing,450,90,249,232.0
+2026-04-16,Shift 2,CNC Lathe 1,Bracket,450,55,407,415.0
+14/07/2026,Shift 3,Press 1,Shaft,450,40,560,451.0
+2026-08-20,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,287.0
+2026-08-06,Shift 3,CNC Lathe 1,Valve Body,450,110,203,221.0
+2026-06-02,Shift 1,VMC 1,Shaft,450,40,560,435.0
+2026-09-10,Shift 3,Assembly Line 1,Valve Body,450,110,203,206.0
+2026-04-10,Shift 2,CNC Lathe 1,Shaft,450,40,560,489.0
+2026-09-24,Shift 2,Press 1,Bracket,450,55,407,410.0
+2026-09-24,Shift 2,CNC Milling 1,Valve Body,450,110,203,214.0
+2026-08-25,Shift 1,VMC 1,Valve Body,450,110,203,182.0
+2026-05-04,Shift 3,VMC 1,Flange,450,70,320,329.0
+2026-09-22,Shift 2,VMC 1,Flange,450,70,320,291.0
+30/04/2026,Shift 3,VMC 1,Valve Body,450,110,203,177.0
+2026-06-06,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,254.0
+2026-04-14,Shift 3,VMC 1,Flange,450,70,320,311.0
+2026-07-18,Shift 2,CNC Lathe 2,Shaft,450,40,560,551.0
+2026-05-05,Shift 1,VMC 1,Gear Housing,450,90,249,269.0
+2026-07-08,Shift 2,Assembly Line 1,Valve Body,450,110,203,195.0
+2026-06-04,Shift 1,CNC Lathe 2,Shaft,450,40,560,520.0
+2026-07-27,Shift 1,CNC Lathe 2,Flange,450,70,320,326.0
+2026-04-27,Shift 3,CNC Milling 1,Shaft,450,40,560,562.0
+2026-07-16,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,249.0
+2026-05-26,Shift 2,Assembly Line 1,Bracket,450,55,407,306.0
+2026-05-22,Shift 1,cnc lathe 1,Bracket,450,55,407,375.0
+2026-06-27,Shift 3,CNC Milling 1,Bracket,450,55,407,310.0
+2026-08-03,Shift 1,Press 1,Flange,450,70,320,373.0
+2026-06-09,Shift 1,Assembly Line 1,Valve Body,450,110,203,194.0
+11/05/2026,Shift 2,Assembly Line 1,Bracket,450,55,407,460.0
+2026-07-01,Shift 2,Assembly Line 1,Gear Housing,450,90,249,264.0
+2026-07-03,Shift 2,CNC Milling 1,Bracket,450,55,407,392.0
+2026-07-28,Shift 1,Assembly Line 1,Flange,450,70,320,330.0
+2026-09-15,Shift 3,CNC Milling 1,Bracket,450,55,407,2900.0
+2026-05-11,Shift 1,Press 1,Valve Body,450,110,203,221.0
+2026-04-29,Shift 1,CNC Milling 1,Shaft,450,40,560,
+04/08/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,471.0
+2026-07-28,Shift 2,CNC Lathe 1,Valve Body,450,110,203,201.0
+2026-06-05,Shift 3,Press 1,Bracket,450,55,407,260.0
+2026-07-02,Shift 2,CNC Lathe 1,Flange,450,70,320,350.0
+2026-04-17,Shift 2,Press 1,Bracket,450,55,407,442.0
+2026-06-26,Shift 3,VMC-1,Bracket,450,55,407,417.0
+2026-09-04,Shift 2,VMC 1,Shaft,450,40,560,621.0
+2026-04-10,Shift 3,Assembly Line 1,Bracket,450,55,407,403.0
+2026-05-25,Shift 3,CNC MILLING 1 ,Flange,450,70,320,302.0
+2026-08-21,Shift 1,CNC Milling 1,Valve Body,450,110,203,125.0
+2026-07-08,Shift 1,CNC Milling 1,Shaft,450,40,560,567.0
+2026-07-16,Shift 1,Assembly Line 1,Bracket,450,55,407,396.0
+2026-09-16,Shift 2,CNC Lathe 2,Shaft,450,40,560,574.0
+08/05/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,205.0
+2026-05-05,Shift 2,CNC Milling 1,Gear Housing,450,90,249,246.0
+19/08/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,212.0
+2026-06-03,Shift 1,CNC Milling 1,Shaft,450,40,560,474.0
+2026-09-04,Shift 3,Press 1,Gear Housing,450,90,249,238.0
+2026-04-10,Shift 2,CNC Milling 1,Gear-Housing,450,90,249,292.0
+2026-07-15,Shift 3,VMC 1,Shaft,450,40,560,547.0
+2026-05-23,Shift 3,CNC Lathe 2,Shaft,450,40,560,516.0
+2026-05-26,Shift 1,CNC Lathe 2,Bracket,450,55,407,354.0
+2026-07-11,Shift 3,Press 1,Gear Housing,450,90,249,208.0
+2026-09-02,Shift 3,CNC Milling 1,Flange,450,70,320,283.0
+2026-09-15,Shift 1,CNC Milling 1,Valve Body,450,110,203,220.0
+20/07/2026,Shift 2,VMC 1,Valve Body,450,110,203,194.0
+2026-07-08,Shift 3,VMC 1,Flange,450,70,320,291.0
+2026-07-21,Shift 3,Press 1,gear housing,450,90,249,271.0
+2026-06-05,Shift 1,CNC Milling 1,Gear Housing,450,90,249,184.0
+2026-09-02,Shift 1,Assembly Line 1,Valve Body,450,110,203,196.0
+2026-04-14,Shift 1,Assembly Line 1,Flange,450,70,320,365.0
+2026-07-15,Shift 1,Press 1,Valve Body,450,110,203,219.0
+2026-05-19,Shift 2,CNC Milling 1,Bracket,450,55,407,222.0
+2026-05-18,Shift 1,CNC-Lathe-2,Flange,450,70,320,352.0
+2026-05-25,Shift 2,CNC Lathe 2,Bracket,450,55,407,416.0
+2026-08-17,Shift 1,CNC MILLING 1 ,Shaft,450,40,560,538.0
+2026-04-06,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,177.0
+2026-06-06,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,247.0
+2026-04-21,Shift 2,Assembly Line 1,Bracket,450,55,407,451.0
+2026-06-02,Shift 3,CNC Lathe 2,Shaft,450,40,560,567.0
+31/08/2026,Shift 1,CNC Lathe 2,Flange,450,70,320,233.0
+2026-07-27,Shift 1,Assembly Line 1,Gear Housing,450,90,249,217.0
+2026-09-17,Shift 2,VMC 1,Flange,450,70,320,332.0
+07/08/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,195.0
+2026-07-06,Shift 1,VMC 1,Valve Body,450,110,203,183.0
+2026-09-15,Shift 2,Assembly Line 1,Flange,450,70,320,322.0
+2026-09-17,Shift 2,CNC Lathe 1,Shaft,450,40,560,565.0
+2026-07-24,Shift 2,CNC Lathe 2,Bracket,450,55,407,406.0
+2026-08-12,Shift 1,Assembly Line 1,Flange,450,70,320,304.0
+08/04/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,193.0
+2026-08-20,Shift 1,CNC Milling 1,Flange,450,70,320,320.0
+2026-08-01,Shift 3,Assembly Line 1,Valve Body,450,110,203,168.0
+2026-05-21,Shift 3,Press 1,Bracket,450,55,407,384.0
+2026-06-08,Shift 3,CNC Milling 1,Gear Housing,450,90,249,217.0
+06/07/2026,Shift 3,VMC 1,Bracket,450,55,407,360.0
+2026-04-22,Shift 3,VMC 1 ,Bracket,450,55,407,430.0
+2026-07-11,Shift 2,VMC 1,Shaft,450,40,560,503.0
+2026-07-30,Shift 3,Assembly Line 1,Gear Housing,450,90,249,218.0
+2026-06-30,Shift 2,CNC Lathe 1,Bracket,450,55,407,418.0
+23/05/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,240.0
+2026-05-12,Shift 3,CNC Lathe 2,Valve Body,450,110,203,196.0
+16/05/2026,Shift 1,CNC Lathe 1,Shaft,450,40,560,587.0
+2026-04-11,Shift 3,Assembly Line 1,Gear Housing,450,90,249,220.0
+2026-06-27,Shift 2,Press 1,Gear Housing,450,90,249,268.0
+2026-07-31,Shift 2,Press 1,Bracket,450,55,407,347.0
+2026-08-06,Shift 2,Press 1,Gear Housing,450,90,249,204.0
+2026-05-22,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,256.0
+2026-04-07,Shift 3,Assembly Line 1,Flange,450,70,320,336.0
+11/09/2026,Shift 1,CNC Milling 1,Shaft,450,40,560,373.0
+2026-06-01,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,263.0
+11/06/2026,Shift 2,CNC Lathe 2,Flange,450,70,320,353.0
+2026-05-15,Shift 1,Assembly Line 1, Valve Body,450,110,203,213.0
+07/04/2026,Shift 1,VMC 1,Valve Body,450,110,203,219.0
+2026-07-03,Shift 3,CNC Lathe 2,Bracket,450,55,407,374.0
+2026-07-06,Shift 3,CNC Lathe 1,Flange,450,70,320,313.0
+23/07/2026,Shift 2,VMC 1,Gear Housing,450,90,249,249.0
+2026-08-13,Shift 2,VMC 1,Flange,450,70,320,353.0
+2026-04-22,Shift 2,Press 1,Bracket,450,55,407,443.0
+2026-04-13,Shift 1,VMC 1,Shaft,450,40,560,658.0
+08/08/2026,Shift 2,Assembly Line 1, Shaft,450,40,560,661.0
+07/05/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,247.0
+2026-04-20,Shift 2,Press 1,Valve Body,450,110,203,184.0
+2026-07-24,Shift 2,Press 1,Valve Body,450,110,203,225.0
+2026-08-04,Shift 3,Press 1,Bracket,450,55,407,392.0
+05/06/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,361.0
+2026-08-22,Shift 1,CNC Lathe 1,Flange,450,70,320,342.0
+2026-07-24,Shift 3,CNC Milling 1,Flange,450,70,320,253.0
+2026-05-12,Shift 1,CNC Milling 1,Flange,450,70,320,325.0
+22/06/2026,Shift 1,CNC Lathe 2,Flange,450,70,320,318.0
+2026-07-31,Shift 3,CNC Lathe 2,Valve Body,450,110,203,206.0
+2026-08-18,Shift 1,VMC 1,Gear Housing,450,90,249,200.0
+26/09/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,547.0
+2026-06-17,Shift 2,CNC Lathe 2,Valve Body,450,110,203,204.0
+2026-06-18,Shift 3,CNC Lathe 1,Shaft,450,40,560,443.0
+2026-09-16,Shift 3,VMC 1,Flange,450,70,320,274.0
+21/05/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,419.0
+2026-06-10,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,245.0
+11/05/2026,Shift 2, CNC Lathe 2,Gear Housing,450,90,249,230.0
+2026-05-18,Shift 1,Assembly Line 1,Gear Housing,450,90,249,261.0
+2026-06-23,Shift 2,Press 1,Flange,450,70,320,354.0
+2026-05-18,Shift 3,Assembly Line 1,Valve Body,450,110,203,215.0
+2026-08-07,Shift 3,VMC 1,Flange,450,70,320,349.0
+2026-08-27,Shift 2,Assembly Line 1,Valve Body,450,110,203,212.0
+2026-06-16,Shift 3,CNC LATHE 1 ,Flange,450,70,320,303.0
+2026-09-12,Shift 1,Assembly Line 1,Valve Body,450,110,203,209.0
+2026-05-12,Shift 1,Press 1,Shaft,450,40,560,560.0
+06/07/2026,Shift 2,VMC 1,Shaft,450,40,560,572.0
+2026-08-21,Shift 2,VMC 1,Bracket,450,55,407,408.0
+2026-09-18,Shift 1,Assembly Line 1,Shaft,450,40,560,591.0
+2026-09-14,Shift 1,Press 1,Shaft,450,40,560,559.0
+2026-06-05,Shift 1,Press 1,VALVE BODY ,450,110,203,204.0
+2026-09-10,Shift 1,CNC Lathe 1, Gear Housing,450,90,249,222.0
+21/07/2026,Shift 3,Assembly Line 1,Flange,450,70,320,312.0
+2026-08-11,Shift 2,VMC 1,Bracket,450,55,407,396.0
+2026-06-12,Shift 3,CNC Lathe 2,shaft,450,40,560,567.0
+20/06/2026,Shift 3,Assembly Line 1,Gear Housing,450,90,249,262.0
+2026-08-04,Shift 3,CNC Lathe 2,Flange,450,70,320,338.0
+2026-09-21,Shift 1,assembly line 1,Flange,450,70,320,325.0
+2026-07-28,Shift 1,VMC 1,Bracket,450,55,407,458.0
+2026-08-21,Shift 1,Press 1,Bracket,450,55,407,347.0
+2026-07-18,Shift 3,VMC 1,Flange,450,70,320,295.0
+2026-07-30,Shift 3, CNC Lathe 1,Gear Housing,450,90,249,194.0
+2026-08-14,Shift 3,VMC 1,Shaft,450,40,560,467.0
+03/07/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,578.0
+29/04/2026,Shift 3,Press 1,Valve Body,450,110,203,206.0
+2026-07-01,Shift 2,Press 1,Bracket,450,55,407,360.0
+2026-07-29,Shift 2,VMC 1,Flange,450,70,320,334.0
+2026-09-25,Shift 1,Assembly Line 1,Gear Housing,450,90,249,268.0
+2026-08-13,Shift 2,CNC Lathe 1,Shaft,450,40,560,566.0
+2026-05-20,Shift 1,CNC Lathe 1,Valve Body,450,110,203,233.0
+2026-09-11,Shift 3,CNC Lathe 1,Shaft,450,40,560,537.0
+2026-05-22,Shift 2,VMC 1,Shaft,450,40,560,560.0
+14/05/2026,Shift 3,CNC Lathe 2,Bracket,450,55,407,400.0
+2026-08-07,Shift 3,Press 1,VALVE BODY ,450,110,203,186.0
+2026-04-09,Shift 2,CNC Lathe 2,Shaft,450,40,560,519.0
+2026-08-21,Shift 2,CNC Lathe 1,Flange,450,70,320,338.0
+2026-09-16,Shift 2,Press 1,Flange,450,70,320,313.0
+2026-06-25,Shift 1,Press 1,Valve Body,450,110,203,210.0
+2026-05-08,Shift 3,CNC Lathe 2,Shaft,450,40,560,589.0
+2026-06-23,Shift 2,CNC Lathe 2,Shaft,450,40,560,498.0
+2026-09-14,Shift 3,CNC Lathe 1,Flange,450,70,320,258.0
+2026-04-16,Shift 1,CNC Milling 1,Gear Housing,450,90,249,221.0
+2026-05-25,Shift 1,CNC Milling 1,Bracket,450,55,407,407.0
+25/05/2026,Shift 3,Press 1,Shaft,450,40,560,403.0
+2026-05-06,Shift 3,VMC 1,Shaft,450,40,560,564.0
+2026-04-10,Shift 2,CNC Lathe 2,Bracket,450,55,407,455.0
+2026-07-10,Shift 2,Press 1,Shaft,450,40,560,512.0
+09/09/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,185.0
+2026-06-06,Shift 2,ASSEMBLY LINE 1 ,Gear Housing,450,90,249,243.0
+2026-08-26,Shift 1,Press 1,Bracket,450,55,407,408.0
+2026-09-19,Shift 1,VMC 1,Valve Body,450,110,203,235.0
+2026-04-03,Shift 2,CNC Lathe 2,Valve Body,450,110,203,188.0
+2026-04-24,Shift 2,CNC-Lathe-1,Valve Body,450,110,203,217.0
+2026-09-26,Shift 3,VMC 1,Flange,450,70,320,253.0
+2026-09-03,Shift 1,CNC Lathe 1,Shaft,450,40,560,593.0
+2026-05-29,Shift 2,CNC Lathe 1,Valve Body,450,110,203,198.0
+2026-05-26,Shift 1,Assembly Line 1,Shaft,450,40,560,612.0
+2026-07-09,Shift 2,Assembly Line 1,Shaft,450,40,560,619.0
+2026-08-15,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,208.0
+11/08/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,193.0
+2026-07-24,Shift 1,CNC Lathe 2,Shaft,450,40,560,613.0
+2026-04-02,Shift 3,CNC Lathe 2,Valve Body,450,110,203,144.0
+2026-07-28,Shift 3,CNC Lathe 1,Shaft,450,40,560,529.0
+17/07/2026,Shift 3,CNC Lathe 2,Shaft,450,40,560,522.0
+2026-08-10,Shift 2,Assembly Line 1,Gear Housing,450,90,249,242.0
+2026-04-22,Shift 2,Press 1,Bracket,450,55,407,443.0
+2026-05-20,Shift 1,CNC Lathe 2,Shaft,450,40,560,549.0
+2026-06-02,Shift 2,VMC 1, Bracket,450,55,407,432.0
+2026-06-15,Shift 3,Press 1,Bracket,450,55,407,372.0
+08/06/2026,Shift 3,Press 1,Valve Body,450,110,203,203.0
+19/08/2026,Shift 2,VMC 1,Valve Body,450,110,203,112.0
+2026-05-16,Shift 1,Press 1,Valve Body,450,110,203,197.0
+2026-08-31,Shift 1,CNC Milling 1,Valve Body,450,110,203,151.0
+2026-04-06,Shift 1,Press 1,Valve Body,450,110,203,181.0
+2026-09-22,Shift 1,VMC 1,Gear Housing,450,90,249,281.0
+2026-09-23,Shift 3,CNC Lathe 2,Flange,450,70,320,299.0
+2026-06-17,Shift 2,VMC 1,Bracket,450,55,407,443.0
+2026-07-16,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,243.0
+2026-08-11,Shift 2,CNC Milling 1,Shaft,450,40,560,533.0
+2026-04-25,Shift 3,CNC Milling 1,Flange,450,70,320,223.0
+2026-07-18,Shift 1,Press 1,Gear Housing,450,90,249,201.0
+2026-07-23,Shift 2,CNC Lathe 1,Valve Body,450,110,203,205.0
+2026-05-16,Shift 2,Press 1,Shaft,450,40,560,525.0
+2026-08-06,Shift 2,Press 1,Gear Housing,450,90,249,204.0
+2026-07-13,Shift 3,Assembly Line 1,Shaft,450,40,560,427.0
+2026-08-03,Shift 1,Assembly Line 1,Valve Body,450,110,203,183.0
+30/06/2026,Shift 2,VMC 1,Valve Body,450,110,203,181.0
+2026-09-22,Shift 2,Press 1,Valve Body,450,110,203,196.0
+2026-06-16,Shift 3,Assembly Line 1,Flange,450,70,320,320.0
+2026-05-29,Shift 2,VMC 1,Gear Housing,450,90,249,273.0
+2026-06-17,Shift 1,VMC 1,shaft,450,40,560,573.0
+2026-04-17,Shift 1,Assembly Line 1,Bracket,450,55,407,470.0
+2026-04-21,Shift 3,CNC Lathe 2,Flange,450,70,320,275.0
+02/05/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,291.0
+2026-07-13,Shift 1,Assembly Line 1,Flange,450,70,320,204.0
+20/06/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,449.0
+28/08/2026,Shift 3,Press 1,Shaft,450,40,560,577.0
+22/09/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,253.0
+2026-06-19,Shift 1,CNC Lathe 1,Valve Body,450,110,203,180.0
+17/08/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,498.0
+2026-06-30,Shift 3,VMC 1,Shaft,450,40,560,513.0
+2026-05-29,Shift 3,CNC Lathe 1,Shaft,450,40,560,569.0
+2026-08-27,Shift 1,Assembly Line 1,Flange,450,70,320,289.0
+2026-05-27,Shift 1,CNC Lathe 1,Bracket,450,55,407,404.0
+2026-06-23,Shift 1,CNC Milling 1,Shaft,450,40,560,604.0
+2026-06-27,Shift 1,CNC Lathe 2,Flange,450,70,320,347.0
+30/04/2026,Shift 1,CNC Milling 1,Bracket,450,55,407,426.0
+2026-04-14,Shift 3,CNC Lathe 2,BRACKET ,450,55,407,395.0
+16/06/2026,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,217.0
+08/06/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,208.0
+2026-06-19,Shift 2,CNC Milling 1,Gear Housing,450,90,249,203.0
+2026-09-23,Shift 1,VMC 1,Flange,450,70,320,340.0
+2026-08-15,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,248.0
+2026-09-24,Shift 2,CNC LATHE 2 ,Flange,450,70,320,316.0
+2026-09-22,Shift 3,VMC 1,Valve Body,450,110,203,178.0
+2026-06-24,Shift 3,CNC Lathe 1,Bracket,450,55,407,368.0
+2026-08-31,Shift 3,CNC Milling 1,Bracket,450,55,407,237.0
+2026-08-29,Shift 1,VMC 1,Flange,450,70,320,349.0
+2026-09-21,Shift 3,CNC Lathe 1,Shaft,450,40,560,589.0
+2026-09-09,Shift 1,Press 1,Shaft,450,40,560,544.0
+10/08/2026,Shift 3,CNC Lathe 1,Flange,450,70,320,335.0
+2026-04-27,Shift 1,CNC MILLING 1 ,Flange,450,70,320,353.0
+23/04/2026,Shift 3, CNC Lathe 1,Valve Body,450,110,203,98.0
+2026-05-23,Shift 1,Press 1,Bracket,450,55,407,399.0
+2026-06-03,Shift 3,CNC Lathe 2,Bracket,450,55,407,413.0
+2026-06-03,Shift 1,Assembly Line 1,Flange,450,70,320,330.0
+2026-08-24,Shift 2,VMC 1 ,Valve Body,450,110,203,202.0
+2026-06-16,Shift 2,CNC Lathe 2,Flange,450,70,320,297.0
+06/04/2026,Shift 3,CNC Lathe 2,Flange,450,70,320,294.0
+2026-04-16,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,256.0
+2026-06-18,Shift 3,Assembly Line 1,Shaft,450,40,560,593.0
+2026-08-12,Shift 1,VMC 1,Bracket,450,55,407,370.0
+02/09/2026,Shift 1,VMC 1,Gear Housing,450,90,249,260.0
+2026-09-17,Shift 2,Assembly Line 1,Shaft,450,40,560,557.0
+2026-09-03,Shift 3,CNC Lathe 2,Flange,450,70,320,246.0
+07/05/2026,Shift 1,Press 1,Shaft,450,40,560,483.0
+2026-09-18,Shift 1,VMC 1,Flange,450,70,320,320.0
+2026-08-21,Shift 1,Assembly Line 1,Gear Housing,450,90,249,234.0
+2026-09-03,Shift 2,Press 1,Shaft,450,40,560,566.0
+2026-08-17,Shift 1,VMC 1,Bracket,450,55,407,433.0
+2026-05-18,Shift 1,Press 1,Bracket,450,55,407,373.0
+2026-08-07,Shift 2,CNC Milling 1,Bracket,450,55,407,281.0
+2026-09-24,Shift 3,VMC 1,Bracket,450,55,407,271.0
+08/06/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,391.0
+26/06/2026,Shift 2,CNC Lathe 2,Flange,450,70,320,348.0
+2026-04-25,Shift 2,VMC 1,Flange,450,70,320,337.0
+2026-06-08,Shift 1,Press 1,Gear Housing,450,90,249,162.0
+2026-08-21,Shift 3,CNC Lathe 2,Shaft,450,40,560,578.0
+2026-05-30,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,250.0
+2026-07-24,Shift 2,CNC Milling 1,Gear Housing,450,90,249,195.0
+2026-09-09,Shift 3,Press 1,Gear-Housing,450,90,249,218.0
+22/04/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,266.0
+2026-09-02,Shift 2,Assembly Line 1,Shaft,450,40,560,603.0
+2026-05-27,Shift 2,Press 1,Bracket,450,55,407,396.0
+2026-04-06,Shift 2,cnc milling 1,Flange,450,70,320,-289.0
+2026-07-25,Shift 2,Press 1,Shaft,450,40,560,589.0
+2026-05-21,Shift 3,CNC Lathe 2,Flange,450,70,320,311.0
+2026-04-18,Shift 2,VMC 1,Bracket,450,55,407,430.0
+2026-06-05,Shift 1,VMC 1,Flange,450,70,320,269.0
+2026-04-17,Shift 1,CNC Lathe 1,Bracket,450,55,407,421.0
+2026-04-03,Shift 2,CNC Lathe 1,Flange,450,70,320,268.0
+2026-09-08,Shift 2,Assembly Line 1,Bracket,450,55,407,257.0
+2026-08-31,Shift 3,CNC Lathe 2,Shaft,450,40,560,588.0
+2026-05-20,Shift 2,VMC 1,Flange,450,70,320,371.0
+22/05/2026,Shift 1,CNC Milling 1,Flange,450,70,320,328.0
+2026-07-28,Shift 1,CNC Milling 1,Shaft,450,40,560,425.0
+17/07/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,227.0
+01/06/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,135.0
+2026-05-07,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,232.0
+2026-08-29,Shift 1,Assembly Line 1,Shaft,450,40,560,493.0
+2026-08-27,Shift 2,Assembly Line 1,Valve Body,450,110,203,212.0
+2026-05-07,Shift 2,CNC Milling 1,Valve Body,450,110,203,145.0
+2026-06-12,Shift 1,Assembly Line 1,Gear Housing,450,90,249,263.0
+2026-05-12,Shift 2,CNC Lathe 1,gear housing,450,90,249,259.0
+2026-08-28,Shift 3,Assembly Line 1,Bracket,450,55,407,378.0
+2026-06-26,Shift 3,CNC Lathe 1,Flange,450,70,320,
+2026-09-04,Shift 1,Assembly Line 1,Bracket,450,55,407,481.0
+2026-09-22,Shift 1,CNC Milling 1,Bracket,450,55,407,214.0
+2026-05-25,Shift 1,Assembly Line 1,Valve Body,450,110,203,221.0
+2026-08-06,Shift 3,Press 1,Flange,450,70,320,288.0
+02/06/2026,Shift 1,CNC Lathe 2,Flange,450,70,320,288.0
+02/04/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,257.0
+2026-08-11,Shift 1,CNC Lathe 2,Flange,450,70,320,324.0
+2026-07-02,Shift 2,VMC 1,Bracket,450,55,407,424.0
+06/07/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,224.0
+2026-09-11,Shift 2,Press 1,Flange,450,70,320,321.0
+2026-09-01,Shift 3,Assembly Line 1,Shaft,450,40,560,541.0
+2026-07-21,Shift 2,CNC LATHE 1 ,Gear Housing,450,90,249,248.0
+29/08/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,282.0
+2026-04-30,Shift 1,CNC Lathe 2,Shaft,450,40,560,555.0
+2026-07-21,Shift 3,CNC Lathe 1,Flange,450,70,320,301.0
+04/06/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,127.0
+2026-04-09,Shift 1,Press 1,Gear Housing,450,90,249,272.0
+04/04/2026,Shift 2,CNC Milling 1,Bracket,450,55,407,318.0
+2026-04-25,Shift 1,CNC Milling 1,bracket,450,55,407,262.0
+2026-04-01,Shift 3,CNC Milling 1,Valve Body,450,110,203,204.0
+2026-06-03,Shift 2,Assembly Line 1,Valve Body,450,110,203,218.0
+2026-04-01,Shift 1,VMC 1,Flange,450,70,320,320.0
+2026-07-09,Shift 2,CNC Lathe 2,Bracket,450,55,407,
+2026-04-24,Shift 3,VMC 1,Flange,450,70,320,300.0
+2026-05-15,Shift 3,CNC Milling 1,Flange,450,70,320,273.0
+2026-04-14,Shift 1,CNC Lathe 1,Flange,450,70,320,307.0
+2026-04-06,Shift 1,VMC 1,Flange,450,70,320,344.0
+2026-08-17,Shift 2,CNC Lathe 2,shaft,450,40,560,568.0
+27/04/2026,Shift 3,CNC Lathe 1,Flange,450,70,320,300.0
+18/07/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,545.0
+2026-07-14,Shift 1,CNC Lathe 1,Valve Body,450,110,203,224.0
+2026-04-27,Shift 2,CNC MILLING 1 ,Valve Body,450,110,203,
+2026-07-17,Shift 2,CNC Milling 1,Shaft,450,40,560,514.0
+2026-06-27,Shift 3,Assembly Line 1,Valve Body,450,110,203,207.0
+2026-09-14,Shift 2,CNC Lathe 1,gear housing,450,90,249,216.0
+2026-07-10,Shift 3,CNC Milling 1,Valve Body,450,110,203,156.0
+2026-06-30,Shift 1,Press 1,Valve Body,450,110,203,189.0
+2026-04-01,Shift 1,CNC Lathe 2,Bracket,450,55,407,462.0
+2026-06-06,Shift 2,CNC Lathe 2,Flange,450,70,320,225.0
+2026-06-23,Shift 3,CNC Milling 1,Gear Housing,450,90,249,190.0
+2026-04-25,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,257.0
+2026-04-21,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,172.0
+2026-06-23,Shift 2,CNC Lathe 1,Valve Body,450,110,203,192.0
+2026-09-01,Shift 1,VMC 1,Bracket,450,55,407,404.0
+2026-05-13,Shift 1,CNC Milling 1,Valve Body,450,110,203,175.0
+2026-09-03,Shift 2,CNC Lathe 1,Bracket,450,55,407,419.0
+10/09/2026,Shift 2,Press 1,Gear Housing,450,90,249,259.0
+2026-04-04,Shift 1,CNC MILLING 1 ,Shaft,450,40,560,580.0
+2026-07-02,Shift 3,Press 1, Flange,450,70,320,319.0
+2026-08-18,Shift 3,VMC 1,Valve Body,450,110,203,207.0
+2026-07-11,Shift 1,Assembly Line 1,Bracket,450,55,407,406.0
+2026-05-13,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,266.0
+29/08/2026,Shift 2,Press 1,Shaft,450,40,560,578.0
+06/05/2026,Shift 2,VMC 1,Valve Body,450,110,203,178.0
+2026-05-08,Shift 2,CNC Lathe 1, Flange,450,70,320,291.0
+2026-06-20,Shift 1,VMC 1,Flange,450,70,320,358.0
+2026-04-20,Shift 3,Press 1,Shaft,450,40,560,553.0
+2026-07-28,Shift 3,CNC Lathe 2,Bracket,450,55,407,442.0
+2026-06-08,Shift 3,Assembly Line 1,Shaft,450,40,560,512.0
+2026-06-30,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,244.0
+2026-06-15,Shift 1,CNC Milling 1,Gear Housing,450,90,249,275.0
+2026-04-21,Shift 3,Assembly Line 1,Gear Housing,450,90,249,213.0
+2026-07-14,Shift 3,CNC Milling 1,FLANGE ,450,70,320,335.0
+2026-05-04,Shift 2,VMC 1,Gear Housing,450,90,249,268.0
+19/09/2026,Shift 1,CNC Milling 1,Flange,450,70,320,306.0
+2026-08-08,Shift 2,CNC Lathe 2,Bracket,450,55,407,398.0
+2026-06-04,Shift 1,CNC Milling 1,Bracket,450,55,407,164.0
+2026-08-15,Shift 3,Press 1,Gear Housing,450,90,249,219.0
+13/07/2026,Shift 2,Press 1,Flange,450,70,320,328.0
+2026-06-25,Shift 2,CNC Milling 1,Flange,450,70,320,296.0
+2026-06-23,Shift 2,Assembly Line 1,Valve Body,450,110,203,
+2026-09-19,Shift 2,VMC 1,Shaft,450,40,560,625.0
+31/08/2026,Shift 3,VMC 1,Gear Housing,450,90,249,196.0
+2026-07-06,Shift 3,CNC Milling 1,Shaft,450,40,560,478.0
+2026-09-07,Shift 3,press 1,Shaft,450,40,560,481.0
+2026-07-09,Shift 1,VMC 1,Gear Housing,450,90,249,
+2026-06-09,Shift 2,CNC Milling 1,Gear Housing,450,90,249,208.0
+28/07/2026,Shift 3,Press 1,Valve Body,450,110,203,205.0
+26/06/2026,Shift 1,Press 1,Shaft,450,40,560,489.0
+21/05/2026,Shift 2,Assembly Line 1,Bracket,450,55,407,414.0
+2026-04-08,Shift 3,VMC 1,Gear Housing,450,90,249,251.0
+2026-09-02,Shift 2,VMC 1,Flange,450,70,320,344.0
+2026-04-04,Shift 1,CNC LATHE 2 ,Valve Body,450,110,203,152.0
+22/07/2026,Shift 2,Assembly Line 1,Flange,450,70,320,223.0
+2026-07-13,Shift 1,CNC Lathe 1,Flange,450,70,320,357.0
+10/04/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,227.0
+2026-08-06,Shift 2,CNC Lathe 1,Flange,450,70,320,342.0
+2026-07-18,Shift 1,CNC Lathe 1,Flange,450,70,320,204.0
+2026-09-05,Shift 2,CNC Lathe 1,Flange,450,70,320,356.0
+2026-06-11,Shift 2,CNC Milling 1,Valve Body,450,110,203,161.0
+2026-09-16,Shift 1,VMC 1,Bracket,450,55,407,427.0
+2026-05-23,Shift 2,CNC Milling 1,Shaft,450,40,560,368.0
+2026-05-18,Shift 2,Press 1,Gear Housing,450,90,249,271.0
+10/08/2026,Shift 3,VMC 1,Bracket,450,55,407,382.0
+2026-09-01,Shift 1,CNC Milling 1,Shaft,450,40,560,
+2026-09-05,Shift 1,CNC Milling 1,Valve-Body,450,110,203,214.0
+2026-07-13,Shift 2,CNC Lathe 1,Valve Body,450,110,203,178.0
+2026-08-10,Shift 1,CNC Lathe 1,Bracket,450,55,407,381.0
+2026-07-11,Shift 2, Press 1,Bracket,450,55,407,239.0
+2026-05-20,Shift 3,Assembly Line 1,Bracket,450,55,407,406.0
+2026-05-06,Shift 3,CNC Lathe 2,Flange,450,70,320,341.0
+2026-09-05,Shift 2,VMC 1,Bracket,450,55,407,427.0
+2026-09-05,Shift 3,Press 1,Flange,450,70,320,316.0
+2026-09-07,Shift 2,CNC Lathe 1,Shaft,450,40,560,579.0
+07/04/2026,Shift 3,CNC Lathe 2,Valve Body,450,110,203,168.0
+2026-05-21,Shift 3,VMC 1,Shaft,450,40,560,277.0
+01/08/2026,Shift 1,CNC Milling 1,Valve Body,450,110,203,165.0
+2026-07-27,Shift 3,VMC 1,Gear Housing,450,90,249,228.0
+2026-08-01,Shift 1,CNC Lathe 2,Flange,450,70,320,
+2026-05-08,Shift 1,cnc lathe 2,Flange,450,70,320,307.0
+2026-08-03,Shift 2,Assembly Line 1,Shaft,450,40,560,524.0
+01/09/2026,Shift 3,CNC Milling 1,Gear Housing,450,90,249,228.0
+2026-06-23,Shift 3,CNC Lathe 2,Bracket,450,55,407,377.0
+2026-09-24,Shift 3,CNC Lathe 1,Flange,450,70,320,319.0
+2026-09-01,Shift 3,CNC Lathe 1,Shaft,450,40,560,620.0
+2026-04-22,Shift 1,Assembly Line 1,Bracket,450,55,407,424.0
+2026-04-15,Shift 1,CNC Milling 1,Bracket,450,55,407,270.0
+2026-04-15,Shift 3,CNC Lathe 1,Bracket,450,55,407,406.0
+24/04/2026,Shift 1,CNC Milling 1,Shaft,450,40,560,567.0
+2026-04-13,Shift 1,Assembly Line 1,Gear Housing,450,90,249,294.0
+2026-06-01,Shift 1,Press 1,Shaft,450,40,560,530.0
+30/04/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,290.0
+2026-08-05,Shift 3,Assembly Line 1,Flange,450,70,320,313.0
+2026-04-07,Shift 3,CNC Lathe 1,Flange,450,70,320,351.0
+2026-08-01,Shift 2,Assembly Line 1,Flange,450,70,320,312.0
+12/08/2026,Shift 1,CNC Lathe 1,Flange,450,70,320,371.0
+2026-07-25,Shift 3,Press 1,Bracket,450,55,407,424.0
+2026-07-04,Shift 2,Press 1,Valve Body,450,110,203,211.0
+30/05/2026,Shift 2,Press 1,Valve Body,450,110,203,210.0
+2026-06-25,Shift 2,CNC Lathe 1,Bracket,450,55,407,416.0
+2026-07-01,Shift 2,VMC 1,Shaft,450,40,560,544.0
+2026-04-18,Shift 3,PRESS 1 ,Flange,450,70,320,305.0
+2026-06-20,Shift 3,CNC Milling 1,Valve Body,450,110,203,202.0
+2026-04-13,Shift 2,Assembly Line 1,Flange,450,70,320,265.0
+2026-06-02,Shift 2,Assembly Line 1,FLANGE ,450,70,320,288.0
+2026-07-16,Shift 1,Press 1,Shaft,450,40,560,576.0
+30/04/2026,Shift 1,Press 1,Flange,450,70,320,246.0
+11/08/2026,Shift 3,CNC Lathe 2,Shaft,450,40,560,530.0
+2026-06-24,Shift 1,VMC 1,Gear Housing,450,90,249,246.0
+2026-04-27,Shift 1,CNC Lathe 1,Bracket,450,55,407,391.0
+2026-08-05,Shift 2,VMC 1,SHAFT ,450,40,560,587.0
+2026-05-29,Shift 3,Assembly Line 1,Shaft,450,40,560,473.0
+2026-07-15,Shift 3,Assembly Line 1,Gear Housing,450,90,249,236.0
+2026-05-02,Shift 2,VMC 1,Shaft,450,40,560,497.0
+2026-04-07,Shift 2,Assembly Line 1,Gear Housing,450,90,249,245.0
+2026-08-29,Shift 3,VMC 1,Shaft,450,40,560,530.0
+24/06/2026,Shift 2,CNC Lathe 2,Bracket,450,55,407,434.0
+06/06/2026,Shift 1,VMC 1,Valve Body,450,110,203,203.0
+2026-07-23,Shift 3,Assembly Line 1,Shaft,450,40,560,530.0
+2026-05-27,Shift 1,CNC Milling 1,Flange,450,70,320,251.0
+2026-06-29,Shift 2,Assembly Line 1,Shaft,450,40,560,567.0
+2026-05-01,Shift 1,CNC Lathe 1,Shaft,450,40,560,570.0
+2026-05-28,Shift 1,VMC 1,Shaft,450,40,560,510.0
+2026-06-18,Shift 2,CNC Lathe 1,Valve Body,450,110,203,224.0
+2026-05-23,Shift 2,Assembly Line 1,Flange,450,70,320,332.0
+2026-04-04,Shift 2,CNC Lathe 2, Shaft,450,40,560,597.0
+2026-06-10,Shift 3,VMC 1,Shaft,450,40,560,483.0
+07/04/2026,Shift 3,VMC 1,BRACKET ,450,55,407,310.0
+2026-09-11,Shift 2,CNC Lathe 1,Valve Body,450,110,203,223.0
+2026-04-24,Shift 2,Assembly Line 1,Valve Body,450,110,203,196.0
+2026-09-09,Shift 3,VMC 1,Bracket,450,55,407,395.0
+2026-09-10,Shift 3,CNC Lathe 2,Shaft,450,40,560,
+10/04/2026,Shift 1,VMC 1,Gear Housing,450,90,249,269.0
+2026-04-23,Shift 2,Assembly Line 1,Flange,450,70,320,307.0
+2026-09-11,Shift 3,CNC Lathe 2,Bracket,450,55,407,434.0
+2026-05-21,Shift 3,CNC Milling 1, Valve Body,450,110,203,185.0
+2026-07-07,Shift 1,Assembly Line 1,Gear Housing,450,90,249,228.0
+2026-05-07,Shift 2,CNC Lathe 2,Flange,450,70,320,322.0
+2026-05-08,Shift 2,CNC Milling 1,Shaft,450,40,560,582.0
+24/07/2026,Shift 1,VMC 1,Gear Housing,450,90,249,260.0
+2026-07-10,Shift 3,VMC 1,Shaft,450,40,560,609.0
+16/06/2026,Shift 3,VMC 1,Bracket,450,55,407,358.0
+2026-05-22,Shift 3,CNC Milling 1,Shaft,450,40,560,372.0
+2026-06-17,Shift 2,CNC Lathe 1,Flange,450,70,320,321.0
+2026-05-14,Shift 3,CNC Milling 1,Gear-Housing,450,90,249,
+2026-07-30,Shift 2,VMC 1,Valve Body,450,110,203,183.0
+2026-07-16,Shift 1,CNC Lathe 1,Bracket,450,55,407,444.0
+2026-06-17,Shift 2,Press 1,Gear Housing,450,90,249,253.0
+2026-08-04,Shift 3,CNC Milling 1,Valve Body,450,110,203,163.0
+2026-06-05,Shift 2,Press 1,Shaft,450,40,560,441.0
+15/09/2026,Shift 1,cnc lathe 1,Gear Housing,450,90,249,231.0
+2026-06-22,Shift 3,CNC-Milling-1,Bracket,450,55,407,208.0
+2026-05-13,Shift 3,CNC Milling 1,bracket,450,55,407,300.0
+2026-05-27,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,270.0
+2026-06-22,Shift 2,cnc lathe 2,Valve Body,450,110,203,225.0
+2026-06-19,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,211.0
+27/07/2026,Shift 3,CNC Lathe 2,Shaft,450,40,560,420.0
+2026-05-25,Shift 3,VMC 1,Valve Body,450,110,203,198.0
+15/04/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,230.0
+25/06/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,255.0
+2026-06-02,Shift 3,Press 1,Flange,450,70,320,301.0
+2026-09-04,Shift 1,CNC Lathe 1,Bracket,450,55,407,374.0
+2026-06-20,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,248.0
+2026-09-24,Shift 1,VMC 1,VALVE BODY ,450,110,203,214.0
+2026-06-30,Shift 1,VMC 1,Flange,450,70,320,299.0
+2026-09-07,Shift 1,CNC Lathe 2,Shaft,450,40,560,601.0
+2026-09-05,Shift 3,CNC Milling 1,Bracket,450,55,407,320.0
+06/04/2026,Shift 2,Press 1,Shaft,450,40,560,533.0
+2026-05-08,Shift 2,Assembly Line 1,Flange,450,70,320,317.0
+2026-05-15,Shift 1,CNC Milling 1,Bracket,450,55,407,373.0
+2026-05-25,Shift 1,CNC Lathe 1,Valve Body,450,110,203,204.0
+2026-06-12,Shift 3,CNC Milling 1,Bracket,450,55,407,261.0
+26/06/2026,Shift 2,Press 1,Bracket,450,55,407,396.0
+2026-07-04,Shift 3,Assembly Line 1,Bracket,450,55,407,398.0
+06/08/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,246.0
+2026-04-18,Shift 2,CNC Milling 1,Shaft,450,40,560,322.0
+2026-08-05,Shift 1,CNC Lathe 1,Bracket,450,55,407,466.0
+2026-04-15,Shift 1,Press 1,Flange,450,70,320,334.0
+2026-09-04,Shift 3,CNC Milling 1,Shaft,450,40,560,385.0
+2026-06-15,Shift 2,CNC Lathe 1,Bracket,450,55,407,428.0
+12/06/2026,Shift 2,CNC Lathe 1,Flange,450,70,320,330.0
+14/05/2026,Shift 1,CNC Milling 1,Shaft,450,40,560,548.0
+2026-08-27,Shift 1,Press 1,Gear Housing,450,90,249,224.0
+2026-07-04,Shift 3,Press 1,Shaft,450,40,560,525.0
+2026-07-22,Shift 3,Assembly Line 1,Valve Body,450,110,203,225.0
+2026-04-06,Shift 3,CNC Milling 1,Valve Body,450,110,203,207.0
+2026-04-25,Shift 2,CNC Lathe 1,Shaft,450,40,560,610.0
+2026-06-05,Shift 2,CNC Lathe 1,Bracket,450,55,407,364.0
+2026-05-13,Shift 1,VMC 1,Shaft,450,40,560,403.0
+2026-06-10,Shift 1,VMC 1,Flange,450,70,320,295.0
+2026-07-27,Shift 1,VMC 1,Shaft,450,40,560,587.0
+05/09/2026,Shift 1,Press 1,Bracket,450,55,407,423.0
+12/09/2026,Shift 2,Press 1,Valve Body,450,110,203,198.0
+15/05/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,206.0
+21/09/2026,Shift 3,Press 1,Valve Body,450,110,203,211.0
+25/06/2026,Shift 2,Press 1,SHAFT ,450,40,560,581.0
+2026-08-15,Shift 1,CNC Lathe 1,Bracket,450,55,407,385.0
+2026-05-12,Shift 2,Assembly Line 1,Gear Housing,450,90,249,244.0
+2026-05-01,Shift 2,Press 1,Shaft,450,40,560,585.0
+2026-05-07,Shift 1,VMC 1,Valve Body,450,110,203,199.0
+2026-07-11,Shift 2,CNC Milling 1,Valve Body,450,110,203,185.0
+2026-09-15,Shift 1,Assembly Line 1,Gear Housing,450,90,249,268.0
+2026-07-27,Shift 1,Press 1,Bracket,450,55,407,462.0
+2026-05-12,Shift 3,VMC 1,Bracket,450,55,407,417.0
+2026-09-22,Shift 3,CNC Milling 1,Flange,450,70,320,348.0
+04/04/2026,Shift 3,CNC Lathe 2,Bracket,450,55,407,322.0
+2026-05-19,Shift 3,CNC Lathe 2,Bracket,450,55,407,343.0
+2026-06-22,Shift 3,CNC Lathe 2,Shaft,450,40,560,463.0
+2026-04-16,Shift 1,assembly line 1,Shaft,450,40,560,509.0
+2026-09-08,Shift 2,CNC Lathe 1,Bracket,450,55,407,365.0
+13/06/2026,Shift 3,VMC 1,Flange,450,70,320,229.0
+2026-05-29,Shift 1,Press 1,Gear Housing,450,90,249,236.0
+01/08/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,599.0
+2026-06-19,Shift 2,Press 1,Valve Body,450,110,203,224.0
+2026-07-23,Shift 1,cnc lathe 1,Flange,450,70,320,356.0
+2026-08-19,Shift 2,Assembly Line 1,Bracket,450,55,407,431.0
+2026-04-02,Shift 2,VMC 1,Shaft,450,40,560,
+2026-09-26,Shift 1,CNC-Milling-1,Shaft,450,40,560,605.0
+2026-05-23,Shift 3,VMC 1,Gear Housing,450,90,249,264.0
+2026-05-06,Shift 3,Press 1,Bracket,450,55,407,329.0
+29/07/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,252.0
+2026-05-12,Shift 2,VMC 1,Shaft,450,40,560,526.0
+2026-04-03,Shift 3,CNC Lathe 1,Valve Body,450,110,203,209.0
+2026-08-15,Shift 1,Press 1,Shaft,450,40,560,523.0
+2026-07-24,Shift 2,VMC 1,Flange,450,70,320,363.0
+2026-08-20,Shift 1,VMC 1,Valve Body,450,110,203,197.0
+2026-04-27,Shift 1,VMC 1,Valve Body,450,110,203,142.0
+2026-07-04,Shift 1,CNC Milling 1,Bracket,450,55,407,379.0
+2026-06-04,Shift 3,Press 1,Shaft,450,40,560,562.0
+26/09/2026,Shift 1,Press 1,Gear Housing,450,90,249,275.0
+2026-05-14,Shift 3,VMC 1,Flange,450,70,320,304.0
+2026-05-12,Shift 2,CNC Lathe 2,Flange,450,70,320,326.0
+2026-05-01,Shift 2,Assembly Line 1,Bracket,450,55,407,432.0
+2026-08-26,Shift 2,Assembly Line 1,Flange,450,70,320,366.0
+2026-08-24,Shift 2,Assembly Line 1,Bracket,450,55,407,432.0
+2026-04-03,Shift 1,CNC Milling 1,Valve Body,450,110,203,187.0
+2026-09-19,Shift 1,Assembly Line 1,Bracket,450,55,407,395.0
+2026-06-16,Shift 2,CNC Milling 1,Valve Body,450,110,203,182.0
+2026-06-22,Shift 2,CNC Milling 1,Shaft,450,40,560,568.0
+2026-07-14,Shift 1,Assembly Line 1,Valve Body,450,110,203,198.0
+2026-08-31,Shift 2,CNC Lathe 1,Flange,450,70,320,333.0
+2026-04-28,Shift 1,VMC 1,Shaft,450,40,560,624.0
+2026-08-27,Shift 1,CNC Milling 1,Shaft,450,40,560,414.0
+2026-05-01,Shift 1,CNC Lathe 2,Bracket,450,55,407,407.0
+2026-09-05,Shift 2,CNC Lathe 2,Valve Body,450,110,203,153.0
+2026-09-26,Shift 2,Press 1,Flange,450,70,320,260.0
+2026-08-20,Shift 3,CNC Lathe 2,Valve Body,450,110,203,209.0
+2026-08-17,Shift 2,Press 1,Flange,450,70,320,309.0
+2026-08-14,Shift 2,CNC Lathe 1,Bracket,450,55,407,462.0
+2026-05-16,Shift 2,Assembly Line 1,Bracket,450,55,407,345.0
+2026-07-06,Shift 3,Assembly Line 1,Flange,450,70,320,276.0
+2026-08-19,Shift 3,Press 1,Bracket,450,55,407,
+2026-07-23,Shift 3,Press 1,Valve Body,450,110,203,
+08/05/2026,Shift 3,CNC Milling 1,Bracket,450,55,407,354.0
+2026-09-25,Shift 1,CNC Lathe 2,Flange,450,70,320,276.0
+2026-07-17,Shift 2,Assembly Line 1,Flange,450,70,320,321.0
+2026-04-07,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,232.0
+2026-09-17,Shift 1,Assembly Line 1,Valve Body,450,110,203,129.0
+2026-05-22,Shift 2,Press 1,Bracket,450,55,407,332.0
+2026-05-02,Shift 3,CNC Milling 1,Shaft,450,40,560,546.0
+2026-04-11,Shift 2,VMC 1,Valve Body,450,110,203,219.0
+2026-07-09,Shift 3,Press 1,Shaft,450,40,560,600.0
+14/08/2026,Shift 2,VMC 1,Valve Body,450,110,203,196.0
+2026-05-15,Shift 1,VMC 1,Gear Housing,450,90,249,270.0
+2026-07-24,Shift 3,Assembly Line 1,BRACKET ,450,55,407,391.0
+2026-07-30,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,267.0
+2026-07-25,Shift 2,CNC Lathe 2, Gear Housing,450,90,249,244.0
+2026-06-09,Shift 2,CNC Lathe 2,Bracket,450,55,407,390.0
+2026-07-11,Shift 3,CNC Lathe 2,Valve Body,450,110,203,150.0
+2026-06-09,Shift 2,Assembly Line 1,Shaft,450,40,560,405.0
+2026-08-06,Shift 1,Press 1,Bracket,450,55,407,454.0
+10/06/2026,Shift 1,CNC Lathe 1,Shaft,450,40,560,532.0
+03/08/2026,Shift 1,CNC Lathe 1,Valve Body,450,110,203,194.0
+13/07/2026,Shift 3,CNC Milling 1,Gear Housing,450,90,249,
+27/06/2026,Shift 1,Press 1,Bracket,450,55,407,416.0
+25/05/2026,Shift 2,Press 1,Valve Body,450,110,203,208.0
+2026-05-18,Shift 3,CNC Lathe 1,Valve Body,450,110,203,203.0
+27/06/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,441.0
+2026-04-16,Shift 2,VMC 1,Valve Body,450,110,203,196.0
+02/04/2026,Shift 1,CNC Milling 1,Flange,450,70,320,230.0
+2026-05-08,Shift 2,CNC Lathe 2,VALVE BODY ,450,110,203,216.0
+2026-05-22,Shift 2,CNC Milling 1,Valve Body,450,110,203,133.0
+2026-05-16,Shift 3,Assembly Line 1,Gear Housing,450,90,249,240.0
+07/08/2026,Shift 2,VMC 1,Gear Housing,450,90,249,270.0
+2026-06-29,Shift 2,VMC 1,Flange,450,70,320,340.0
+2026-08-05,Shift 2,Press 1,Bracket,450,55,407,388.0
+2026-07-30,Shift 3,CNC Lathe 2,Flange,450,70,320,271.0
+2026-08-18,Shift 2,CNC Lathe 2,Bracket,450,55,407,445.0
+29/07/2026,Shift 3,CNC Milling 1,Flange,450,70,320,282.0
+2026-07-08,Shift 3,Assembly Line 1,Shaft,450,40,560,537.0
+2026-04-30,Shift 1,CNC Lathe 1,Valve Body,450,110,203,183.0
+2026-09-08,Shift 1,CNC Lathe 2,Bracket,450,55,407,425.0
+2026-05-21,Shift 2,CNC Lathe 1,Bracket,450,55,407,452.0
+2026-04-21,Shift 1,CNC Milling 1,Gear Housing,450,90,249,193.0
+2026-06-25,Shift 3,cnc lathe 2,Flange,450,70,320,327.0
+2026-04-01,Shift 2,press 1,Shaft,450,40,560,576.0
+2026-08-01,Shift 1,VMC 1,Shaft,450,40,560,361.0
+20/08/2026,Shift 3,VMC 1,Bracket,450,55,407,359.0
+14/09/2026,Shift 1,CNC Milling 1,Flange,450,70,320,299.0
+2026-05-02,Shift 2,CNC Lathe 2,Flange,450,70,320,350.0
+2026-09-05,Shift 1,CNC Lathe 2,Flange,450,70,320,347.0
+2026-07-24,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,144.0
+2026-07-18,Shift 2,Press 1,Flange,450,70,320,344.0
+01/08/2026,Shift 2,CNC Lathe 1, Flange,450,70,320,233.0
+2026-05-08,Shift 3,Press 1,Flange,450,70,320,2480.0
+21/09/2026,Shift 1,Press 1,Gear Housing,450,90,249,271.0
+2026-07-04,Shift 1,Assembly Line 1,Valve Body,450,110,203,188.0
+09/04/2026,Shift 3,CNC Lathe 2,Bracket,450,55,407,422.0
+22/08/2026,Shift 3,Press 1,Valve Body,450,110,203,218.0
+2026-05-15,Shift 2,CNC Lathe 2,Bracket,450,55,407,381.0
+2026-05-11,Shift 2,Press 1,Shaft,450,40,560,557.0
+2026-08-05,Shift 3,Press 1,Gear Housing,450,90,249,281.0
+08/09/2026,Shift 3,VMC 1,Shaft,450,40,560,487.0
+2026-09-12,Shift 1,CNC Lathe 2,Shaft,450,40,560,609.0
+2026-05-12,Shift 3,Press 1,Gear Housing,450,90,249,254.0
+2026-05-05,Shift 2,CNC Lathe 2,Bracket,450,55,407,424.0
+2026-07-08,Shift 2,VMC 1,Gear Housing,450,90,249,252.0
+2026-07-22,Shift 2,CNC Lathe 1,FLANGE ,450,70,320,338.0
+2026-08-29,Shift 3,Assembly Line 1,Gear Housing,450,90,249,239.0
+2026-04-09,Shift 2,CNC Lathe 1,Valve Body,450,110,203,203.0
+2026-09-19,Shift 3,VMC 1,Bracket,450,55,407,445.0
+2026-09-09,Shift 3,CNC Milling 1,Shaft,450,40,560,596.0
+2026-04-16,Shift 2,Assembly Line 1,Bracket,450,55,407,454.0
+09/05/2026,Shift 2,CNC Lathe 1,Valve Body,450,110,203,167.0
+2026-04-18,Shift 3,Assembly Line 1,Valve Body,450,110,203,183.0
+2026-04-11,Shift 1,CNC Lathe 1,Shaft,450,40,560,549.0
+2026-08-03,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,246.0
+15/04/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,238.0
+2026-07-04,Shift 1,VMC 1,Gear Housing,450,90,249,256.0
+07/04/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,221.0
+2026-04-23,Shift 2,VMC 1,Bracket,450,55,407,402.0
+2026-07-03,Shift 1,Press 1,Gear Housing,450,90,249,262.0
+2026-04-04,Shift 2,VMC 1,gear housing,450,90,249,258.0
+2026-08-03,Shift 3,Press 1,SHAFT ,450,40,560,426.0
+2026-05-14,Shift 2,CNC Milling 1,Bracket,450,55,407,397.0
+2026-07-09,Shift 1,CNC Lathe 1,Valve Body,450,110,203,234.0
+2026-05-13,Shift 2,CNC Milling 1,Shaft,450,40,560,426.0
+2026-07-15,Shift 3,CNC Lathe 2,Flange,450,70,320,318.0
+2026-08-13,Shift 3,VMC 1,Valve Body,450,110,203,210.0
+2026-04-22,Shift 1,CNC Milling 1,Flange,450,70,320,
+2026-09-15,Shift 2,CNC Milling 1,Shaft,450,40,560,576.0
+2026-05-27,Shift 2,Assembly Line 1,Gear Housing,450,90,249,195.0
+2026-06-27,Shift 2,VMC 1,BRACKET ,450,55,407,424.0
+2026-07-21,Shift 2,Press 1,Bracket,450,55,407,442.0
+15/04/2026,Shift 3,CNC Milling 1,Flange,450,70,320,295.0
+27/06/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,277.0
+2026-08-07,Shift 1,CNC Lathe 2,Valve Body,450,110,203,223.0
+2026-07-14,Shift 2,Assembly Line 1,Shaft,450,40,560,558.0
+2026-09-10,Shift 1,VMC 1,Shaft,450,40,560,507.0
+2026-08-10,Shift 2,CNC Lathe 2,Flange,450,70,320,315.0
+2026-05-16,Shift 1,CNC Lathe 2, Bracket,450,55,407,467.0
+2026-04-08,Shift 1,CNC Lathe 2,Flange,450,70,320,341.0
+2026-09-07,Shift 1,Assembly Line 1,Valve Body,450,110,203,227.0
+2026-04-23,Shift 2,CNC Milling 1,Shaft,450,40,560,585.0
+2026-04-21,Shift 1,Assembly Line 1,Shaft,450,40,560,454.0
+2026-04-30,Shift 2,CNC Lathe 2,Bracket,450,55,407,436.0
+2026-09-04,Shift 1,CNC Milling 1,Flange,450,70,320,341.0
+2026-04-20,Shift 3,Assembly Line 1,Bracket,450,55,407,432.0
+2026-08-26,Shift 3,Press 1,Flange,450,70,320,308.0
+2026-04-27,Shift 2,VMC-1,Shaft,450,40,560,640.0
+2026-06-08,Shift 1,CNC Lathe 1,Flange,450,70,320,323.0
+2026-04-04,Shift 1,Assembly Line 1,Flange,450,70,320,292.0
+10/09/2026,Shift 2,VMC 1,Bracket,450,55,407,412.0
+19/06/2026,Shift 2,CNC Lathe 1,Shaft,450,40,560,589.0
+28/08/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,250.0
+2026-08-29,Shift 2,CNC-Milling-1,Flange,450,70,320,276.0
+2026-07-25,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,204.0
+13/07/2026,Shift 1,Press 1,Gear Housing,450,90,249,254.0
+2026-04-22,Shift 2,CNC Milling 1,Valve Body,450,110,203,110.0
+2026-09-18,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,239.0
+2026-06-04,Shift 3,CNC Lathe 1,Bracket,450,55,407,277.0
+2026-06-10,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,257.0
+2026-04-20,Shift 2, CNC Lathe 1,Shaft,450,40,560,494.0
+2026-05-05,Shift 3,CNC Lathe 1,Bracket,450,55,407,405.0
+2026-04-08,Shift 3,CNC Lathe 2,Shaft,450,40,560,458.0
+2026-07-08,Shift 1,CNC Lathe 1,Flange,450,70,320,322.0
+2026-05-30,Shift 3,CNC Milling 1,Flange,450,70,320,340.0
+2026-05-29,Shift 2,Assembly Line 1,Valve Body,450,110,203,209.0
+2026-08-15,Shift 2,Press 1,Bracket,450,55,407,399.0
+2026-06-29,Shift 3,VMC 1,Valve Body,450,110,203,190.0
+2026-08-13,Shift 1,Press-1,Flange,450,70,320,333.0
+2026-06-20,Shift 2,Assembly Line 1,Bracket,450,55,407,448.0
+2026-07-07,Shift 2,CNC Lathe 1,Flange,450,70,320,338.0
+21/04/2026,Shift 2,CNC Milling 1,Flange,450,70,320,306.0
+2026-08-28,Shift 1,CNC Lathe 1,Valve Body,450,110,203,208.0
+2026-04-17,Shift 2,VMC 1,shaft,450,40,560,585.0
+2026-09-07,Shift 1,CNC Lathe 1,Valve-Body,450,110,203,180.0
+2026-06-27,Shift 2,CNC Lathe 1,Flange,450,70,320,324.0
+2026-07-29,Shift 1,CNC Lathe 1,Valve Body,450,110,203,219.0
+2026-07-13,Shift 2,CNC Lathe 2,Shaft,450,40,560,521.0
+18/09/2026,Shift 3,VMC 1,Shaft,450,40,560,536.0
+23/07/2026,Shift 1,ASSEMBLY LINE 1 ,Flange,450,70,320,342.0
+2026-07-07,Shift 1,VMC 1,Shaft,450,40,560,598.0
+2026-08-21,Shift 3,Assembly Line 1,Valve Body,450,110,203,190.0
+2026-07-23,Shift 1,CNC Milling 1,Shaft,450,40,560,586.0
+2026-06-04,Shift 2,Assembly Line 1,Shaft,450,40,560,519.0
+2026-06-30,Shift 1,Assembly Line 1,Shaft,450,40,560,508.0
+2026-06-15,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,250.0
+2026-09-25,Shift 3,CNC Lathe 2,Shaft,450,40,560,498.0
+18/09/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,382.0
+18/07/2026,Shift 1,Assembly Line 1,flange,450,70,320,275.0
+2026-07-15,Shift 2,VMC 1,Valve Body,450,110,203,174.0
+28/07/2026,Shift 1,Press 1,Gear Housing,450,90,249,291.0
+2026-04-20,Shift 2,VMC 1,Flange,450,70,320,335.0
+02/09/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,242.0
+2026-07-11,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,241.0
+2026-06-25,Shift 3,VMC 1,Shaft,450,40,560,523.0
+2026-08-27,Shift 1,VMC 1,Bracket,450,55,407,404.0
+2026-05-15,Shift 1,Press 1,Flange,450,70,320,368.0
+10/04/2026,Shift 3,Press 1,Shaft,450,40,560,486.0
+2026-06-29,Shift 1,CNC Lathe 2,Shaft,450,40,560,477.0
+2026-08-04,Shift 2,Assembly Line 1,Bracket,450,55,407,481.0
+2026-06-01,Shift 3,CNC Lathe 2,Valve Body,450,110,203,214.0
+2026-06-04,Shift 3,ASSEMBLY LINE 1 ,Bracket,450,55,407,332.0
+2026-09-09,Shift 2,CNC Lathe 2,Flange,450,70,320,321.0
+2026-07-20,Shift 2,Assembly Line 1,Bracket,450,55,407,372.0
+03/09/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,228.0
+2026-07-09,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,237.0
+2026-06-25,Shift 3,Assembly Line 1,Gear Housing,450,90,249,254.0
+09/06/2026,Shift 3,Assembly Line 1,Bracket,450,55,407,411.0
+15/05/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,404.0
+2026-08-29,Shift 3,CNC Milling 1,Valve Body,450,110,203,155.0
+2026-05-29,Shift 2,CNC Lathe 2,Shaft,450,40,560,594.0
+2026-05-12,Shift 2,Press 1,Bracket,450,55,407,416.0
+16/05/2026,Shift 2,CNC-Milling-1,Flange,450,70,320,341.0
+2026-05-13,Shift 3,Assembly Line 1,Valve Body,450,110,203,201.0
+15/07/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,209.0
+2026-04-27,Shift 1,Assembly Line 1,Bracket,450,55,407,446.0
+2026-07-24,Shift 3,VMC 1 ,Valve Body,450,110,203,226.0
+22/07/2026,Shift 2,CNC Lathe 2,Valve Body,450,110,203,200.0
+2026-07-31,Shift 3,CNC Milling 1,Shaft,450,40,560,484.0
+2026-05-06,Shift 1,Assembly-Line-1, Shaft,450,40,560,619.0
+2026-09-09,Shift 3,CNC Lathe 1,Flange,450,70,320,324.0
+2026-04-02,Shift 2,CNC Lathe 2,Flange,450,70,320,258.0
+2026-05-18,Shift 2,Assembly Line 1,Flange,450,70,320,251.0
+14/05/2026,Shift 2,CNC Lathe 2,Shaft,450,40,560,585.0
+2026-08-11,Shift 3,Assembly Line 1,Valve Body,450,110,203,196.0
+2026-07-02,Shift 2,CNC Lathe 2,Valve Body,450,110,203,208.0
+04/05/2026,Shift 1,Press 1,Gear Housing,450,90,249,247.0
+18/08/2026,Shift 2,Press 1,Valve Body,450,110,203,193.0
+2026-09-08,Shift 1,Assembly Line 1,Shaft,450,40,560,571.0
+2026-06-20,Shift 3,Press 1,Bracket,450,55,407,404.0
+2026-09-03,Shift 3,VMC 1,Shaft,450,40,560,493.0
+2026-08-25,Shift 3,CNC-Lathe-2,Valve Body,450,110,203,216.0
+21/05/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,248.0
+02/05/2026,Shift 3,Press 1,Gear Housing,450,90,249,256.0
+2026-04-24,Shift 3,CNC Lathe 2,Bracket,450,55,407,452.0
+04/09/2026,Shift 3,CNC Lathe 1,Flange,450,70,320,333.0
+2026-09-02,Shift 3,CNC-Lathe-2,Gear Housing,450,90,249,245.0
+2026-06-06,Shift 1,Assembly Line 1,Bracket,450,55,407,358.0
+2026-07-16,Shift 2,VMC 1,Shaft,450,40,560,538.0
+2026-05-26,Shift 1,Press 1,Valve Body,450,110,203,217.0
+2026-05-19,Shift 2,CNC Lathe 2,Shaft,450,40,560,591.0
+2026-06-24,Shift 3,CNC Milling 1,Flange,450,70,320,294.0
+2026-06-29,Shift 3, Assembly Line 1,Bracket,450,55,407,367.0
+27/08/2026,Shift 3,CNC Lathe 2,Bracket,450,55,407,420.0
+2026-07-04,Shift 3,CNC Milling 1,Flange,450,70,320,189.0
+2026-04-23,Shift 1,VMC 1,Shaft,450,40,560,605.0
+2026-06-15,Shift 1,VMC 1,Flange,450,70,320,308.0
+2026-05-23,Shift 1,CNC Lathe 1,Gear-Housing,450,90,249,242.0
+2026-06-29,Shift 2,CNC Lathe 1,Shaft,450,40,560,602.0
+2026-05-30,Shift 1,CNC Lathe 1, Valve Body,450,110,203,198.0
+26/06/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,432.0
+2026-08-04,Shift 1,VMC 1,Flange,450,70,320,278.0
+22/09/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,353.0
+2026-05-18,Shift 2,VMC 1,Bracket,450,55,407,
+2026-07-25,Shift 1,CNC Milling 1,gear housing,450,90,249,271.0
+2026-05-23,Shift 2,VMC 1,Bracket,450,55,407,452.0
+27/05/2026,Shift 2,CNC Lathe 2,Flange,450,70,320,228.0
+06/05/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,176.0
+2026-09-24,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,165.0
+2026-05-05,Shift 1,CNC Lathe 2,Shaft,450,40,560,498.0
+2026-04-14,Shift 3,CNC Milling 1,Gear Housing,450,90,249,262.0
+2026-08-20,Shift 3,Assembly Line 1,Flange,450,70,320,232.0
+06/07/2026,Shift 1,CNC Milling 1,Flange,450,70,320,304.0
+2026-08-24,Shift 2,CNC Milling 1,Flange,450,70,320,330.0
+2026-05-13,Shift 3,CNC Lathe 1,Valve Body,450,110,203,197.0
+2026-04-22,Shift 2,Assembly Line 1,Gear Housing,450,90,249,256.0
+2026-08-20,Shift 3,CNC Lathe 1,Flange,450,70,320,248.0
+02/06/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,557.0
+2026-09-23,Shift 1,CNC Lathe 2,Bracket,450,55,407,400.0
+2026-09-19,Shift 1,Press 1,Shaft,450,40,560,513.0
+2026-08-21,Shift 2,CNC Milling 1,Shaft,450,40,560,637.0
+2026-06-16,Shift 1,CNC Milling 1,Flange,450,70,320,294.0
+2026-08-25,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,180.0
+2026-06-18,Shift 2,Assembly Line 1,Valve Body,450,110,203,152.0
+2026-04-22,Shift 3,Assembly Line 1,Flange,450,70,320,272.0
+04/05/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,222.0
+16/05/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,256.0
+2026-07-18,Shift 2,VMC 1,Gear Housing,450,90,249,256.0
+2026-09-26,Shift 3,Press 1,Valve Body,450,110,203,122.0
+2026-06-24,Shift 2,CNC Milling 1,Gear Housing,450,90,249,170.0
+15/07/2026,Shift 1,CNC Milling 1,gear housing,450,90,249,198.0
+2026-04-28,Shift 1,Assembly Line 1,Gear Housing,450,90,249,266.0
+21/04/2026,Shift 3,VMC 1,Shaft,450,40,560,485.0
+2026-04-24,Shift 2,CNC Milling 1,Bracket,450,55,407,384.0
+23/06/2026,Shift 3,Press 1,Valve Body,450,110,203,187.0
+2026-08-12,Shift 3,CNC Milling 1,Gear Housing,450,90,249,206.0
+2026-04-27,Shift 2,CNC Lathe 2,Flange,450,70,320,324.0
+2026-09-17,Shift 3,Press 1,Shaft,450,40,560,556.0
+2026-04-11,Shift 1,CNC Milling 1,Gear Housing,450,90,249,247.0
+2026-05-09,Shift 1,CNC Lathe 1,Flange,450,70,320,302.0
+2026-06-30,Shift 3,CNC Lathe 1, Gear Housing,450,90,249,219.0
+2026-07-07,Shift 3,VMC 1,Gear Housing,450,90,249,219.0
+2026-05-04,Shift 2,CNC Lathe 1,Valve Body,450,110,203,201.0
+2026-08-10,Shift 2,VMC 1,Shaft,450,40,560,464.0
+2026-07-09,Shift 1,CNC Milling 1,Bracket,450,55,407,278.0
+2026-06-17,Shift 3,Press 1,Flange,450,70,320,263.0
+2026-06-25,Shift 2,CNC Lathe 1,Bracket,450,55,407,416.0
+30/06/2026,Shift 1,CNC Lathe 2,Bracket,450,55,407,420.0
+2026-06-13,Shift 1,Press 1,Gear Housing,450,90,249,262.0
+2026-08-13,Shift 3,CNC Milling 1,Flange,450,70,320,270.0
+2026-04-21,Shift 2,Press 1,Shaft,450,40,560,454.0
+2026-09-17,Shift 1,CNC Lathe 1,Valve Body,450,110,203,234.0
+19/08/2026,Shift 1,Assembly Line 1,Shaft,450,40,560,315.0
+2026-09-15,Shift 3,Press 1,Flange,450,70,320,296.0
+2026-06-27,Shift 3,Press 1,Flange,450,70,320,281.0
+01/07/2026,Shift 3,Press 1,Gear Housing,450,90,249,224.0
+2026-04-23,Shift 2,Press 1,Gear Housing,450,90,249,242.0
+2026-08-18,Shift 3,CNC Milling 1,Flange,450,70,320,347.0
+2026-08-18,Shift 2,Assembly Line 1,Shaft,450,40,560,558.0
+14/05/2026,Shift 2,Press 1,Flange,450,70,320,330.0
+2026-08-11,Shift 2,CNC Lathe 1,Flange,450,70,320,351.0
+2026-07-01,Shift 1,Press-1,Shaft,450,40,560,615.0
+27/07/2026,Shift 1,CNC Milling 1,Valve Body,450,110,203,187.0
+2026-09-08,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,231.0
+2026-06-15,Shift 1,Press 1,Valve Body,450,110,203,190.0
+19/05/2026,Shift 2,Assembly Line 1,valve body,450,110,203,197.0
+2026-07-18,Shift 2,CNC Milling 1,Bracket,450,55,407,386.0
+2026-06-08,Shift 3,VMC 1,Flange,450,70,320,323.0
+2026-08-25,Shift 1,CNC Milling 1,Flange,450,70,320,323.0
+13/04/2026,Shift 2,Press 1,Gear Housing,450,90,249,242.0
+2026-07-03,Shift 1,CNC Lathe 1,Flange,450,70,320,338.0
+2026-08-21,Shift 3,Press 1,Flange,450,70,320,325.0
+2026-04-23,Shift 1,Assembly Line 1,Gear Housing,450,90,249,250.0
+2026-09-10,Shift 1,ASSEMBLY LINE 1 ,Gear Housing,450,90,249,234.0
+2026-05-06,Shift 2,CNC Lathe 1,Bracket,450,55,407,390.0
+2026-09-16,Shift 3,Assembly Line 1,Shaft,450,40,560,472.0
+2026-05-05,Shift 1,Assembly Line 1,Valve Body,450,110,203,158.0
+2026-07-24,Shift 2,Assembly Line 1,Shaft,450,40,560,423.0
+2026-04-22,Shift 2,CNC Milling 1,Valve Body,450,110,203,110.0
+02/04/2026,Shift 1,CNC-Lathe-1,Bracket,450,55,407,368.0
+2026-05-12,Shift 1,Assembly Line 1,Bracket,450,55,407,382.0
+2026-04-29,Shift 3,CNC Lathe 1,Shaft,450,40,560,540.0
+2026-08-07,Shift 3,CNC Lathe 2,Bracket,450,55,407,443.0
+2026-07-17,Shift 1,CNC Milling 1,Valve Body,450,110,203,219.0
+29/04/2026,Shift 2,Press 1,Flange,450,70,320,343.0
+2026-06-20,Shift 3,VMC 1,Shaft,450,40,560,493.0
+2026-07-25,Shift 2,CNC Lathe 1,Bracket,450,55,407,427.0
+2026-04-03,Shift 1,Press 1,Bracket,450,55,407,421.0
+2026-04-29,Shift 2,CNC Milling 1,Bracket,450,55,407,419.0
+09/09/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,185.0
+08/06/2026,Shift 2,CNC Lathe 2,Shaft,450,40,560,582.0
+2026-07-30,Shift 3,Press 1,Bracket,450,55,407,406.0
+2026-06-06,Shift 3,CNC-Lathe-1,Flange,450,70,320,313.0
+2026-05-21,Shift 1,Press 1,Valve Body,450,110,203,205.0
+2026-07-31,Shift 2,VMC 1,Shaft,450,40,560,601.0
+2026-08-01,Shift 2,CNC Lathe 2,Valve Body,450,110,203,
+23/09/2026,Shift 2,CNC Milling 1,Flange,450,70,320,293.0
+2026-09-14,Shift 1,VMC 1,Valve Body,450,110,203,236.0
+2026-04-21,Shift 1,CNC Lathe 2,Bracket,450,55,407,397.0
+2026-05-22,Shift 3,Assembly Line 1,Flange,450,70,320,277.0
+2026-06-29,Shift 1,VMC 1,Gear Housing,450,90,249,266.0
+09/09/2026,Shift 1,CNC Lathe 1,Bracket,450,55,407,422.0
+2026-08-05,Shift 1,CNC Milling 1,Flange,450,70,320,273.0
+2026-06-20,Shift 2,CNC Lathe 1,Bracket,450,55,407,417.0
+2026-07-10,Shift 1,Press 1,Valve Body,450,110,203,198.0
+2026-08-29,Shift 2,CNC Lathe 1,Bracket,450,55,407,400.0
+2026-07-23,Shift 1,VMC 1,Bracket,450,55,407,348.0
+2026-05-07,Shift 1,CNC Lathe 1,Bracket,450,55,407,414.0
+2026-08-14,Shift 3,CNC Milling 1,Valve Body,450,110,203,180.0
+2026-07-16,Shift 3,CNC Lathe 1,Flange,450,70,320,247.0
+2026-04-27,Shift 3,VMC 1,bracket,450,55,407,347.0
+2026-07-16,Shift 1,CNC Milling 1,Flange,450,70,320,156.0
+2026-06-23,Shift 2,CNC Milling 1,Bracket,450,55,407,304.0
+2026-08-18,Shift 2,CNC Milling 1,Gear Housing,450,90,249,204.0
+2026-09-26,Shift 2,CNC Lathe 1,Valve Body,450,110,203,206.0
+2026-08-10,Shift 1,CNC Milling 1,Flange,450,70,320,219.0
+2026-08-08,Shift 3,Press 1,Shaft,450,40,560,451.0
+27/05/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,348.0
+2026-07-21,Shift 1, Press 1,Shaft,450,40,560,625.0
+2026-08-18,Shift 2,VMC 1 ,Flange,450,70,320,320.0
+2026-04-02,Shift 1,Press 1,Shaft,450,40,560,661.0
+2026-08-13,Shift 3,Press 1,Shaft,450,40,560,491.0
+2026-05-01,Shift 3,Assembly Line 1,Gear Housing,450,90,249,251.0
+29/07/2026,Shift 1,CNC Lathe 2,Shaft,450,40,560,586.0
+2026-05-06,Shift 2,Press 1,Shaft,450,40,560,476.0
+2026-05-27,Shift 1,VMC 1,Valve Body,450,110,203,192.0
+2026-06-09,Shift 2,CNC Lathe 1,shaft,450,40,560,586.0
+2026-06-06,Shift 3,Press 1,Gear Housing,450,90,249,233.0
+2026-05-21,Shift 1,CNC Lathe 1,shaft,450,40,560,547.0
+2026-07-07,Shift 1,Press 1,Bracket,450,55,407,393.0
+2026-04-09,Shift 1,CNC Lathe 2,Valve Body,450,110,203,233.0
+2026-05-26,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,252.0
+2026-08-20,Shift 3,Press 1,GEAR HOUSING ,450,90,249,234.0
+2026-06-15,Shift 2,VMC 1,Valve Body,450,110,203,207.0
+2026-04-30,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,250.0
+2026-07-08,Shift 1,Press 1,Gear Housing,450,90,249,253.0
+2026-07-13,Shift 3,CNC Lathe 2,Bracket,450,55,407,319.0
+2026-04-02,Shift 2,Press 1,Bracket,450,55,407,411.0
+2026-09-04,Shift 3,CNC Lathe 2,Valve Body,450,110,203,215.0
+2026-05-02,Shift 2,CNC Milling 1,Valve Body,450,110,203,218.0
+2026-07-27,Shift 3,Assembly Line 1,Valve Body,450,110,203,197.0
+2026-06-23,Shift 3,CNC Lathe 1,Shaft,450,40,560,557.0
+2026-06-29,Shift 1,Press 1,Flange,450,70,320,304.0
+2026-06-24,Shift 2,Press 1,Valve Body,450,110,203,173.0
+2026-08-14,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,252.0
+28/05/2026,Shift 1,CNC Lathe 2,Flange,450,70,320,363.0
+2026-08-11,Shift 2,CNC Lathe 2,Valve Body,450,110,203,211.0
+2026-09-23,Shift 3,Press 1,Bracket,450,55,407,430.0
+2026-06-24,Shift 1,CNC Lathe 2,Shaft,450,40,560,600.0
+2026-07-15,Shift 1,VMC 1,Flange,450,70,320,364.0
+2026-06-17,Shift 3,CNC Lathe 2,Shaft,450,40,560,558.0
+2026-08-04,Shift 2,Press 1,Shaft,450,40,560,530.0
+2026-05-30,Shift 1,Assembly Line 1,Valve Body,450,110,203,217.0
+2026-09-17,Shift 3,Assembly Line 1,Bracket,450,55,407,393.0
+2026-09-03,Shift 2,CNC Milling 1,Flange,450,70,320,253.0
+2026-08-20,Shift 2,Press 1,Bracket,450,55,407,372.0
+2026-09-14,Shift 2,CNC Lathe 2,Flange,450,70,320,312.0
+2026-07-06,Shift 2,CNC Lathe 2,Flange,450,70,320,311.0
+2026-07-30,Shift 1,VMC 1,Flange,450,70,320,275.0
+2026-04-04,Shift 3,CNC Lathe 1,Shaft,450,40,560,598.0
+08/08/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,147.0
+2026-05-09,Shift 3,CNC Lathe 1,Shaft,450,40,560,538.0
+2026-05-04,Shift 3,CNC-Milling-1,Gear Housing,450,90,249,273.0
+2026-04-09,Shift 3,CNC Milling 1,Gear Housing,450,90,249,134.0
+2026-09-02,Shift 2,CNC Lathe 2,Bracket,450,55,407,424.0
+10/04/2026,Shift 3,VMC 1,Valve Body,450,110,203,203.0
+2026-09-04,Shift 1,VMC 1,Valve Body,450,110,203,200.0
+2026-06-06,Shift 1,Press 1,Shaft,450,40,560,629.0
+2026-05-30,Shift 2,CNC Milling 1,Gear Housing,450,90,249,192.0
+2026-08-27,Shift 3,Press 1,Valve Body,450,110,203,205.0
+2026-09-19,Shift 2,CNC Milling 1,Valve Body,450,110,203,188.0
+2026-06-12,Shift 3,Assembly Line 1,Valve Body,450,110,203,211.0
+2026-09-08,Shift 3,CNC Lathe 2,Flange,450,70,320,271.0
+2026-05-05,Shift 3,CNC Milling 1,Flange,450,70,320,192.0
+20/05/2026,Shift 1,VMC 1,Gear Housing,450,90,249,259.0
+2026-06-01,Shift 3,Press-1,Gear Housing,450,90,249,223.0
+2026-09-18,Shift 3,Assembly Line 1,gear housing,450,90,249,247.0
+2026-08-26,Shift 2,VMC 1,Bracket,450,55,407,420.0
+2026-05-27,Shift 1,Press 1,Shaft,450,40,560,612.0
+2026-05-23,Shift 1,CNC Lathe 2,Flange,450,70,320,331.0
+27/04/2026,Shift 2,press 1,Bracket,450,55,407,427.0
+2026-06-27,Shift 2,Assembly Line 1,Flange,450,70,320,339.0
+2026-04-20,Shift 3,CNC Milling 1,Flange,450,70,320,248.0
+14/04/2026,Shift 3,CNC Lathe 1,Shaft,450,40,560,521.0
+2026-04-24,Shift 1,Assembly Line 1,Flange,450,70,320,334.0
+2026-05-08,Shift 1,VMC 1,Shaft,450,40,560,611.0
+2026-08-18,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,238.0
+2026-07-22,Shift 1,Press 1,Bracket,450,55,407,412.0
+2026-05-12,Shift 3,Assembly Line 1,Flange,450,70,320,333.0
+2026-04-08,Shift 2,CNC Lathe 1,Flange,450,70,320,324.0
+2026-07-11,Shift 1,Press 1,Shaft,450,40,560,578.0
+2026-05-12,Shift 1,CNC Lathe 1,BRACKET ,450,55,407,431.0
+2026-04-10,Shift 2,Press 1,valve body,450,110,203,224.0
+23/09/2026,Shift 2,Assembly Line 1,bracket,450,55,407,369.0
+2026-09-21,Shift 2,CNC Milling 1,Bracket,450,55,407,429.0
+20/08/2026,Shift 2,CNC Lathe 2,Flange,450,70,320,334.0
+2026-08-14,Shift 1,Press 1,Valve Body,450,110,203,233.0
+2026-08-28,Shift 2,CNC Lathe 1,Shaft,450,40,560,596.0
+2026-09-23,Shift 3,CNC Milling 1,Valve Body,450,110,203,193.0
+2026-07-17,Shift 1,VMC 1,Shaft,450,40,560,495.0
+2026-08-25,Shift 1,Press 1,Shaft,450,40,560,531.0
+2026-09-12,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,252.0
+2026-08-07,Shift 3,CNC Milling 1,Gear Housing,450,90,249,182.0
+2026-08-13,Shift 1,CNC Lathe 1,valve body,450,110,203,229.0
+2026-07-08,Shift 3,CNC Lathe 1,Shaft,450,40,560,503.0
+2026-06-24,Shift 2,VMC 1,Flange,450,70,320,226.0
+2026-05-09,Shift 3,Press 1,Valve Body,450,110,203,178.0
+21/09/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,198.0
+2026-08-06,Shift 3,CNC Lathe 2,Shaft,450,40,560,480.0
+2026-09-25,Shift 2,Press 1,Gear Housing,450,90,249,244.0
+2026-05-02,Shift 3,VMC 1,Bracket,450,55,407,304.0
+2026-09-26,Shift 1,CNC Lathe 2,Valve Body,450,110,203,208.0
+2026-07-17,Shift 1,Press 1,Bracket,450,55,407,350.0
+2026-05-09,Shift 2,VMC 1,Gear Housing,450,90,249,256.0
+2026-04-04,Shift 1,Press 1,Gear Housing,450,90,249,244.0
+2026-04-30,Shift 2,CNC Lathe 1,Shaft,450,40,560,519.0
+2026-09-25,Shift 2,Assembly Line 1,Flange,450,70,320,323.0
+2026-09-02,Shift 2,CNC Lathe 1,Shaft,450,40,560,513.0
+09/04/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,569.0
+2026-07-25,Shift 1,Assembly Line 1,Shaft,450,40,560,561.0
+2026-09-03,Shift 3,Press 1,Bracket,450,55,407,401.0
+15/07/2026,Shift 2,CNC Milling 1,Flange,450,70,320,338.0
+2026-06-17,Shift 1,CNC Milling 1,Valve Body,450,110,203,118.0
+2026-07-07,Shift 2,VMC 1,Bracket,450,55,407,439.0
+2026-06-13,Shift 2,VMC 1,Gear Housing,450,90,249,250.0
+2026-05-14,Shift 2,Assembly Line 1,Valve Body,450,110,203,215.0
+2026-04-06,Shift 3,Assembly Line 1,Gear Housing,450,90,249,239.0
+2026-06-03,Shift 1,CNC Lathe 1,Flange,450,70,320,341.0
+2026-07-20,Shift 1,CNC Lathe 1,shaft,450,40,560,544.0
+2026-06-16,Shift 1,Press 1,Shaft,450,40,560,574.0
+11/05/2026,Shift 3,VMC 1,Shaft,450,40,560,598.0
+2026-06-22,Shift 2,Press 1,Gear Housing,450,90,249,269.0
+06/08/2026,Shift 2,Assembly Line 1,Flange,450,70,320,304.0
+2026-04-28,Shift 1,CNC Milling 1,Valve Body,450,110,203,170.0
+2026-04-09,Shift 3,Press 1,Valve Body,450,110,203,153.0
+2026-07-06,Shift 3,Press 1,Gear Housing,450,90,249,105.0
+2026-07-07,Shift 2,CNC Milling 1,SHAFT ,450,40,560,472.0
+2026-05-29,Shift 3,VMC 1,Flange,450,70,320,3190.0
+07/04/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,410.0
+05/09/2026,Shift 1,Assembly Line 1,Gear Housing,450,90,249,277.0
+2026-06-01,Shift 1,CNC Milling 1,Flange,450,70,320,239.0
+2026-07-08,Shift 3,CNC Milling 1,Gear Housing,450,90,249,252.0
+2026-04-25,Shift 2,CNC Lathe 1,Shaft,450,40,560,610.0
+2026-09-07,Shift 1,Press 1,FLANGE ,450,70,320,310.0
+2026-07-15,Shift 1,Assembly Line 1,Shaft,450,40,560,476.0
+2026-08-29,Shift 2,Assembly Line 1,Bracket,450,55,407,369.0
+2026-06-13,Shift 3,Press 1,Valve Body,450,110,203,167.0
+2026-06-29,Shift 2,CNC Lathe 2,Bracket,450,55,407,410.0
+2026-06-30,Shift 1,CNC Milling 1,Gear Housing,450,90,249,231.0
+2026-04-23,Shift 3,CNC Milling 1,Bracket,450,55,407,425.0
+08/06/2026,Shift 2,CNC Lathe 1,Valve Body,450,110,203,200.0
+2026-05-04,Shift 3,Press 1,Valve Body,450,110,203,210.0
+2026-08-28,Shift 1,cnc lathe 2,Shaft,450,40,560,411.0
+2026-08-28,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,272.0
+2026-04-03,Shift 2,Press 1,Gear Housing,450,90,249,230.0
+2026-06-10,Shift 3,CNC Lathe 2,Flange,450,70,320,316.0
+2026-04-03,Shift 3,Assembly Line 1,Valve Body,450,110,203,201.0
+11/06/2026,Shift 3,CNC Lathe 1,Flange,450,70,320,221.0
+2026-07-13,Shift 3,CNC Lathe 1,Shaft,450,40,560,444.0
+01/09/2026,Shift 3,Press 1,Valve Body,450,110,203,191.0
+07/07/2026,Shift 1,CNC Milling 1,Valve Body,450,110,203,185.0
+2026-05-23,Shift 3,CNC Milling 1,Bracket,450,55,407,275.0
+2026-06-15,Shift 2,Assembly Line 1,Bracket,450,55,407,421.0
+2026-07-11,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,262.0
+2026-05-12,Shift 1,VMC 1,Valve Body,450,110,203,213.0
+2026-07-14,Shift 3,CNC Lathe 1,Bracket,450,55,407,361.0
+08/06/2026,Shift 1,cnc milling 1,Shaft,450,40,560,394.0
+2026-04-16,Shift 3,Assembly Line 1,Gear Housing,450,90,249,280.0
+2026-07-25,Shift 2,CNC Milling 1,Flange,450,70,320,338.0
+2026-06-02,Shift 3,CNC Lathe 1,Valve Body,450,110,203,176.0
+2026-04-02,Shift 2,CNC Milling 1,Valve Body,450,110,203,180.0
+2026-07-02,Shift 2,CNC Milling 1,Shaft,450,40,560,475.0
+2026-08-17,Shift 2,CNC Lathe 1,Valve Body,450,110,203,189.0
+2026-07-01,Shift 3,CNC Lathe 2,Valve Body,450,110,203,201.0
+2026-08-24,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,279.0
+2026-04-18,Shift 3,CNC Lathe 1,Valve Body,450,110,203,151.0
+2026-05-29,Shift 3,CNC Lathe 2,Bracket,450,55,407,368.0
+21/04/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,242.0
+2026-06-03,Shift 1,Press 1,Gear Housing,450,90,249,185.0
+2026-04-16,Shift 2,CNC Milling 1,Flange,450,70,320,292.0
+2026-06-01,Shift 1,Assembly Line 1,Bracket,450,55,407,347.0
+2026-05-04,Shift 1,CNC Lathe 2,VALVE BODY ,450,110,203,205.0
+2026-06-10,Shift 1,CNC Milling 1,Gear Housing,450,90,249,244.0
+2026-05-28,Shift 2,Assembly Line 1,Flange,450,70,320,269.0
+2026-07-31,Shift 3,CNC Lathe 1,Flange,450,70,320,265.0
+19/05/2026,Shift 1,CNC Milling 1,Shaft,450,40,560,549.0
+2026-06-16,Shift 1,VMC 1,Valve Body,450,110,203,191.0
+2026-09-19,Shift 2,Assembly Line 1,Gear Housing,450,90,249,256.0
+2026-05-20,Shift 3,CNC Milling 1,Flange,450,70,320,294.0
+2026-07-08,Shift 1,CNC Lathe 2,Valve Body,450,110,203,185.0
+2026-04-18,Shift 1,CNC Lathe 2,Flange,450,70,320,331.0
+2026-04-21,Shift 1,CNC Lathe 1,Shaft,450,40,560,340.0
+2026-08-15,Shift 2,CNC Lathe 2,Flange,450,70,320,288.0
+2026-04-17,Shift 3,CNC Milling 1,Shaft,450,40,560,592.0
+2026-07-23,Shift 3,CNC Lathe 2,Bracket,450,55,407,403.0
+2026-08-31,Shift 2,CNC Lathe 2,Valve Body,450,110,203,205.0
+02/05/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,269.0
+16/07/2026,Shift 2,Press 1,Bracket,450,55,407,423.0
+2026-08-11,Shift 2,press 1,Gear Housing,450,90,249,
+2026-06-13,Shift 2,CNC Lathe 1,Valve Body,450,110,203,212.0
+2026-08-14,Shift 1,Assembly Line 1,Shaft,450,40,560,611.0
+2026-04-17,Shift 1,CNC Lathe 1,Bracket,450,55,407,421.0
+2026-04-14,Shift 2,Assembly Line 1,Valve Body,450,110,203,207.0
+2026-05-27,Shift 3,VMC 1,Bracket,450,55,407,367.0
+2026-09-11,Shift 2,CNC Lathe 2,Shaft,450,40,560,504.0
+2026-09-08,Shift 1,CNC Lathe 1,Shaft,450,40,560,544.0
+2026-06-18,Shift 1,Assembly Line 1,Flange,450,70,320,338.0
+2026-09-12,Shift 3,Press 1,Shaft,450,40,560,535.0
+2026-08-15,Shift 2,VMC 1,Shaft,450,40,560,585.0
+17/07/2026,Shift 1,Assembly Line 1,gear housing,450,90,249,254.0
+2026-05-28,Shift 2,Press 1,GEAR HOUSING ,450,90,249,270.0
+2026-09-10,Shift 3,Press 1,Flange,450,70,320,243.0
+2026-08-03,Shift 2,VMC 1,Flange,450,70,320,249.0
+2026-08-05,Shift 1,VMC 1,Valve Body,450,110,203,224.0
+2026-08-05,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,164.0
+2026-06-18,Shift 3,CNC Lathe 2,Bracket,450,55,407,381.0
+2026-08-11,Shift 3,CNC Milling 1,Bracket,450,55,407,360.0
+2026-09-12,Shift 1,VMC 1,Gear Housing,450,90,249,217.0
+2026-08-15,Shift 1,CNC Milling 1,flange,450,70,320,324.0
+26/05/2026,Shift 3,CNC Milling 1,valve body,450,110,203,221.0
+2026-06-13,Shift 3,CNC Lathe 2,Bracket,450,55,407,387.0
+2026-09-15,Shift 3,CNC Lathe 2,Shaft,450,40,560,539.0
+2026-06-26,Shift 3,CNC Lathe 2,Valve Body,450,110,203,183.0
+2026-04-09,Shift 3,CNC Lathe 1,Shaft,450,40,560,459.0
+2026-05-20,Shift 2,CNC Lathe 2,Bracket,450,55,407,348.0
+2026-09-24,Shift 3,Press 1,Gear Housing,450,90,249,207.0
+2026-06-06,Shift 3,Assembly Line 1,Flange,450,70,320,286.0
+2026-06-20,Shift 1,CNC Milling 1,Gear Housing,450,90,249,
+16/09/2026,Shift 1,CNC Milling 1,Shaft,450,40,560,591.0
+2026-08-27,Shift 2,CNC Lathe 2,shaft,450,40,560,537.0
+11/06/2026,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,225.0
+2026-05-25,Shift 2,CNC Lathe 1,Shaft,450,40,560,514.0
+04/09/2026,Shift 2,Press 1,Bracket,450,55,407,404.0
+2026-09-21,Shift 2,CNC Lathe 2,Shaft,450,40,560,628.0
+23/04/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,206.0
+2026-07-30,Shift 2,CNC Lathe 1,Bracket,450,55,407,374.0
+2026-06-20,Shift 3,CNC Lathe 2,Flange,450,70,320,357.0
+2026-04-17,Shift 2,Assembly Line 1,Gear Housing,450,90,249,206.0
+2026-09-23,Shift 1,CNC Lathe 1,Shaft,450,40,560,548.0
+2026-07-09,Shift 2,VMC 1,Flange,450,70,320,306.0
+2026-05-22,Shift 3,CNC LATHE 1 ,Flange,450,70,320,296.0
+2026-07-17,Shift 3,CNC Milling 1,Bracket,450,55,407,162.0
+07/08/2026,Shift 2,CNC Lathe 2,Shaft,450,40,560,604.0
+2026-07-10,Shift 1,CNC Lathe 2,Bracket,450,55,407,405.0
+2026-09-07,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,153.0
+2026-05-05,Shift 3,Press 1,Shaft,450,40,560,537.0
+2026-09-16,Shift 2,VMC 1,Gear Housing,450,90,249,248.0
+2026-09-11,Shift 3,CNC Milling 1,Gear Housing,450,90,249,272.0
+2026-04-21,Shift 1,Press 1,Valve Body,450,110,203,220.0
+2026-08-04,Shift 2,CNC Lathe 1,Bracket,450,55,407,439.0
+2026-08-14,Shift 2,Assembly Line 1,Bracket,450,55,407,464.0
+01/07/2026,Shift 1,CNC LATHE 2 ,Gear Housing,450,90,249,253.0
+2026-08-01,Shift 3,CNC Milling 1,Bracket,450,55,407,431.0
+2026-05-04,Shift 1,CNC Milling 1,Shaft,450,40,560,405.0
+11/07/2026,Shift 2,CNC Lathe 2,Flange,450,70,320,324.0
+2026-09-03,Shift 3,Assembly Line 1,Gear Housing,450,90,249,204.0
+2026-09-14,Shift 3,Press 1,Gear Housing,450,90,249,255.0
+20/06/2026,Shift 2,CNC Milling 1,Flange,450,70,320,283.0
+2026-06-18,Shift 2,CNC Lathe 2,Shaft,450,40,560,639.0
+2026-08-12,Shift 1,CNC Milling 1,Shaft,450,40,560,536.0
+2026-07-21,Shift 1,CNC Lathe 1,bracket,450,55,407,426.0
+22/08/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,240.0
+2026-05-11,Shift 1,Assembly Line 1,Shaft,450,40,560,593.0
+2026-06-13,Shift 1,CNC Milling 1,Shaft,450,40,560,
+2026-06-01,Shift 2,VMC 1,Shaft,450,40,560,533.0
+2026-08-20,Shift 2,CNC Milling 1,Valve Body,450,110,203,215.0
+2026-07-13,Shift 1,VMC 1,Bracket,450,55,407,330.0
+2026-05-27,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,179.0
+25/07/2026,Shift 3,VMC 1,Shaft,450,40,560,608.0
+2026-08-12,Shift 1,Press 1,Gear Housing,450,90,249,235.0
+2026-05-15,Shift 2,Assembly Line 1,Shaft,450,40,560,544.0
+2026-05-16,Shift 1,Assembly Line 1,Shaft,450,40,560,525.0
+2026-07-31,Shift 1,CNC Lathe 1,Bracket,450,55,407,376.0
+24/09/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,531.0
+08/04/2026,Shift 3,Assembly Line 1,Valve Body,450,110,203,170.0
+2026-04-17,Shift 2,CNC Lathe 2,Flange,450,70,320,302.0
+2026-07-29,Shift 3,Assembly Line 1,Bracket,450,55,407,361.0
+2026-09-05,Shift 2,Press 1,Gear Housing,450,90,249,262.0
+2026-07-11,Shift 3,VMC 1,Bracket,450,55,407,385.0
+2026-05-08,Shift 1,CNC Milling 1,Valve Body,450,110,203,207.0
+2026-04-07,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,267.0
+2026-09-21,Shift 2,CNC Lathe 1,Valve Body,450,110,203,214.0
+27/07/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,406.0
+01/04/2026,Shift 2,Assembly Line 1,Bracket,450,55,407,481.0
+22/09/2026,Shift 2,CNC Lathe 2,Bracket,450,55,407,394.0
+21/08/2026,Shift 1,VMC 1,Shaft,450,40,560,580.0
+2026-06-29,Shift 1,CNC Milling 1,Bracket,450,55,407,440.0
+24/06/2026,Shift 3,Assembly Line 1,Bracket,450,55,407,446.0
+2026-07-24,Shift 1,CNC Milling 1,Bracket,450,55,407,421.0
+2026-07-10,Shift 3,Assembly Line 1,Gear Housing,450,90,249,245.0
+2026-06-04,Shift 1,CNC Lathe 1,Valve Body,450,110,203,209.0
+2026-06-02,Shift 3,Assembly Line 1,Valve Body,450,110,203,194.0
+2026-05-13,Shift 2,VMC 1,Bracket,450,55,407,456.0
+2026-04-25,Shift 2,CNC Lathe 2,Bracket,450,55,407,442.0
+2026-06-20,Shift 1,CNC Lathe 1,Shaft,450,40,560,364.0
+2026-09-18,Shift 2,Assembly Line 1,Bracket,450,55,407,437.0
+2026-07-22,Shift 1,CNC Lathe 2,Flange,450,70,320,254.0
+17/08/2026,Shift 3, Press 1,Valve Body,450,110,203,217.0
+07/04/2026,Shift 1,Press 1,Shaft,450,40,560,430.0
+2026-09-12,Shift 1,CNC Lathe 1,Valve Body,450,110,203,194.0
+2026-05-11,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,208.0
+2026-07-10,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,249.0
+2026-05-29,Shift 2,Press 1,Flange,450,70,320,325.0
+2026-06-13,Shift 3,Assembly Line 1,Shaft,450,40,560,627.0
+2026-08-14,Shift 1,CNC Lathe 2,Bracket,450,55,407,450.0
+2026-04-28,Shift 3,CNC Milling 1,Bracket,450,55,407,415.0
+2026-05-08,Shift 3,Assembly Line 1,Valve Body,450,110,203,214.0
+2026-09-04,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,200.0
+2026-08-13,Shift 2,Assembly Line 1,Shaft,450,40,560,536.0
+2026-06-13,Shift 3,CNC Lathe 1,Shaft,450,40,560,471.0
+2026-08-08,Shift 2,CNC Lathe 1,Shaft,450,40,560,556.0
+2026-05-08,Shift 1,Press 1,Bracket,450,55,407,406.0
+2026-06-04,Shift 3,CNC Milling 1, Flange,450,70,320,337.0
+2026-04-10,Shift 2,assembly line 1,Shaft,450,40,560,588.0
+2026-06-15,Shift 3,Assembly Line 1,Gear Housing,450,90,249,245.0
+2026-05-01,Shift 1,CNC Milling 1,Gear Housing,450,90,249,235.0
+2026-07-22,Shift 1,CNC Milling 1,valve body,450,110,203,201.0
+23/06/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,163.0
+2026-08-18,Shift 3,cnc lathe 1,Bracket,450,55,407,412.0
+2026-06-18,Shift 1,CNC Lathe 2,Valve Body,450,110,203,200.0
+2026-06-26,Shift 2,CNC Milling 1,Valve Body,450,110,203,206.0
+2026-09-05,Shift 3,CNC Lathe 1,Valve Body,450,110,203,209.0
+12/06/2026,Shift 1,CNC Milling 1,Valve Body,450,110,203,158.0
+2026-08-26,Shift 1,CNC Milling 1,Valve Body,450,110,203,185.0
+2026-04-25,Shift 1,CNC Lathe 2,Shaft,450,40,560,547.0
+2026-05-20,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,199.0
+2026-06-24,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,265.0
+2026-07-25,Shift 1,CNC Lathe 2,Bracket,450,55,407,358.0
+2026-09-01,Shift 3,VMC 1,Flange,450,70,320,317.0
+2026-07-08,Shift 1,Assembly Line 1,Flange,450,70,320,320.0
+2026-08-10,Shift 2,Press 1,Bracket,450,55,407,459.0
+2026-05-19,Shift 1,Press 1,Gear Housing,450,90,249,235.0
+09/09/2026,Shift 2,Press 1,Bracket,450,55,407,277.0
+2026-07-13,Shift 2,Assembly Line 1,Valve Body,450,110,203,240.0
+05/06/2026,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,208.0
+2026-07-20,Shift 3,CNC LATHE 2 ,Flange,450,70,320,313.0
+2026-07-30,Shift 1,Assembly Line 1,shaft,450,40,560,480.0
+07/08/2026,Shift 1,vmc 1,Bracket,450,55,407,400.0
+2026-05-16,Shift 3,VMC 1,Shaft,450,40,560,596.0
+2026-09-04,Shift 2,CNC Milling 1,Valve Body,450,110,203,183.0
+2026-04-27,Shift 2,CNC-Lathe-1,Gear Housing,450,90,249,274.0
+25/04/2026,Shift 3,VMC 1,Valve Body,450,110,203,206.0
+2026-04-13,Shift 3,CNC Milling 1,Bracket,450,55,407,296.0
+2026-05-30,Shift 1,CNC Lathe 2,Shaft,450,40,560,647.0
+2026-04-21,Shift 3,Press 1,Bracket,450,55,407,424.0
+2026-06-17,Shift 3,VMC 1,Gear Housing,450,90,249,253.0
+08/04/2026,Shift 3,Press 1,Flange,450,70,320,286.0
+2026-08-12,Shift 3,CNC Lathe 2,Bracket,450,55,407,397.0
+04/04/2026,Shift 2,Press 1,Flange,450,70,320,223.0
+21/08/2026,Shift 2,Assembly Line 1,Flange,450,70,320,350.0
+2026-05-22,Shift 1,Press 1,Shaft,450,40,560,600.0
+27/07/2026,Shift 2,VMC 1,Bracket,450,55,407,420.0
+2026-08-06,Shift 3,VMC 1,Gear Housing,450,90,249,254.0
+2026-08-26,Shift 3,VMC 1,Gear Housing,450,90,249,243.0
+29/06/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,251.0
+2026-04-24,Shift 2,Press 1,Flange,450,70,320,319.0
+2026-05-07,Shift 2,Press 1,Bracket,450,55,407,379.0
+2026-09-18,Shift 3,Press 1,Bracket,450,55,407,335.0
+2026-05-18,Shift 1,CNC Milling 1,Valve Body,450,110,203,198.0
+2026-04-18,Shift 2,CNC Lathe 1,Flange,450,70,320,336.0
+16/07/2026,Shift 2,CNC Milling 1,Valve Body,450,110,203,229.0
+14/09/2026,Shift 1,CNC Lathe 1,Bracket,450,55,407,433.0
+2026-07-17,Shift 2,Press 1,Gear Housing,450,90,249,242.0
+2026-04-16,Shift 3,CNC Lathe 2,Flange,450,70,320,287.0
+2026-08-17,Shift 1,CNC Lathe 1,Flange,450,70,320,364.0
+2026-08-26,Shift 1,CNC Lathe 2,Flange,450,70,320,335.0
+2026-08-03,Shift 1,VMC 1,Gear Housing,450,90,249,255.0
+30/07/2026,Shift 1,CNC Lathe 1,Shaft,450,40,560,569.0
+2026-07-13,Shift 2,VMC 1,Gear Housing,450,90,249,249.0
+2026-08-06,Shift 2,CNC Lathe 2,Valve-Body,450,110,203,229.0
+03/06/2026,Shift 1,VMC 1,Bracket,450,55,407,481.0
+2026-09-10,Shift 3,CNC Milling 1,Bracket,450,55,407,375.0
+2026-04-30,Shift 2,VMC 1,Flange,450,70,320,350.0
+2026-09-01,Shift 2,CNC Lathe 1,Valve Body,450,110,203,202.0
+2026-09-07,Shift 2,Press 1,Valve Body,450,110,203,211.0
+29/08/2026,Shift 1,CNC Milling 1,Gear Housing,450,90,249,258.0
+02/05/2026,Shift 2,Press 1,Bracket,450,55,407,420.0
+2026-09-02,Shift 1,CNC Lathe 1,valve body,450,110,203,202.0
+11/08/2026,Shift 3,Press 1,Flange,450,70,320,303.0
+2026-05-07,Shift 3,Press 1,Gear Housing,450,90,249,230.0
+2026-08-01,Shift 2,VMC 1,Bracket,450,55,407,412.0
+24/07/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,224.0
+2026-05-09,Shift 1,Assembly Line 1,Flange,450,70,320,336.0
+2026-05-19,Shift 1,CNC Lathe 2,Valve Body,450,110,203,230.0
+16/06/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,471.0
+2026-08-04,Shift 2, CNC Lathe 2,Gear Housing,450,90,249,261.0
+2026-09-02,Shift 3,VMC 1,Valve Body,450,110,203,189.0
+2026-06-18,Shift 1,CNC Lathe 1,Flange,450,70,320,
+2026-08-25,Shift 3,CNC Lathe 1,Flange,450,70,320,308.0
+2026-06-12,Shift 2,CNC Lathe 2,Valve Body,450,110,203,163.0
+2026-08-11,Shift 3,VMC 1,Gear Housing,450,90,249,189.0
+2026-07-18,Shift 2,Assembly Line 1,Valve Body,450,110,203,215.0
+2026-05-30,Shift 1, VMC 1,Gear Housing,450,90,249,252.0
+04/04/2026,Shift 2,CNC Lathe 1,Valve Body,450,110,203,171.0
+2026-09-03,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,254.0
+15/09/2026,Shift 1,cnc lathe 1,Gear Housing,450,90,249,231.0
+2026-06-01,Shift 2,CNC Lathe 2,Flange,450,70,320,316.0
+20/05/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,182.0
+2026-08-13,Shift 3,Assembly Line 1,Bracket,450,55,407,408.0
+2026-05-05,Shift 1,CNC Lathe 1,Valve Body,450,110,203,214.0
+2026-05-02,Shift 3,CNC Lathe 2,Valve Body,450,110,203,206.0
+2026-08-31,Shift 1,Press 1,Bracket,450,55,407,421.0
+2026-04-14,Shift 3,ASSEMBLY LINE 1 ,Shaft,450,40,560,526.0
+2026-07-29,Shift 2,Press 1,Valve Body,450,110,203,187.0
+25/06/2026,Shift 3,CNC Milling 1,Valve Body,450,110,203,204.0
+2026-05-05,Shift 2,Assembly Line 1,Shaft,450,40,560,521.0
+16/09/2026,Shift 3,Press 1,Valve Body,450,110,203,171.0
+2026-06-22,Shift 2,CNC Lathe 1,Flange,450,70,320,340.0
+2026-06-11,Shift 3,Press 1,Gear Housing,450,90,249,249.0
+10/07/2026,Shift 3,CNC Lathe 2,Flange,450,70,320,293.0
+2026-04-01,Shift 3,CNC Lathe 2,Flange,450,70,320,267.0
+2026-09-19,Shift 3,CNC Milling 1,Shaft,450,40,560,356.0
+2026-08-28,Shift 1,Press 1,Flange,450,70,320,308.0
+2026-04-10,Shift 3,CNC Milling 1,Flange,450,70,320,259.0
+2026-08-17,Shift 1,CNC Lathe 2,Valve Body,450,110,203,218.0
+2026-07-03,Shift 2,Press 1,Flange,450,70,320,312.0
+2026-05-25,Shift 2,Assembly Line 1,Shaft,450,40,560,497.0
+05/09/2026,Shift 2,CNC Milling 1,Shaft,450,40,560,497.0
+02/09/2026,Shift 3,Assembly Line 1,Bracket,450,55,407,408.0
+2026-08-03,Shift 3,CNC Milling 1,Flange,450,70,320,-291.0
+2026-04-11,Shift 1,Press 1,Valve Body,450,110,203,201.0
+2026-04-18,Shift 1,CNC Milling 1,Valve Body,450,110,203,205.0
+2026-05-21,Shift 3,Press 1,Bracket,450,55,407,384.0
+2026-08-13,Shift 3,CNC Lathe 1,Bracket,450,55,407,432.0
+2026-08-21,Shift 2,Press-1,Gear Housing,450,90,249,287.0
+2026-05-09,Shift 3,VMC 1,Flange,450,70,320,331.0
+2026-05-15,Shift 2,VMC 1,Flange,450,70,320,275.0
+2026-08-19,Shift 2,CNC Milling 1,Flange,450,70,320,262.0
+2026-08-28,Shift 1,CNC Milling 1,bracket,450,55,407,453.0
+2026-07-27,Shift 3,CNC Lathe 1,Valve Body,450,110,203,198.0
+2026-08-17,Shift 3,CNC Lathe 2,Bracket,450,55,407,362.0
+2026-09-12,Shift 1,Press 1,Flange,450,70,320,250.0
+27/07/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,176.0
+2026-05-19,Shift 1,CNC Lathe 1,Flange,450,70,320,339.0
+30/07/2026,Shift 2,Assembly Line 1,Bracket,450,55,407,348.0
+2026-08-19,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,231.0
+2026-09-26,Shift 3,CNC Lathe 1,Shaft,450,40,560,462.0
+2026-09-07,Shift 2,VMC 1,Flange,450,70,320,297.0
+2026-07-27,Shift 3,CNC Milling 1,Bracket,450,55,407,342.0
+2026-08-19,Shift 2,CNC Lathe 1,Bracket,450,55,407,387.0
+18/05/2026,Shift 3,CNC Lathe 2,Shaft,450,40,560,597.0
+2026-04-29,Shift 1,CNC Lathe 2,Valve Body,450,110,203,188.0
+2026-04-06,Shift 3,VMC 1,Shaft,450,40,560,551.0
+17/08/2026,Shift 2,Assembly Line 1,Valve Body,450,110,203,224.0
+2026-08-31,Shift 1,VMC 1,Shaft,450,40,560,508.0
+2026-04-02,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,246.0
+2026-07-11,Shift 2,Assembly Line 1,Gear Housing,450,90,249,268.0
+13/04/2026,Shift 3,CNC Lathe 2,Shaft,450,40,560,428.0
+2026-08-26,Shift 2,CNC Milling 1,Shaft,450,40,560,586.0
+19/06/2026,Shift 1,VMC 1,Gear Housing,450,90,249,263.0
+2026-04-22,Shift 1,VMC 1,Valve Body,450,110,203,144.0
+2026-06-20,Shift 2,Press 1,Shaft,450,40,560,582.0
+2026-05-04,Shift 2,CNC Lathe 2,Shaft,450,40,560,623.0
+2026-09-01,Shift 2,CNC Lathe 2,Shaft,450,40,560,599.0
+2026-07-25,Shift 1,CNC Lathe 1,Shaft,450,40,560,608.0
+2026-08-11,Shift 1,Press 1,Bracket,450,55,407,391.0
+2026-08-15,Shift 2,Assembly Line 1,Gear Housing,450,90,249,
+2026-09-02,Shift 1,Press 1,Flange,450,70,320,213.0
+2026-04-21,Shift 2,CNC Lathe 1,Bracket,450,55,407,417.0
+2026-09-17,Shift 3,CNC Lathe 1,Bracket,450,55,407,298.0
+2026-05-30,Shift 2,CNC Lathe 2,Bracket,450,55,407,357.0
+2026-07-09,Shift 3,Assembly Line 1,Bracket,450,55,407,391.0
+2026-07-24,Shift 1,Press 1,Flange,450,70,320,263.0
+2026-04-01,Shift 3,Assembly Line 1,Gear Housing,450,90,249,256.0
+2026-07-22,Shift 1,assembly line 1,Gear Housing,450,90,249,270.0
+15/08/2026,Shift 1,VMC 1,Valve Body,450,110,203,-226.0
+17/09/2026,Shift 1,CNC Milling 1,Bracket,450,55,407,382.0
+2026-09-22,Shift 2,CNC Milling 1,Gear Housing,450,90,249,227.0
+2026-05-18,Shift 2,CNC Lathe 1,Flange,450,70,320,308.0
+2026-08-19,Shift 1,CNC Lathe 1,Shaft,450,40,560,625.0
+2026-07-31,Shift 2,Assembly Line 1,Gear Housing,450,90,249,244.0
+2026-07-30,Shift 1,CNC Milling 1,Gear Housing,450,90,249,205.0
+2026-09-21,Shift 2,Press 1,Flange,450,70,320,332.0
+2026-09-14,Shift 3,CNC Milling 1,Shaft,450,40,560,548.0
+2026-09-25,Shift 3,CNC Milling 1,Bracket,450,55,407,334.0
+2026-06-12,Shift 2,VMC 1,Bracket,450,55,407,435.0
+2026-04-28,Shift 2,CNC Lathe 1,Flange,450,70,320,335.0
+2026-07-13,Shift 1,CNC Milling 1,Shaft,450,40,560,606.0
+2026-07-07,Shift 1,CNC Lathe 2,Flange,450,70,320,340.0
+2026-04-17,Shift 3,VMC 1,Bracket,450,55,407,368.0
+2026-04-25,Shift 1,Assembly Line 1,Valve Body,450,110,203,188.0
+2026-05-26,Shift 1,CNC Lathe 1,Shaft,450,40,560,586.0
+20/04/2026,Shift 1,CNC Lathe 2,Shaft,450,40,560,
+2026-06-23,Shift 1,VMC 1,Bracket,450,55,407,-412.0
+27/08/2026,Shift 2,Press 1,Flange,450,70,320,237.0
+04/08/2026,Shift 1,CNC Lathe 1,Shaft,450,40,560,601.0
+2026-06-05,Shift 3,Assembly Line 1,Gear Housing,450,90,249,214.0
+2026-06-30,Shift 2,Press 1,Shaft,450,40,560,552.0
+2026-04-25,Shift 3,CNC Lathe 1,Bracket,450,55,407,419.0
+2026-08-24,Shift 3,CNC Milling 1,Valve Body,450,110,203,165.0
+2026-06-02,Shift 2,Press 1,Gear Housing,450,90,249,264.0
+04/09/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,237.0
+2026-09-07,Shift 3,CNC Lathe 1,Bracket,450,55,407,462.0
+2026-08-08,Shift 1,Assembly Line 1,Valve Body,450,110,203,209.0
+2026-05-07,Shift 3,CNC Milling 1,Shaft,450,40,560,406.0
+2026-06-06,Shift 1,CNC Lathe 1,Bracket,450,55,407,376.0
+2026-06-12,Shift 1, CNC Lathe 2,Flange,450,70,320,303.0
+2026-05-28,Shift 3,Assembly Line 1,Valve Body,450,110,203,131.0
+2026-05-05,Shift 2,Press 1,Valve Body,450,110,203,188.0
+12/09/2026,Shift 1,CNC Milling 1,Bracket,450,55,407,432.0
+2026-05-06,Shift 2,CNC Milling 1,Flange,450,70,320,319.0
+2026-04-30,Shift 1,VMC 1,Gear Housing,450,90,249,263.0
+2026-06-24,Shift 1,Press 1, Flange,450,70,320,
+2026-04-14,Shift 2,Press 1,Flange,450,70,320,255.0
+2026-06-01,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,279.0
+2026-08-22,Shift 2,CNC Milling 1,Bracket,450,55,407,443.0
+2026-06-24,Shift 1,Assembly Line 1,Valve Body,450,110,203,205.0
+13/04/2026,Shift 1,Press 1,Bracket,450,55,407,448.0
+2026-08-20,Shift 1,Press 1,Shaft,450,40,560,556.0
+2026-08-04,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,225.0
+2026-06-18,Shift 2,VMC 1,Gear Housing,450,90,249,254.0
+2026-06-13,Shift 1,CNC Lathe 2,Valve Body,450,110,203,208.0
+2026-07-02,Shift 1,CNC Lathe 2,Flange,450,70,320,353.0
+2026-04-15,Shift 2,Press 1,Valve Body,450,110,203,215.0
+2026-09-17,Shift 2,CNC Milling 1,Gear Housing,450,90,249,246.0
+2026-06-19,Shift 3,Assembly Line 1,Bracket,450,55,407,432.0
+09/05/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,227.0
+2026-04-10,Shift 2, VMC 1,Flange,450,70,320,311.0
+2026-07-03,Shift 3,Press 1,Valve Body,450,110,203,207.0
+2026-05-28,Shift 3,CNC Lathe 1,Valve Body,450,110,203,203.0
+2026-06-17,Shift 3,Assembly Line 1,Valve Body,450,110,203,207.0
+2026-06-27,Shift 1,VMC 1,Shaft,450,40,560,590.0
+2026-09-21,Shift 1,VMC 1,Bracket,450,55,407,4300.0
+2026-04-06,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,232.0
+22/05/2026,Shift 2,Assembly Line 1,Gear Housing,450,90,249,245.0
+2026-04-28,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,252.0
+2026-07-04,Shift 2,CNC LATHE 1 ,Shaft,450,40,560,497.0
+2026-06-19,Shift 1,CNC Milling 1,Bracket,450,55,407,374.0
+30/05/2026,Shift 1,Press 1,Flange,450,70,320,336.0
+2026-07-16,Shift 3,VMC 1,Bracket,450,55,407,383.0
+2026-04-15,Shift 3,Assembly Line 1,Bracket,450,55,407,337.0
+2026-08-12,Shift 2,Assembly Line 1,Valve Body,450,110,203,214.0
+2026-09-22,Shift 1,Press 1,Flange,450,70,320,345.0
+13/08/2026,Shift 2,CNC Milling 1,Gear Housing,450,90,249,225.0
+2026-05-22,Shift 3,VMC 1,Bracket,450,55,407,417.0
+2026-05-28,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,275.0
+2026-07-15,Shift 2,Press 1,Shaft,450,40,560,542.0
+08/06/2026,Shift 2,VMC 1 ,Gear Housing,450,90,249,280.0
+2026-04-20,Shift 3,CNC Lathe 1,Bracket,450,55,407,392.0
+2026-05-29,Shift 3,Press 1,Valve Body,450,110,203,168.0
+2026-08-05,Shift 1,Press 1,Shaft,450,40,560,560.0
+2026-06-10,Shift 2,Press 1,Shaft,450,40,560,579.0
+11/06/2026,Shift 2,Press 1, Bracket,450,55,407,405.0
+2026-07-31,Shift 3,Assembly Line 1,Flange,450,70,320,285.0
+2026-04-08,Shift 1,CNC Milling 1,Valve Body,450,110,203,205.0
+2026-07-11,Shift 1,CNC Milling 1,Flange,450,70,320,346.0
+30/04/2026,Shift 1,Assembly Line 1,Valve Body,450,110,203,198.0
+2026-04-11,Shift 3,CNC Lathe 2,Flange,450,70,320,323.0
+2026-09-07,Shift 2,CNC Milling 1,Gear Housing,450,90,249,228.0
+01/09/2026,Shift 2,VMC 1,Gear Housing,450,90,249,222.0
+25/09/2026,Shift 1,CNC Milling 1,Valve Body,450,110,203,188.0
+2026-05-28,Shift 1,Assembly Line 1,Gear Housing,450,90,249,266.0
+2026-07-14,Shift 2,CNC Milling 1,Gear Housing,450,90,249,253.0
+2026-06-11,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,207.0
+2026-05-30,Shift 3,CNC Lathe 1,Bracket,450,55,407,364.0
+2026-09-17,Shift 2,CNC Lathe 2,Bracket,450,55,407,444.0
+10/07/2026,Shift 2,CNC Milling 1,Flange,450,70,320,288.0
+2026-05-09,Shift 2,CNC Lathe 2, Shaft,450,40,560,586.0
+2026-08-04,Shift 3,Assembly-Line-1,Gear Housing,450,90,249,244.0
+2026-04-17,Shift 3,CNC Lathe 2,Valve Body,450,110,203,119.0
+2026-04-17,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,209.0
+2026-05-18,Shift 2,CNC MILLING 1 ,shaft,450,40,560,593.0
+2026-09-12,Shift 2,CNC Milling 1,Gear Housing,450,90,249,267.0
+2026-08-20,Shift 1,CNC Lathe 1,Bracket,450,55,407,464.0
+2026-05-20,Shift 1,Press 1,Flange,450,70,320,331.0
+2026-08-18,Shift 1,CNC-Milling-1,Bracket,450,55,407,314.0
+2026-08-22,Shift 3,CNC LATHE 2 ,bracket,450,55,407,373.0
+2026-09-12,Shift 2,CNC Lathe 1,Shaft,450,40,560,562.0
+2026-07-21,Shift 2,Assembly Line 1,Gear Housing,450,90,249,246.0
+2026-09-23,Shift 2,VMC 1,Valve Body,450,110,203,210.0
+2026-07-06,Shift 2,CNC Lathe 1,Gear Housing,450,90,249,242.0
+2026-04-08,Shift 3,CNC Lathe 1,Valve Body,450,110,203,
+2026-07-18,Shift 3,CNC Lathe 2,Bracket,450,55,407,413.0
+2026-07-20,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,261.0
+19/06/2026,Shift 3,CNC Lathe 1,Bracket,450,55,407,401.0
+2026-05-16,Shift 2,VMC 1,Valve Body,450,110,203,204.0
+06/07/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,213.0
+2026-06-05,Shift 3,VMC 1,Shaft,450,40,560,562.0
+2026-06-15,Shift 3,CNC Milling 1,Valve Body,450,110,203,211.0
+2026-06-02,Shift 1,CNC Milling 1,Valve Body,450,110,203,188.0
+2026-04-18,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,238.0
+2026-04-04,Shift 1,VMC 1,Bracket,450,55,407,360.0
+2026-09-05,Shift 3,VMC 1,Gear Housing,450,90,249,214.0
+10/06/2026,Shift 3,Press 1,Bracket,450,55,407,400.0
+2026-05-28,Shift 2,VMC 1,Bracket,450,55,407,404.0
+2026-06-23,Shift 3,Assembly Line 1,Shaft,450,40,560,481.0
+2026-09-15,Shift 3,Assembly Line 1,Valve Body,450,110,203,188.0
+21/05/2026,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,259.0
+2026-08-22,Shift 1,CNC Lathe 2,Valve Body,450,110,203,194.0
+03/04/2026,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,230.0
+16/04/2026,Shift 1,VMC 1,Flange,450,70,320,295.0
+2026-04-06,Shift 2,VMC 1,Valve Body,450,110,203,196.0
+2026-09-22,Shift 2,Assembly Line 1,Shaft,450,40,560,522.0
+26/05/2026,Shift 3,Press 1,Bracket,450,55,407,374.0
+2026-04-24,Shift 1,Press 1,Gear Housing,450,90,249,235.0
+2026-08-08,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,272.0
+2026-07-29,Shift 3,Press 1,Shaft,450,40,560,504.0
+2026-06-27,Shift 3,VMC 1,Gear Housing,450,90,249,225.0
+2026-05-19,Shift 2,Press 1,Flange,450,70,320,357.0
+2026-09-12,Shift 3,Assembly Line 1,Bracket,450,55,407,351.0
+2026-06-06,Shift 3,VMC 1,Bracket,450,55,407,386.0
+2026-06-19,Shift 2,VMC 1,Flange,450,70,320,359.0
+2026-09-18,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,271.0
+14/09/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,252.0
+2026-08-22,Shift 3,VMC 1,Flange,450,70,320,300.0
+2026-08-29,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,224.0
+27/05/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,430.0
+16/09/2026,Shift 1,CNC Lathe 2,Valve Body,450,110,203,186.0
+2026-07-30,Shift 3,CNC Milling 1,valve body,450,110,203,216.0
+2026-05-01,Shift 3,CNC Milling 1,Valve Body,450,110,203,166.0
+2026-04-15,Shift 1,VMC 1,gear housing,450,90,249,260.0
+2026-05-12,Shift 3,CNC Lathe 1,Flange,450,70,320,333.0
+2026-04-15,Shift 1,CNC Lathe 1,Valve Body,450,110,203,188.0
+2026-06-08,Shift 1,VMC 1,Bracket,450,55,407,351.0
+2026-07-31,Shift 3,VMC 1,Bracket,450,55,407,379.0
+2026-04-13,Shift 1,CNC Lathe 1,Gear Housing,450,90,249,266.0
+2026-08-18,Shift 1,CNC Lathe 1,Valve Body,450,110,203,173.0
+12/05/2026,Shift 3,CNC Milling 1,Shaft,450,40,560,410.0
+2026-04-03,Shift 3,CNC Milling 1,Bracket,450,55,407,417.0
+07/07/2026,Shift 2,CNC Lathe 2,Valve Body,450,110,203,207.0
+2026-04-17,Shift 1,Press 1,Shaft,450,40,560,532.0
+2026-06-10,Shift 3,CNC Milling 1,Valve Body,450,110,203,126.0
+2026-09-25,Shift 1, VMC 1,Shaft,450,40,560,475.0
+2026-06-19,Shift 3,Press 1,Shaft,450,40,560,528.0
+2026-09-26,Shift 2,CNC LATHE 2 ,Shaft,450,40,560,575.0
+2026-05-26,Shift 2,CNC Lathe 2,Gear Housing,450,90,249,258.0
+2026-04-07,Shift 2,CNC Lathe 2,Flange,450,70,320,337.0
+2026-08-22,Shift 1,VMC 1,Bracket,450,55,407,435.0
+2026-09-05,Shift 2,Assembly Line 1,Flange,450,70,320,251.0
+2026-04-22,Shift 3,CNC Milling 1,Shaft,450,40,560,471.0
+2026-08-13,Shift 1,VMC 1,Gear Housing,450,90,249,281.0
+2026-04-24,Shift 3,Press 1,Valve Body,450,110,203,205.0
+2026-07-01,Shift 3,Assembly Line 1, Flange,450,70,320,331.0
+2026-04-27,Shift 1,Press 1,Shaft,450,40,560,594.0
+2026-05-15,Shift 2,CNC Lathe 1,Shaft,450,40,560,650.0
+2026-04-28,Shift 2,CNC Lathe 2,Valve Body,450,110,203,200.0
+01/07/2026,Shift 1,VMC 1,Valve Body,450,110,203,193.0
+2026-04-10,Shift 1,CNC Lathe 1,Valve Body,450,110,203,198.0
+2026-07-11,Shift 3,CNC Milling 1,Shaft,450,40,560,605.0
+2026-08-28,Shift 1,VMC 1,Gear Housing,450,90,249,235.0
+2026-06-03,Shift 3,Press 1,Valve Body,450,110,203,170.0
+01/04/2026,Shift 3,Press 1,Bracket,450,55,407,383.0
+2026-05-05,Shift 1,CNC Milling 1,Bracket,450,55,407,406.0
+25/04/2026,Shift 2,Press 1,Valve Body,450,110,203,194.0
+2026-05-26,Shift 2,CNC Milling 1,Flange,450,70,320,313.0
+22/05/2026,Shift 1,VMC 1,Valve Body,450,110,203,198.0
+05/08/2026,Shift 1,CNC Lathe 2,Gear Housing,450,90,249,285.0
+17/08/2026,Shift 3,CNC Lathe 1,Shaft,450,40,560,574.0
+2026-09-19,Shift 3,CNC Lathe 2,Valve Body,450,110,203,213.0
+2026-04-25,Shift 1,VMC 1,Gear Housing,450,90,249,230.0
+22/08/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,421.0
+2026-05-25,Shift 2,CNC Milling 1,Gear Housing,450,90,249,258.0
+2026-04-13,Shift 2,VMC 1,Bracket,450,55,407,375.0
+2026-07-20,Shift 3,CNC Lathe 1,Gear Housing,450,90,249,246.0
+24/04/2026,Shift 2,CNC Lathe 2,Shaft,450,40,560,595.0
+2026-06-15,Shift 2,CNC Milling 1,Flange,450,70,320,287.0
+16/04/2026,Shift 3,VMC 1,Shaft,450,40,560,620.0
+2026-05-27,Shift 3,assembly line 1,Flange,450,70,320,349.0
+2026-04-18,Shift 2,CNC Lathe 2,Valve Body,450,110,203,194.0
+2026-04-10,Shift 1,CNC Lathe 2,Shaft,450,40,560,575.0
+2026-06-12,Shift 2,Press 1,Gear Housing,450,90,249,273.0
+20/04/2026,Shift 1,CNC Milling 1,Bracket,450,55,407,381.0
+2026-04-22,Shift 1,cnc lathe 1,Bracket,450,55,407,422.0
+2026-05-20,Shift 3,Press 1,Shaft,450,40,560,570.0
+2026-09-15,Shift 2,Press 1,Gear Housing,450,90,249,263.0
+2026-07-21,Shift 3,CNC Lathe 2,Valve Body,450,110,203,184.0
+24/09/2026,Shift 1,CNC Milling 1,Flange,450,70,320,291.0
+2026-05-29,Shift 1,CNC Lathe 1,Flange,450,70,320,306.0
+2026-08-08,Shift 3,CNC Lathe 1,Bracket,450,55,407,426.0
+2026-08-12,Shift 2,CNC Lathe 1,Valve Body,450,110,203,213.0
+03/06/2026,Shift 3,CNC Lathe 1,Shaft,450,40,560,595.0
+2026-04-07,Shift 2,Press 1,Bracket,450,55,407,456.0
+2026-08-25,Shift 3,CNC Milling 1,Shaft,450,40,560,605.0
+03/08/2026,Shift 2,Press 1,Valve Body,450,110,203,198.0
+2026-07-04,Shift 1,Press 1,Flange,450,70,320,228.0
+2026-04-03,Shift 3,CNC Lathe 2,Shaft,450,40,560,489.0
+2026-06-30,Shift 1, CNC Lathe 1,Shaft,450,40,560,484.0
+24/04/2026,Shift 3,Assembly Line 1,Shaft,450,40,560,499.0
+23/06/2026,Shift 1,CNC Lathe 1,Flange,450,70,320,219.0
+2026-08-20,Shift 2,Assembly Line 1,Gear Housing,450,90,249,242.0
+2026-08-08,Shift 1,CNC Milling 1,Bracket,450,55,407,423.0
+2026-04-14,Shift 2,CNC Milling 1,Bracket,450,55,407,457.0
+2026-06-09,Shift 1,CNC Milling 1,Bracket,450,55,407,357.0
+13/08/2026,Shift 3,CNC Lathe 2,Gear Housing,450,90,249,236.0
+2026-07-04,Shift 1,CNC Lathe 2,Shaft,450,40,560,566.0
+2026-04-14,Shift 1,CNC Milling 1,Shaft,450,40,560,546.0
+2026-09-24,Shift 1,CNC Lathe 1,Bracket,450,55,407,364.0
+2026-09-21,Shift 3,CNC Milling 1,Gear Housing,450,90,249,189.0
+2026-09-07,Shift 3,VMC 1,Valve Body,450,110,203,203.0
+2026-08-07,Shift 3,CNC Lathe 1, Shaft,450,40,560,519.0
+2026-05-19,Shift 3,CNC Lathe 1,Shaft,450,40,560,451.0
+2026-06-06,Shift 1,CNC Milling 1,Flange,450,70,320,187.0
+15/08/2026,Shift 1,Assembly Line 1,Bracket,450,55,407,401.0
+02/07/2026,Shift 3,CNC Lathe 1,Valve-Body,450,110,203,194.0
+2026-07-21,Shift 1,Assembly Line 1,Bracket,450,55,407,456.0
+2026-08-25,Shift 2,cnc lathe 2,Flange,450,70,320,350.0

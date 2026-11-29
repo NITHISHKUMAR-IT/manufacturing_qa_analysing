@@ -1,0 +1,7 @@
+machine_name,stoppages,total_minutes,avg_minutes
+CNC Milling 1,766,30008,39.2
+Press 1,479,15886,33.2
+CNC Lathe 1,435,15574,35.8
+VMC 1,418,14246,34.1
+Assembly Line 1,384,13337,34.7
+CNC Lathe 2,368,11730,31.9

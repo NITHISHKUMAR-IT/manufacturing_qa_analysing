@@ -1,0 +1,13 @@
+material_id,material_name,supplier_id,stock_qty,reorder_level,avg_daily_consumption,last_movement_date
+MT01,Steel Rod 20mm,S1,478,684,76.0,2026-06-24
+MT02,Steel Rod 32mm,S2,294,147,21.0,2026-09-24
+MT03,Aluminium Bar,S3,693,198,18.0,2026-09-22
+MT04,Brass Sheet,S4,304,234,39.0,2026-09-18
+MT05,Cast Iron Block,S1,945,270,30.0,2026-09-22
+MT06,Alloy Steel Billet,S2,147,210,30.0,2026-09-25
+MT07,Hex Bolt M10,S3,507,390,39.0,2026-09-26
+MT08,Bearing 6204,S4,108,270,27.0,2026-09-25
+MT09,Cutting Oil,S1,332,256,32.0,2026-09-26
+MT10,Carbide Insert,S2,3115,890,89.0,2026-09-22
+MT11,Packing Carton,S3,515,737,67.0,2026-09-26
+MT12,Paint Primer,S4,588,294,49.0,2026-09-26

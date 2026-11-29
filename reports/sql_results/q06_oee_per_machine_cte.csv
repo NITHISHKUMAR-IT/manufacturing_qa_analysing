@@ -1,0 +1,7 @@
+machine_name,availability_pct,performance_pct,quality_pct,oee_pct,oee_rank
+CNC Lathe 2,94.36,86.44,95.53,77.92,1
+Assembly Line 1,93.58,86.43,95.25,77.04,2
+VMC 1,93.15,86.63,95.34,76.94,3
+CNC Lathe 1,92.51,86.61,95.16,76.24,4
+Press 1,92.36,86.3,93.71,74.69,5
+CNC Milling 1,85.57,86.76,94.13,69.88,6

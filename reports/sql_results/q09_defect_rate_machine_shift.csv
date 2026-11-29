@@ -1,0 +1,19 @@
+machine_name,shift,defect_rate_pct
+Press 1,Shift 3,7.84
+CNC Milling 1,Shift 3,7.3
+CNC Lathe 1,Shift 3,6.43
+Assembly Line 1,Shift 3,6.21
+CNC Lathe 2,Shift 3,5.95
+VMC 1,Shift 3,5.95
+Press 1,Shift 2,5.79
+Press 1,Shift 1,5.36
+CNC Milling 1,Shift 1,5.21
+CNC Milling 1,Shift 2,5.18
+CNC Lathe 1,Shift 2,4.13
+Assembly Line 1,Shift 1,4.12
+VMC 1,Shift 1,4.09
+CNC Lathe 1,Shift 1,4.04
+VMC 1,Shift 2,3.99
+Assembly Line 1,Shift 2,3.98
+CNC Lathe 2,Shift 1,3.81
+CNC Lathe 2,Shift 2,3.71

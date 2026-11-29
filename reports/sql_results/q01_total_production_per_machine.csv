@@ -1,0 +1,7 @@
+machine_name,total_output,total_target,target_attainment_pct
+CNC Lathe 2,158030,160511,98.45
+VMC 1,156662,160955,97.33
+Assembly Line 1,156341,160557,97.37
+CNC Lathe 1,155245,160557,96.69
+Press 1,154240,160644,96.01
+CNC Milling 1,143468,160751,89.25

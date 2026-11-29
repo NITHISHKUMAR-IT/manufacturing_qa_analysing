@@ -1,0 +1,7 @@
+machine_id,machine_name,machine_type
+M01,CNC Lathe 1,Turning
+M02,CNC Lathe 2,Turning
+M03,CNC Milling 1,Milling
+M04,VMC 1,Machining
+M05,Press 1,Pressing
+M06,Assembly Line 1,Assembly

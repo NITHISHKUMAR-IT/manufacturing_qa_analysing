@@ -1,0 +1,9 @@
+reason,stoppages,total_minutes,avg_minutes,share_pct
+Breakdown,920,46243,50.3,45.88
+Tool Change,534,14729,27.6,14.61
+Setup/Changeover,400,10783,27.0,10.7
+Quality Check,330,10148,30.8,10.07
+Material Shortage,302,8454,28.0,8.39
+Power Failure,164,4512,27.5,4.48
+Operator Absence,115,3061,26.6,3.04
+Unknown,85,2851,33.5,2.83

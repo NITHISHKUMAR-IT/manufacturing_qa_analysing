@@ -1,0 +1,5 @@
+supplier_name,deliveries,on_time_pct,avg_delay_days,acceptance_pct
+Kovai Metals,86,3.49,3.33,94.72
+Salem Alloys,74,37.84,0.82,98.03
+Sri Steel Traders,72,56.94,0.35,98.1
+Precision Fasteners,88,62.5,0.17,98.4
